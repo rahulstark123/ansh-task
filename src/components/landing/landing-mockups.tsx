@@ -243,7 +243,7 @@ export function HeroAppMockup({ isDark = false }: { isDark?: boolean }) {
           </div>
           <div className="mx-auto flex w-full max-w-xs items-center justify-center gap-1.5 rounded-md border border-rl-border bg-rl-card px-3 py-1 font-mono text-[10px] text-rl-muted-fg">
             <Lock className="size-3" aria-hidden="true" />
-            tasks.anshapps.com
+            tasksos.rasimlabs.store
           </div>
           <div className="w-[46px]" />
         </div>
