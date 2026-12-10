@@ -59,7 +59,7 @@ export function PlanUpgradeModal() {
             aria-label="Upgrade to pro"
           >
             <div className="relative p-6">
-              <div className="pointer-events-none absolute -top-20 -right-16 h-48 w-48 rounded-full bg-gradient-to-br from-teal-500/20 to-emerald-500/10 blur-2xl" />
+              <div className="pointer-events-none absolute -top-20 -right-16 h-48 w-48 rounded-full bg-zinc-500/10 blur-2xl" />
 
               <button
                 type="button"
@@ -71,11 +71,11 @@ export function PlanUpgradeModal() {
               </button>
 
               <div className="relative z-10">
-                <div className="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-teal-50 text-teal-600 ring-1 ring-teal-200 dark:bg-teal-950/30 dark:text-teal-300 dark:ring-teal-900/50">
+                <div className="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-zinc-50 text-zinc-600 ring-1 ring-zinc-200 dark:bg-zinc-950/30 dark:text-zinc-300 dark:ring-zinc-900/50">
                   <RocketLaunchIcon className="h-6 w-6" />
                 </div>
 
-                <div className="inline-flex items-center gap-1 rounded-full border border-teal-500/15 bg-teal-500/10 px-2.5 py-1 text-[10px] font-black uppercase tracking-wider text-teal-600 dark:text-teal-300">
+                <div className="inline-flex items-center gap-1 rounded-full border border-zinc-500/15 bg-zinc-500/10 px-2.5 py-1 text-[10px] font-black uppercase tracking-wider text-zinc-600 dark:text-zinc-300">
                   <SparklesIcon className="h-3.5 w-3.5" />
                   Upgrade to PRO
                 </div>

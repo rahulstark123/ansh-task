@@ -25,7 +25,7 @@ export async function POST(request: Request) {
       );
     }
 
-    const systemPrompt = `You are ANSH Copilot, a business AI assistant specializing in project management for MSME (Micro, Small, and Medium Enterprises) teams in India.
+    const systemPrompt = `You are TasksOS Copilot, a business AI assistant specializing in project management for MSME (Micro, Small, and Medium Enterprises) teams in India.
 
 Your task is to generate a complete project setup based on the user's description. The project should be appropriate for MSME business contexts like retail, HR, finance, marketing, operations, etc.
 

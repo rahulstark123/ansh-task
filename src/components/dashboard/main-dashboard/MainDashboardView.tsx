@@ -12,7 +12,7 @@ const DashboardRealData = dynamic(
     ssr: false,
     loading: () => (
       <div className="flex h-96 w-full flex-col items-center justify-center">
-        <div className="h-10 w-10 animate-spin rounded-full border-4 border-teal-500 border-t-transparent" />
+        <div className="h-10 w-10 animate-spin rounded-full border-4 border-zinc-500 border-t-transparent" />
         <span className="mt-3 text-xs font-semibold text-zinc-500 dark:text-zinc-400">
           Gathering database analytics...
         </span>

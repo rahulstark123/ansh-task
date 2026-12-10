@@ -28,11 +28,11 @@ export function AdminShell({ activeSection, onSectionChange, onLogout, children 
     <div className="flex min-h-screen">
       <aside className="flex w-56 shrink-0 flex-col border-r border-white/10 bg-[#0f1424]">
         <div className="flex items-center gap-2.5 border-b border-white/10 px-4 py-5">
-          <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-violet-500/15 text-violet-400">
+          <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-zinc-500/15 text-zinc-400">
             <ShieldCheckIcon className="h-5 w-5" />
           </div>
           <div>
-            <p className="text-sm font-bold text-white">ANSH Admin</p>
+            <p className="text-sm font-bold text-white">Admin</p>
             <p className="text-[9px] uppercase tracking-[0.2em] text-zinc-500">Support Desk</p>
           </div>
         </div>
@@ -45,7 +45,7 @@ export function AdminShell({ activeSection, onSectionChange, onLogout, children 
               onClick={() => onSectionChange(id)}
               className={`flex w-full items-center gap-2.5 rounded-xl px-3 py-2.5 text-left text-sm font-medium transition-colors ${
                 activeSection === id
-                  ? "bg-violet-600/20 text-violet-300"
+                  ? "bg-zinc-600/20 text-zinc-300"
                   : "text-zinc-400 hover:bg-white/5 hover:text-zinc-200"
               }`}
             >

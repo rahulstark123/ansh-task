@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
-import { ECOSYSTEM_LINKS, LANDING_FAQS, WHAT_ANSH_TASKS_DOES } from "@/lib/landing-seo";
+import { ECOSYSTEM_LINKS, LANDING_FAQS, WHAT_TASKSOS_DOES } from "@/lib/landing-seo";
 import {
-  COMPANY_NAME,
-  COMPANY_URL,
+  PARENT_NAME,
+  PARENT_URL,
   DEFAULT_DESCRIPTION,
   DEFAULT_TITLE,
   GOOGLE_SITE_VERIFICATION,
@@ -31,8 +31,8 @@ export function buildSiteMetadata(options: BuildMetadataOptions = {}): Metadata 
     description,
     keywords: [...SEO_KEYWORDS],
     applicationName: SITE_NAME,
-    authors: [{ name: COMPANY_NAME, url: COMPANY_URL }],
-    creator: COMPANY_NAME,
+    authors: [{ name: PARENT_NAME, url: PARENT_URL }],
+    creator: PARENT_NAME,
     publisher: SITE_NAME,
     category: "Business",
     alternates: {
@@ -89,7 +89,7 @@ export function buildWebSiteNameJsonLd() {
     "@type": "WebSite",
     "@id": `${SITE_URL}/#website`,
     name: SITE_NAME,
-    alternateName: ["ANSH Task"],
+    alternateName: ["TasksOS"],
     url: `${SITE_URL}/`,
   };
 }
@@ -119,15 +119,15 @@ export function buildLandingJsonLd() {
         logo: `${SITE_URL}/logoAnshapps.png`,
         parentOrganization: {
           "@type": "Organization",
-          name: COMPANY_NAME,
-          url: COMPANY_URL,
+          name: PARENT_NAME,
+          url: PARENT_URL,
         },
       },
       {
         "@type": "Organization",
-        "@id": `${COMPANY_URL}/#organization`,
-        name: COMPANY_NAME,
-        url: COMPANY_URL,
+        "@id": `${PARENT_URL}/#organization`,
+        name: PARENT_NAME,
+        url: PARENT_URL,
         logo: `${SITE_URL}/logoAnshapps.png`,
         sameAs: ECOSYSTEM_LINKS.map((link) => link.url),
       },
@@ -146,12 +146,12 @@ export function buildLandingJsonLd() {
         "@type": "SoftwareApplication",
         "@id": `${SITE_URL}/#software`,
         name: SITE_NAME,
-        alternateName: "ANSH Task",
+        alternateName: "TasksOS",
         applicationCategory: "BusinessApplication",
         applicationSubCategory: "Project Management",
         operatingSystem: "Web",
         url: SITE_URL,
-        description: WHAT_ANSH_TASKS_DOES,
+        description: WHAT_TASKSOS_DOES,
         featureList: [
           "Kanban task boards",
           "Brain Board visual whiteboard",

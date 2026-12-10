@@ -3,7 +3,7 @@ import { buildSiteMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = buildSiteMetadata({
   title: "Contact Us",
-  description: "Get in touch with the ANSH Tasks team at support@anshapps.com.",
+  description: "Get in touch with the TasksOS team at support@anshapps.com.",
   path: "/contact",
 });
 

@@ -4,7 +4,7 @@ import {
   documentNumbersFromTransaction,
   formatOwnerDisplayName,
 } from "@/lib/billing/receipt-pdf";
-import { SITE_NAME } from "@/lib/site";
+import { BILLING_PRODUCT_NAME as SITE_NAME } from "@/lib/site";
 import {
   buildWorkspaceStorageKey,
   bufferFromArrayBufferLike,

@@ -144,7 +144,7 @@ export function DashboardRealData() {
       case "normal":
         return "bg-amber-50 text-amber-700 border-amber-200/80 dark:bg-amber-950/30 dark:text-amber-350 dark:border-amber-900/40";
       case "low":
-        return "bg-teal-50 text-teal-700 border-teal-200/80 dark:bg-teal-950/30 dark:text-teal-350 dark:border-teal-900/40";
+        return "bg-zinc-50 text-zinc-700 border-zinc-200/80 dark:bg-zinc-950/30 dark:text-zinc-350 dark:border-zinc-900/40";
       default:
         return "bg-zinc-50 text-zinc-650 border-zinc-200 dark:bg-zinc-800 dark:text-zinc-350 dark:border-zinc-700";
     }
@@ -157,7 +157,7 @@ export function DashboardRealData() {
         return "bg-emerald-50 text-emerald-700 border-emerald-200 dark:bg-emerald-950/30 dark:text-emerald-350 dark:border-emerald-900/40";
       case "in_progress":
       case "active":
-        return "bg-sky-50 text-sky-700 border-sky-200 dark:bg-sky-950/30 dark:text-sky-350 dark:border-sky-900/40";
+        return "bg-zinc-50 text-zinc-700 border-zinc-200 dark:bg-zinc-950/30 dark:text-zinc-350 dark:border-zinc-900/40";
       case "blocked":
       case "on hold":
       case "on_hold":
@@ -170,7 +170,7 @@ export function DashboardRealData() {
   const getHealthDotColor = (health: string) => {
     switch (health.toLowerCase()) {
       case "good":
-        return "bg-emerald-500 shadow-[0_0_0_4px_rgba(16,185,129,0.25)]";
+        return "bg-emerald-500 shadow-[0_0_0_4px_rgba(10,10,10,0.25)]";
       case "warn":
         return "bg-amber-400 shadow-[0_0_0_4px_rgba(251,191,36,0.28)]";
       case "danger":
@@ -337,7 +337,7 @@ export function DashboardRealData() {
         {/* Card 1: Projects */}
         <div className="app-hover-lift rounded-2xl border border-zinc-200/80 bg-white p-5 shadow-sm dark:border-white/[0.07] dark:bg-zinc-900/40">
           <div className="flex items-center justify-between">
-            <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-teal-50 text-[var(--app-primary)] dark:bg-teal-950/45 dark:text-teal-400">
+            <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-zinc-50 text-[var(--app-primary)] dark:bg-zinc-950/45 dark:text-zinc-400">
               <FolderIcon className="h-5 w-5" />
             </div>
             <span className="text-[10px] font-black uppercase tracking-widest text-zinc-400">
@@ -354,7 +354,7 @@ export function DashboardRealData() {
           </div>
           <div className="mt-3.5 h-1.5 w-full overflow-hidden rounded-full bg-zinc-100 dark:bg-zinc-800">
             <div
-              className="h-full rounded-full bg-gradient-to-r from-[var(--app-gradient-from)] to-[var(--app-gradient-to)]"
+              className="h-full rounded-full bg-[var(--app-primary)]"
               style={{ width: `${stats.avgProgress}%` }}
             />
           </div>
@@ -363,7 +363,7 @@ export function DashboardRealData() {
         {/* Card 2: Tasks */}
         <div className="app-hover-lift rounded-2xl border border-zinc-200/80 bg-white p-5 shadow-sm dark:border-white/[0.07] dark:bg-zinc-900/40">
           <div className="flex items-center justify-between">
-            <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-sky-50 text-sky-650 dark:bg-sky-950/45 dark:text-sky-400">
+            <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-zinc-50 text-zinc-650 dark:bg-zinc-950/45 dark:text-zinc-400">
               <CheckCircleIcon className="h-5 w-5" />
             </div>
             <span className="text-[10px] font-black uppercase tracking-widest text-zinc-400">
@@ -383,7 +383,7 @@ export function DashboardRealData() {
           </div>
           <div className="mt-3.5 h-1.5 w-full overflow-hidden rounded-full bg-zinc-100 dark:bg-zinc-800">
             <div
-              className="h-full rounded-full bg-sky-500"
+              className="h-full rounded-full bg-zinc-500"
               style={{ width: `${stats.completionRate}%` }}
             />
           </div>
@@ -416,7 +416,7 @@ export function DashboardRealData() {
         {/* Card 4: Team Directory */}
         <div className="app-hover-lift rounded-2xl border border-zinc-200/80 bg-white p-5 shadow-sm dark:border-white/[0.07] dark:bg-zinc-900/40">
           <div className="flex items-center justify-between">
-            <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-purple-50 text-purple-600 dark:bg-purple-950/45 dark:text-purple-400">
+            <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-zinc-50 text-zinc-600 dark:bg-zinc-950/45 dark:text-zinc-400">
               <UserGroupIcon className="h-5 w-5" />
             </div>
             <span className="text-[10px] font-black uppercase tracking-widest text-zinc-400">
@@ -597,9 +597,9 @@ export function DashboardRealData() {
             }
             setShowAdvanced(!showAdvanced);
           }}
-          className="group relative flex items-center gap-2 overflow-hidden rounded-full bg-gradient-to-r from-[var(--app-primary)] to-[var(--app-primary-hover)] px-6 py-2.5 text-xs font-extrabold text-white shadow-md transition-all hover:brightness-110 active:scale-95 cursor-pointer"
+          className="group relative flex items-center gap-2 overflow-hidden rounded-full bg-[var(--app-primary)] px-6 py-2.5 text-xs font-extrabold text-white shadow-md transition-all hover:brightness-110 active:scale-95 cursor-pointer"
         >
-          <SparklesIcon className="h-4.5 w-4.5 animate-pulse text-teal-200" />
+          <SparklesIcon className="h-4.5 w-4.5 animate-pulse text-zinc-200" />
           <span>{showAdvanced ? "Hide Advanced Analytics" : "Show Advanced Analytics"}</span>
           {planReady && !isPro && (
             <span className="rounded-full bg-white/15 px-2 py-0.5 text-[9px] uppercase tracking-wider text-white/90">
@@ -772,7 +772,7 @@ export function DashboardRealData() {
                               initial={{ width: 0 }}
                               animate={{ width: `${barPercent}%` }}
                               transition={{ duration: 0.6, delay: index * 0.05 }}
-                              className="h-full rounded-full bg-gradient-to-r from-teal-400 to-teal-600 dark:from-teal-500 dark:to-teal-700"
+                              className="h-full rounded-full bg-zinc-900"
                             />
                           </div>
                         </div>
@@ -906,7 +906,7 @@ export function DashboardRealData() {
                             {tickets.filter((t) => t.priority.toLowerCase() === "medium" || t.priority.toLowerCase() === "normal").length} Medium
                           </span>
                         </div>
-                        <div className="rounded-lg bg-teal-50/50 py-1.5 text-teal-700 dark:bg-teal-950/20 dark:text-teal-400">
+                        <div className="rounded-lg bg-zinc-50/50 py-1.5 text-zinc-700 dark:bg-zinc-950/20 dark:text-zinc-400">
                           <span>
                             {tickets.filter((t) => t.priority.toLowerCase() === "low").length} Low
                           </span>
@@ -935,7 +935,7 @@ export function DashboardRealData() {
                     {/* Ring calculations */}
                     {[
                       { key: "todo", label: "To Do", count: advancedData.statusCounts.todo, colorClass: "stroke-zinc-400 dark:stroke-zinc-500", colorText: "text-zinc-500" },
-                      { key: "in_progress", label: "In Progress", count: advancedData.statusCounts.in_progress, colorClass: "stroke-sky-500", colorText: "text-sky-500" },
+                      { key: "in_progress", label: "In Progress", count: advancedData.statusCounts.in_progress, colorClass: "stroke-zinc-500", colorText: "text-zinc-500" },
                       { key: "blocked", label: "Blocked/On Hold", count: advancedData.statusCounts.blocked, colorClass: "stroke-rose-500", colorText: "text-rose-500" },
                       { key: "done", label: "Completed", count: advancedData.statusCounts.done, colorClass: "stroke-emerald-500", colorText: "text-emerald-500" },
                     ].map((state) => {

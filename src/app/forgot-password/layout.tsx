@@ -3,7 +3,7 @@ import { buildSiteMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = buildSiteMetadata({
   title: "Forgot Password",
-  description: "Reset your ANSH Tasks account password.",
+  description: "Reset your TasksOS account password.",
   path: "/forgot-password",
   noIndex: true,
 });

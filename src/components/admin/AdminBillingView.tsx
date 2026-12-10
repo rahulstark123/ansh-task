@@ -52,7 +52,7 @@ function formatDate(dateStr: string | null) {
 function statusPill(status: string) {
   const upper = status.toUpperCase();
   if (upper === "ACTIVE" || upper === "SUCCESS") return "bg-emerald-500/15 text-emerald-300";
-  if (upper === "PENDING" || upper === "CREATED" || upper === "SCHEDULED") return "bg-sky-500/15 text-sky-300";
+  if (upper === "PENDING" || upper === "CREATED" || upper === "SCHEDULED") return "bg-zinc-500/15 text-zinc-300";
   if (upper === "FAILED" || upper === "CANCELLED" || upper === "EXPIRED") return "bg-rose-500/15 text-rose-300";
   return "bg-zinc-500/15 text-zinc-300";
 }
@@ -238,7 +238,7 @@ export function AdminBillingView() {
     <>
       <header className="border-b border-white/10 px-6 py-5">
         <div className="flex items-center gap-2">
-          <CreditCardIcon className="h-5 w-5 text-violet-400" />
+          <CreditCardIcon className="h-5 w-5 text-zinc-400" />
           <div>
             <h1 className="text-lg font-bold text-white">Subscriptions & Transactions</h1>
             <p className="text-xs text-zinc-500">All workspace billing activity</p>
@@ -260,7 +260,7 @@ export function AdminBillingView() {
               onClick={() => setActiveTab(id)}
               className={`rounded-lg px-3 py-1.5 text-xs font-semibold transition-colors ${
                 activeTab === id
-                  ? "bg-violet-500/20 text-violet-300"
+                  ? "bg-zinc-500/20 text-zinc-300"
                   : "text-zinc-500 hover:bg-white/5 hover:text-zinc-300"
               }`}
             >
@@ -271,7 +271,7 @@ export function AdminBillingView() {
 
         {loading ? (
           <div className="flex items-center justify-center py-20">
-            <div className="h-7 w-7 animate-spin rounded-full border-2 border-violet-500 border-t-transparent" />
+            <div className="h-7 w-7 animate-spin rounded-full border-2 border-zinc-500 border-t-transparent" />
           </div>
         ) : (
           <>

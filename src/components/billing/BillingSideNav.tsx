@@ -41,7 +41,7 @@ export function BillingSideNav() {
               className={[
                 "group flex items-center gap-3 whitespace-nowrap rounded-xl px-3 py-2.5 text-sm font-semibold transition-colors",
                 active
-                  ? "bg-[var(--app-primary-soft)] text-[var(--app-primary-soft-text)] dark:bg-teal-950/40 dark:text-teal-100"
+                  ? "bg-[var(--app-primary-soft)] text-[var(--app-primary-soft-text)] dark:bg-zinc-950/40 dark:text-zinc-100"
                   : "text-zinc-500 hover:bg-zinc-100 hover:text-zinc-900 dark:hover:bg-white/5 dark:hover:text-zinc-100",
               ].join(" ")}
             >

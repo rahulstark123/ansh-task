@@ -55,8 +55,8 @@ const STATUS_OPTIONS: {
   {
     value: "in_progress",
     label: "In Progress",
-    dot: "bg-teal-500",
-    color: "text-teal-700 dark:text-teal-300",
+    dot: "bg-zinc-500",
+    color: "text-zinc-700 dark:text-zinc-300",
   },
   {
     value: "blocked",
@@ -132,7 +132,7 @@ function StyledDropdown({
       <button
         type="button"
         onClick={() => setOpen((p) => !p)}
-        className="flex h-9 w-full items-center justify-between gap-2 rounded-xl border border-zinc-200 bg-white px-3 text-xs font-semibold text-zinc-700 outline-none transition-all hover:border-zinc-300 hover:bg-zinc-50 focus:border-indigo-400 focus:ring-2 focus:ring-indigo-400/20 dark:border-white/10 dark:bg-zinc-950 dark:text-zinc-200 dark:hover:border-white/20 dark:hover:bg-zinc-900"
+        className="flex h-9 w-full items-center justify-between gap-2 rounded-xl border border-zinc-200 bg-white px-3 text-xs font-semibold text-zinc-700 outline-none transition-all hover:border-zinc-300 hover:bg-zinc-50 focus:border-zinc-400 focus:ring-2 focus:ring-zinc-400/20 dark:border-white/10 dark:bg-zinc-950 dark:text-zinc-200 dark:hover:border-white/20 dark:hover:bg-zinc-900"
       >
         <div className="flex items-center gap-2 truncate">
           {selected?.dot && (
@@ -173,7 +173,7 @@ function StyledDropdown({
                   }}
                   className={`flex w-full items-center justify-between gap-2 rounded-lg px-3 py-2 text-xs font-semibold text-left transition-colors ${
                     isSelected
-                      ? "bg-indigo-50 text-indigo-700 dark:bg-indigo-950/40 dark:text-indigo-300"
+                      ? "bg-zinc-50 text-zinc-700 dark:bg-zinc-950/40 dark:text-zinc-300"
                       : "text-zinc-700 hover:bg-zinc-50 dark:text-zinc-300 dark:hover:bg-zinc-800/60"
                   }`}
                 >
@@ -189,7 +189,7 @@ function StyledDropdown({
                     {opt.label}
                   </div>
                   {isSelected && (
-                    <CheckIcon className="h-3.5 w-3.5 shrink-0 stroke-[2.5] text-indigo-500" />
+                    <CheckIcon className="h-3.5 w-3.5 shrink-0 stroke-[2.5] text-zinc-500" />
                   )}
                 </button>
               );
@@ -247,7 +247,7 @@ function StyledMultiDropdown({
       <button
         type="button"
         onClick={() => setOpen((p) => !p)}
-        className="flex h-9 w-full items-center justify-between gap-2 rounded-xl border border-zinc-200 bg-white px-3 text-xs font-semibold text-zinc-700 outline-none transition-all hover:border-zinc-300 hover:bg-zinc-50 focus:border-indigo-400 focus:ring-2 focus:ring-indigo-400/20 dark:border-white/10 dark:bg-zinc-950 dark:text-zinc-200 dark:hover:border-white/20 dark:hover:bg-zinc-900"
+        className="flex h-9 w-full items-center justify-between gap-2 rounded-xl border border-zinc-200 bg-white px-3 text-xs font-semibold text-zinc-700 outline-none transition-all hover:border-zinc-300 hover:bg-zinc-50 focus:border-zinc-400 focus:ring-2 focus:ring-zinc-400/20 dark:border-white/10 dark:bg-zinc-950 dark:text-zinc-200 dark:hover:border-white/20 dark:hover:bg-zinc-900"
       >
         <div className="flex items-center gap-2 truncate">
           <UserIcon className="h-3.5 w-3.5 text-zinc-400 shrink-0" />
@@ -279,7 +279,7 @@ function StyledMultiDropdown({
                   onClick={() => handleToggle(opt.value)}
                   className={`flex w-full items-center justify-between gap-2 rounded-lg px-3 py-2 text-xs font-semibold text-left transition-colors ${
                     isSelected
-                      ? "bg-indigo-50 text-indigo-700 dark:bg-indigo-950/40 dark:text-indigo-300"
+                      ? "bg-zinc-50 text-zinc-700 dark:bg-zinc-950/40 dark:text-zinc-300"
                       : "text-zinc-700 hover:bg-zinc-50 dark:text-zinc-300 dark:hover:bg-zinc-800/60"
                   }`}
                 >
@@ -295,7 +295,7 @@ function StyledMultiDropdown({
                     <span className="truncate">{opt.label}</span>
                   </div>
                   {isSelected && (
-                    <CheckIcon className="h-3.5 w-3.5 shrink-0 stroke-[2.5] text-indigo-500" />
+                    <CheckIcon className="h-3.5 w-3.5 shrink-0 stroke-[2.5] text-zinc-500" />
                   )}
                 </button>
               );
@@ -343,7 +343,7 @@ type AddTaskModalProps = {
   /** Pre-selected assignee */
   defaultAssignee?: string | null;
   defaultAssignees?: string[];
-  /** Prefilled data, e.g. from ANSH Copilot AI */
+  /** Prefilled data, e.g. from TasksOS Copilot AI */
   prefilledData?: {
     title?: string;
     description?: string;
@@ -619,14 +619,14 @@ export function AddTaskModal({
       : ["todo", "in_progress", "blocked", "overdue", "done"];
     return order.map((id, index) => {
       if (id === "todo") return { value: "todo", label: "To Do", dot: "bg-zinc-400" };
-      if (id === "in_progress") return { value: "in_progress", label: "In Progress", dot: "bg-teal-500" };
+      if (id === "in_progress") return { value: "in_progress", label: "In Progress", dot: "bg-zinc-500" };
       if (id === "on_hold") return { value: "on_hold", label: "On Hold", dot: "bg-amber-500" };
       if (id === "blocked") return { value: "blocked", label: "Blocked", dot: "bg-rose-500" };
       if (id === "overdue") return { value: "overdue", label: "Overdue", dot: "bg-red-600" };
       if (id === "done") return { value: "done", label: "Done", dot: "bg-emerald-500" };
 
       const label = id.replace(/[_-]/g, " ").replace(/\b\w/g, (c) => c.toUpperCase());
-      const colors = ["bg-indigo-500", "bg-purple-500", "bg-amber-500", "bg-fuchsia-500", "bg-cyan-500"];
+      const colors = ["bg-zinc-500", "bg-zinc-500", "bg-amber-500", "bg-zinc-500", "bg-zinc-500"];
       return { value: id, label, dot: colors[index % colors.length] };
     });
   }, [kanbanColumnOrder]);
@@ -689,8 +689,8 @@ export function AddTaskModal({
       value: p.id,
       label: p.name,
       icon: (
-        <span className="flex h-4 w-4 items-center justify-center rounded bg-indigo-100 dark:bg-indigo-950/40">
-          <FolderIcon className="h-2.5 w-2.5 text-indigo-500" />
+        <span className="flex h-4 w-4 items-center justify-center rounded bg-zinc-100 dark:bg-zinc-950/40">
+          <FolderIcon className="h-2.5 w-2.5 text-zinc-500" />
         </span>
       ),
     })),
@@ -806,12 +806,12 @@ export function AddTaskModal({
                           onClick={() => toggleLabel(l)}
                           className={`rounded-lg border px-2.5 py-1 text-[11px] font-semibold transition-all ${
                             active
-                              ? "border-indigo-200 bg-indigo-50 text-indigo-700 dark:border-indigo-900/40 dark:bg-indigo-950/30 dark:text-indigo-300"
+                              ? "border-zinc-200 bg-zinc-50 text-zinc-700 dark:border-zinc-900/40 dark:bg-zinc-950/30 dark:text-zinc-300"
                               : "border-zinc-200 bg-white text-zinc-500 hover:border-zinc-300 dark:border-white/[0.06] dark:bg-zinc-900 dark:text-zinc-400 dark:hover:border-zinc-600"
                           }`}
                         >
                           {active && (
-                            <span className="mr-1 text-indigo-400">✓</span>
+                            <span className="mr-1 text-zinc-400">✓</span>
                           )}
                           {l}
                         </button>
@@ -827,7 +827,7 @@ export function AddTaskModal({
                       <PaperClipIcon className="h-3.5 w-3.5" />
                       <span className="text-[10px] font-bold uppercase tracking-wider">Attachments</span>
                       {attachments.length > 0 && (
-                        <span className="ml-1 rounded-full bg-indigo-100 px-1.5 py-0.5 text-[9px] font-bold text-indigo-600 dark:bg-indigo-950/40 dark:text-indigo-300">
+                        <span className="ml-1 rounded-full bg-zinc-100 px-1.5 py-0.5 text-[9px] font-bold text-zinc-600 dark:bg-zinc-950/40 dark:text-zinc-300">
                           {attachments.length}
                         </span>
                       )}
@@ -836,7 +836,7 @@ export function AddTaskModal({
                       type="button"
                       onClick={() => attachInputRef.current?.click()}
                       disabled={attachmentsUploading}
-                      className="flex items-center gap-1 rounded-lg border border-dashed border-zinc-300 px-2.5 py-1 text-[10px] font-semibold text-zinc-500 hover:border-indigo-400 hover:bg-indigo-50 hover:text-indigo-600 dark:border-white/10 dark:hover:border-indigo-600/50 dark:hover:bg-indigo-950/20 dark:hover:text-indigo-300 transition-all cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed"
+                      className="flex items-center gap-1 rounded-lg border border-dashed border-zinc-300 px-2.5 py-1 text-[10px] font-semibold text-zinc-500 hover:border-zinc-400 hover:bg-zinc-50 hover:text-zinc-600 dark:border-white/10 dark:hover:border-zinc-600/50 dark:hover:bg-zinc-950/20 dark:hover:text-zinc-300 transition-all cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed"
                     >
                       <PaperClipIcon className="h-3 w-3" />
                       {attachmentsUploading ? "Uploading…" : "Add files"}
@@ -899,7 +899,7 @@ export function AddTaskModal({
                           key={idx}
                           className="flex items-center gap-2 rounded-xl border border-zinc-200/80 bg-zinc-50 px-3 py-2 dark:border-white/[0.06] dark:bg-zinc-900/60"
                         >
-                          <PaperClipIcon className="h-3.5 w-3.5 shrink-0 text-indigo-400" />
+                          <PaperClipIcon className="h-3.5 w-3.5 shrink-0 text-zinc-400" />
                           <span className="flex-1 truncate text-[11px] font-semibold text-zinc-700 dark:text-zinc-300">{att.name}</span>
                           <span className="shrink-0 text-[10px] text-zinc-400 dark:text-zinc-500">
                             {att.size < 1024 * 1024
@@ -947,7 +947,7 @@ export function AddTaskModal({
                   </label>
                   {projectsLoading ? (
                     <div className="flex h-9 items-center gap-2 rounded-xl border border-zinc-200 bg-white px-3 dark:border-white/10 dark:bg-zinc-950">
-                      <div className="h-3 w-3 animate-spin rounded-full border-2 border-indigo-400 border-t-transparent" />
+                      <div className="h-3 w-3 animate-spin rounded-full border-2 border-zinc-400 border-t-transparent" />
                       <span className="text-[11px] text-zinc-400">Loading…</span>
                     </div>
                   ) : (
@@ -1038,7 +1038,7 @@ export function AddTaskModal({
                       onClick={() => setDueMode("date")}
                       className={`flex-1 rounded-xl border py-1.5 text-[11px] font-semibold transition-all ${
                         dueMode === "date"
-                          ? "border-indigo-300 bg-indigo-50 text-indigo-700 dark:border-indigo-900/40 dark:bg-indigo-950/30 dark:text-indigo-300"
+                          ? "border-zinc-300 bg-zinc-50 text-zinc-700 dark:border-zinc-900/40 dark:bg-zinc-950/30 dark:text-zinc-300"
                           : "border-zinc-200 bg-white text-zinc-500 dark:border-white/[0.08] dark:bg-zinc-950/50 dark:text-zinc-400"
                       }`}
                     >
@@ -1050,7 +1050,7 @@ export function AddTaskModal({
                       type="date"
                       value={dueDate}
                       onChange={(e) => setDueDate(e.target.value)}
-                      className="w-full rounded-xl border border-zinc-200 bg-white p-2 text-xs font-semibold text-zinc-700 outline-none focus:border-indigo-300 dark:border-white/10 dark:bg-zinc-950 dark:text-zinc-200"
+                      className="w-full rounded-xl border border-zinc-200 bg-white p-2 text-xs font-semibold text-zinc-700 outline-none focus:border-zinc-300 dark:border-white/10 dark:bg-zinc-950 dark:text-zinc-200"
                     />
                   )}
                 </div>

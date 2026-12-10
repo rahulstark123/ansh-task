@@ -93,7 +93,7 @@ export default function CategoriesSettingsPage() {
         <div className="lg:col-span-5 space-y-4">
           <div className="rounded-2xl border border-zinc-200 bg-white p-5 dark:border-white/[0.06] dark:bg-zinc-900/50">
             <h3 className="text-xs font-bold text-zinc-800 dark:text-zinc-200 uppercase tracking-wider mb-4 flex items-center gap-1.5">
-              <FolderIcon className="h-4 w-4 text-indigo-500" />
+              <FolderIcon className="h-4 w-4 text-zinc-500" />
               Add New Category
             </h3>
             
@@ -137,7 +137,7 @@ export default function CategoriesSettingsPage() {
 
             {loading && customCategories.length === 0 ? (
               <div className="flex h-32 items-center justify-center">
-                <div className="h-6 w-6 animate-spin rounded-full border-2 border-indigo-500 border-t-transparent" />
+                <div className="h-6 w-6 animate-spin rounded-full border-2 border-zinc-500 border-t-transparent" />
               </div>
             ) : (
               <div className="divide-y divide-zinc-100 dark:divide-white/5 max-h-[400px] overflow-y-auto pr-1 scrollbar-thin">
@@ -147,7 +147,7 @@ export default function CategoriesSettingsPage() {
                     className="flex items-center justify-between py-3 group first:pt-0 last:pb-0"
                   >
                     <div className="flex items-center gap-3">
-                      <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-zinc-50 dark:bg-zinc-800 text-zinc-400 group-hover:text-indigo-500 transition-colors">
+                      <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-zinc-50 dark:bg-zinc-800 text-zinc-400 group-hover:text-zinc-500 transition-colors">
                         <FolderIcon className="h-4 w-4" />
                       </div>
                       <span className="text-xs font-bold text-zinc-700 dark:text-zinc-200">

@@ -26,7 +26,7 @@ function getStatusOption(statusId: string, index: number) {
     return { value: "todo", label: "To Do", dot: "bg-zinc-400", activeColor: "border-zinc-300 bg-zinc-50 text-zinc-700 dark:border-zinc-800 dark:bg-zinc-900 dark:text-zinc-300" };
   }
   if (statusId === "in_progress") {
-    return { value: "in_progress", label: "In Progress", dot: "bg-teal-500", activeColor: "border-teal-300 bg-teal-50/50 text-teal-700 dark:border-teal-900/40 dark:bg-teal-950/20 dark:text-teal-300" };
+    return { value: "in_progress", label: "In Progress", dot: "bg-zinc-500", activeColor: "border-zinc-300 bg-zinc-50/50 text-zinc-700 dark:border-zinc-900/40 dark:bg-zinc-950/20 dark:text-zinc-300" };
   }
   if (statusId === "blocked") {
     return { value: "blocked", label: "Blocked", dot: "bg-rose-500", activeColor: "border-rose-300 bg-rose-50/50 text-rose-700 dark:border-rose-900/40 dark:bg-rose-950/20 dark:text-rose-300" };
@@ -45,11 +45,11 @@ function getStatusOption(statusId: string, index: number) {
 
   // Cycle colors: indigo, purple, amber, fuchsia, cyan
   const colors = [
-    { dot: "bg-indigo-500", activeColor: "border-indigo-300 bg-indigo-50/50 text-indigo-700 dark:border-indigo-900/40 dark:bg-indigo-950/20 dark:text-indigo-300" },
-    { dot: "bg-purple-500", activeColor: "border-purple-300 bg-purple-50/50 text-purple-700 dark:border-purple-900/40 dark:bg-purple-950/20 dark:text-purple-300" },
+    { dot: "bg-zinc-500", activeColor: "border-zinc-300 bg-zinc-50/50 text-zinc-700 dark:border-zinc-900/40 dark:bg-zinc-950/20 dark:text-zinc-300" },
+    { dot: "bg-zinc-500", activeColor: "border-zinc-300 bg-zinc-50/50 text-zinc-700 dark:border-zinc-900/40 dark:bg-zinc-950/20 dark:text-zinc-300" },
     { dot: "bg-amber-500", activeColor: "border-amber-300 bg-amber-50/50 text-amber-700 dark:border-amber-900/40 dark:bg-amber-950/20 dark:text-amber-300" },
-    { dot: "bg-fuchsia-500", activeColor: "border-fuchsia-300 bg-fuchsia-50/50 text-fuchsia-700 dark:border-fuchsia-900/40 dark:bg-fuchsia-950/20 dark:text-fuchsia-300" },
-    { dot: "bg-cyan-500", activeColor: "border-cyan-300 bg-cyan-50/50 text-cyan-700 dark:border-cyan-900/40 dark:bg-cyan-950/20 dark:text-cyan-300" },
+    { dot: "bg-zinc-500", activeColor: "border-zinc-300 bg-zinc-50/50 text-zinc-700 dark:border-zinc-900/40 dark:bg-zinc-950/20 dark:text-zinc-300" },
+    { dot: "bg-zinc-500", activeColor: "border-zinc-300 bg-zinc-50/50 text-zinc-700 dark:border-zinc-900/40 dark:bg-zinc-950/20 dark:text-zinc-300" },
   ];
 
   return {
@@ -180,7 +180,7 @@ export default function WorkspaceDefaultsPage() {
                     className={[
                       "flex items-center justify-center gap-2 rounded-xl border p-3.5 text-xs font-bold transition-all hover:scale-[1.01] active:scale-[0.99]",
                       selected
-                        ? `${opt.activeColor} border-2 ring-2 ring-indigo-400/10`
+                        ? `${opt.activeColor} border-2 ring-2 ring-zinc-400/10`
                         : "border-zinc-200 bg-white text-zinc-500 hover:border-zinc-300 dark:border-white/[0.08] dark:bg-zinc-950/30 dark:text-zinc-450 dark:hover:border-zinc-700",
                     ].join(" ")}
                   >
@@ -209,7 +209,7 @@ export default function WorkspaceDefaultsPage() {
                     className={[
                       "flex items-center justify-center gap-2 rounded-xl border px-4 py-2.5 text-xs font-bold transition-all hover:scale-[1.01] active:scale-[0.99] min-w-[110px] cursor-pointer",
                       selected
-                        ? `${opt.activeColor} border-2 ring-2 ring-indigo-400/10`
+                        ? `${opt.activeColor} border-2 ring-2 ring-zinc-400/10`
                         : "border-zinc-200 bg-white text-zinc-500 hover:border-zinc-300 dark:border-white/[0.08] dark:bg-zinc-950/30 dark:text-zinc-400 dark:hover:border-zinc-700",
                     ].join(" ")}
                   >
@@ -259,11 +259,11 @@ export default function WorkspaceDefaultsPage() {
                     className={[
                       "rounded-xl border px-3.5 py-1.5 text-xs font-bold transition-all hover:scale-[1.01] active:scale-[0.99]",
                       active
-                        ? "border-indigo-200 bg-indigo-50 text-indigo-700 dark:border-indigo-900/40 dark:bg-indigo-950/30 dark:text-indigo-300"
+                        ? "border-zinc-200 bg-zinc-50 text-zinc-700 dark:border-zinc-900/40 dark:bg-zinc-950/30 dark:text-zinc-300"
                         : "border-zinc-200 bg-white text-zinc-500 hover:border-zinc-350 dark:border-white/[0.06] dark:bg-zinc-900 dark:text-zinc-400 dark:hover:border-zinc-700",
                     ].join(" ")}
                   >
-                    {active && <span className="mr-1.5 text-indigo-400">✓</span>}
+                    {active && <span className="mr-1.5 text-zinc-400">✓</span>}
                     {lbl}
                   </button>
                 );

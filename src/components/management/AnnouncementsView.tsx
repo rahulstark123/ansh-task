@@ -111,17 +111,17 @@ function AnnouncementCard({
       animate={{ opacity: 1, y: 0 }}
       className={`flex h-full min-h-[280px] flex-col rounded-2xl border bg-white p-5 shadow-sm transition-all hover:shadow-md dark:bg-zinc-900/70 ${
         item.pinned && !item.archived
-          ? "border-teal-500/30 ring-1 ring-teal-500/10 dark:border-teal-600/40"
+          ? "border-zinc-500/30 ring-1 ring-zinc-500/10 dark:border-zinc-600/40"
           : "border-zinc-200 dark:border-white/10"
       }`}
     >
       <div className="flex items-start justify-between gap-3">
-        <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-teal-500/10 text-teal-600 dark:text-teal-400">
+        <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-zinc-500/10 text-zinc-600 dark:text-zinc-400">
           <MegaphoneIcon className="h-5 w-5" />
         </div>
         <div className="flex flex-wrap justify-end gap-1.5">
           {item.pinned && !item.archived && (
-            <span className="inline-flex items-center gap-1 rounded-full bg-teal-500/10 px-2 py-0.5 text-[10px] font-black uppercase tracking-wider text-teal-700 dark:text-teal-300">
+            <span className="inline-flex items-center gap-1 rounded-full bg-zinc-500/10 px-2 py-0.5 text-[10px] font-black uppercase tracking-wider text-zinc-700 dark:text-zinc-300">
               <BookmarkSolidIcon className="h-3 w-3" />
               Pinned
             </span>
@@ -421,7 +421,7 @@ export function AnnouncementsView() {
       <div className="shrink-0 border-b border-zinc-200/80 bg-white px-6 py-5 dark:border-white/[0.06] dark:bg-zinc-950/90 backdrop-blur-sm z-20 shadow-sm">
         <div className="flex flex-col gap-4 xl:flex-row xl:items-center xl:justify-between">
           <div className="flex items-center gap-3">
-            <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-gradient-to-br from-teal-500 to-emerald-600 text-white shadow-md">
+            <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-zinc-900 text-white shadow-md">
               <MegaphoneIcon className="h-5 w-5" />
             </div>
             <div>
@@ -455,12 +455,12 @@ export function AnnouncementsView() {
               <button
                 type="button"
                 onClick={() => setIsCopilotOpen(true)}
-                className="relative inline-flex h-9 items-center gap-2 overflow-hidden rounded-lg bg-white px-3.5 text-xs font-bold text-zinc-800 shadow-sm transition-all hover:bg-stone-50/50 hover:scale-105 active:scale-95 dark:bg-zinc-900 dark:text-zinc-100 cursor-pointer border border-indigo-400/50"
+                className="relative inline-flex h-9 items-center gap-2 overflow-hidden rounded-lg bg-white px-3.5 text-xs font-bold text-zinc-800 shadow-sm transition-all hover:bg-stone-50/50 hover:scale-105 active:scale-95 dark:bg-zinc-900 dark:text-zinc-100 cursor-pointer border border-zinc-400/50"
               >
-                <div className="absolute inset-0 bg-gradient-to-r from-indigo-500/10 to-purple-500/10 animate-pulse" />
-                <RobotIcon className="h-4 w-4 text-indigo-500 dark:text-indigo-400 shrink-0" />
-                <span className="relative bg-gradient-to-r from-indigo-600 to-purple-600 bg-clip-text text-transparent dark:from-indigo-400 dark:to-purple-400">
-                  ANSH Copilot
+                <div className="absolute inset-0 bg-zinc-500/10 animate-pulse" />
+                <RobotIcon className="h-4 w-4 text-zinc-500 dark:text-zinc-400 shrink-0" />
+                <span className="relative text-foreground">
+                  TasksOS Copilot
                 </span>
               </button>
             )}

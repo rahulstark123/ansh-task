@@ -19,29 +19,29 @@ const SLIDES = [
       <>
         Elevate your
         <br />
-        <span className="bg-gradient-to-r from-teal-400 to-cyan-400 bg-clip-text text-transparent">
+        <span className="text-foreground">
           Task Management
         </span>
         <br />
-        <span className="text-blue-500">with ANSH</span>
+        <span className="text-zinc-500">with TasksOS</span>
       </>
     ),
     copy: "Focus on what actually matters. Let our system automatically track priorities, set reminders, and organize your day without the manual busywork.",
   },
   {
     id: 1,
-    badge: "ANSH Copilot",
+    badge: "TasksOS Copilot",
     badgeIcon: SparklesIcon,
-    badgeColor: "text-indigo-400",
+    badgeColor: "text-zinc-400",
     title: (
       <>
         Supercharge with
         <br />
-        <span className="bg-gradient-to-r from-purple-400 to-indigo-400 bg-clip-text text-transparent">
+        <span className="text-foreground">
           Built-in AI Copilot
         </span>
         <br />
-        <span className="text-indigo-500">intelligence</span>
+        <span className="text-zinc-500">intelligence</span>
       </>
     ),
     copy: "Generate subtasks, summarize project status, draft announcements, and organize workloads instantly with intelligent AI assistance.",
@@ -55,7 +55,7 @@ const SLIDES = [
       <>
         Track progress
         <br />
-        <span className="bg-gradient-to-r from-orange-400 to-amber-400 bg-clip-text text-transparent">
+        <span className="text-foreground">
           Without friction
         </span>
         <br />
@@ -229,13 +229,13 @@ export default function SignupPage() {
                 >
                   <div className="absolute bottom-16 left-16 w-84 rounded-2xl border border-white/10 bg-zinc-900/85 p-5 shadow-2xl backdrop-blur-xl">
                     <div className="flex items-start gap-3">
-                      <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-gradient-to-tr from-purple-500 to-indigo-500 text-white shadow-md">
+                      <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-zinc-900 text-white shadow-md">
                         <SparklesIcon className="h-5 w-5" />
                       </div>
                       <div>
                         <div className="flex items-center gap-2">
-                          <p className="text-[13px] font-bold text-white">ANSH Copilot</p>
-                          <span className="rounded-full bg-indigo-500/20 px-2 py-0.5 text-[9px] font-bold text-indigo-300 border border-indigo-500/30">
+                          <p className="text-[13px] font-bold text-white">TasksOS Copilot</p>
+                          <span className="rounded-full bg-zinc-500/20 px-2 py-0.5 text-[9px] font-bold text-zinc-300 border border-zinc-500/30">
                             AI Active
                           </span>
                         </div>
@@ -264,7 +264,7 @@ export default function SignupPage() {
                     <p className="mt-2 text-sm font-bold text-white">Ship Task Dashboard</p>
                     <div className="mt-3 flex items-center justify-between">
                       <span className="rounded bg-rose-500/20 px-2 py-0.5 text-[10px] font-bold text-rose-300">High</span>
-                      <div className="flex h-5 w-5 items-center justify-center rounded-full bg-teal-600 text-[9px] font-bold text-white">ME</div>
+                      <div className="flex h-5 w-5 items-center justify-center rounded-full bg-zinc-600 text-[9px] font-bold text-white">ME</div>
                     </div>
                   </div>
                 </motion.div>
@@ -278,7 +278,7 @@ export default function SignupPage() {
               <button
                 key={s.id}
                 onClick={() => setCurrentSlide(i)}
-                className={`h-1.5 rounded-full transition-all ${currentSlide === i ? "w-8 bg-teal-500" : "w-4 bg-white/20 hover:bg-white/40"}`}
+                className={`h-1.5 rounded-full transition-all ${currentSlide === i ? "w-8 bg-zinc-500" : "w-4 bg-white/20 hover:bg-white/40"}`}
                 aria-label={`Go to slide ${i + 1}`}
               />
             ))}
@@ -296,7 +296,7 @@ export default function SignupPage() {
               Create your account
             </h2>
             <p className="mt-3 text-sm text-zinc-500">
-              Get started with your free ANSH workspace today.
+              Get started with your free TasksOS workspace today.
             </p>
           </div>
 
@@ -391,7 +391,7 @@ export default function SignupPage() {
                     value={fullName}
                     onChange={(e) => setFullName(e.target.value)}
                     placeholder="Alex Rivera"
-                    className="block w-full rounded-xl border border-zinc-300 bg-white px-4 py-3.5 text-sm text-zinc-900 shadow-[0_1px_2px_rgba(0,0,0,0.04)] outline-none transition-all placeholder:text-zinc-400 focus:border-teal-500 focus:ring-1 focus:ring-teal-500"
+                    className="block w-full rounded-xl border border-zinc-300 bg-white px-4 py-3.5 text-sm text-zinc-900 shadow-[0_1px_2px_rgba(0,0,0,0.04)] outline-none transition-all placeholder:text-zinc-400 focus:border-zinc-500 focus:ring-1 focus:ring-zinc-500"
                   />
                 </div>
               </div>
@@ -410,7 +410,7 @@ export default function SignupPage() {
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
                     placeholder="alex@example.com"
-                    className="block w-full rounded-xl border border-zinc-300 bg-white px-4 py-3.5 text-sm text-zinc-900 shadow-[0_1px_2px_rgba(0,0,0,0.04)] outline-none transition-all placeholder:text-zinc-400 focus:border-teal-500 focus:ring-1 focus:ring-teal-500"
+                    className="block w-full rounded-xl border border-zinc-300 bg-white px-4 py-3.5 text-sm text-zinc-900 shadow-[0_1px_2px_rgba(0,0,0,0.04)] outline-none transition-all placeholder:text-zinc-400 focus:border-zinc-500 focus:ring-1 focus:ring-zinc-500"
                   />
                 </div>
               </div>
@@ -428,7 +428,7 @@ export default function SignupPage() {
                     value={password}
                     onChange={(e) => setPassword(e.target.value)}
                     placeholder="Create a strong password"
-                    className="block w-full rounded-xl border border-zinc-300 bg-white pl-4 pr-10 py-3.5 text-sm text-zinc-900 shadow-[0_1px_2px_rgba(0,0,0,0.04)] outline-none transition-all placeholder:text-zinc-400 focus:border-teal-500 focus:ring-1 focus:ring-teal-500"
+                    className="block w-full rounded-xl border border-zinc-300 bg-white pl-4 pr-10 py-3.5 text-sm text-zinc-900 shadow-[0_1px_2px_rgba(0,0,0,0.04)] outline-none transition-all placeholder:text-zinc-400 focus:border-zinc-500 focus:ring-1 focus:ring-zinc-500"
                   />
                   <button
                     type="button"
@@ -507,7 +507,7 @@ export default function SignupPage() {
                     value={confirmPassword}
                     onChange={(e) => setConfirmPassword(e.target.value)}
                     placeholder="Repeat password"
-                    className="block w-full rounded-xl border border-zinc-300 bg-white pl-4 pr-10 py-3.5 text-sm text-zinc-900 shadow-[0_1px_2px_rgba(0,0,0,0.04)] outline-none transition-all placeholder:text-zinc-400 focus:border-teal-500 focus:ring-1 focus:ring-teal-500"
+                    className="block w-full rounded-xl border border-zinc-300 bg-white pl-4 pr-10 py-3.5 text-sm text-zinc-900 shadow-[0_1px_2px_rgba(0,0,0,0.04)] outline-none transition-all placeholder:text-zinc-400 focus:border-zinc-500 focus:ring-1 focus:ring-zinc-500"
                   />
                   <button
                     type="button"
@@ -537,7 +537,7 @@ export default function SignupPage() {
                   htmlFor="saathiCode"
                   className="block text-[10px] font-bold uppercase tracking-widest text-zinc-500"
                 >
-                  Helped by ANSH Saathi{" "}
+                  Helped by Saathi{" "}
                   <span className="font-medium normal-case tracking-normal text-zinc-400">
                     (optional)
                   </span>
@@ -552,7 +552,7 @@ export default function SignupPage() {
                     placeholder="Mention the Saathi Code here"
                     autoComplete="off"
                     maxLength={32}
-                    className="block w-full rounded-xl border border-zinc-300 bg-white px-4 py-3.5 text-sm text-zinc-900 shadow-[0_1px_2px_rgba(0,0,0,0.04)] outline-none transition-all placeholder:text-zinc-400 focus:border-teal-500 focus:ring-1 focus:ring-teal-500"
+                    className="block w-full rounded-xl border border-zinc-300 bg-white px-4 py-3.5 text-sm text-zinc-900 shadow-[0_1px_2px_rgba(0,0,0,0.04)] outline-none transition-all placeholder:text-zinc-400 focus:border-zinc-500 focus:ring-1 focus:ring-zinc-500"
                   />
                 </div>
               </div>
@@ -566,15 +566,15 @@ export default function SignupPage() {
                   onChange={(e) => setAcceptedTerms(e.target.checked)}
                   required
                   style={{ colorScheme: "light" }}
-                  className="h-4 w-4 mt-0.5 rounded border border-zinc-300 bg-white text-teal-600 focus:ring-teal-500 accent-teal-600 cursor-pointer"
+                  className="h-4 w-4 mt-0.5 rounded border border-zinc-300 bg-white text-zinc-600 focus:ring-zinc-500 accent-zinc-600 cursor-pointer"
                 />
                 <label htmlFor="accept-terms" className="text-xs text-zinc-500 leading-normal font-medium cursor-pointer selection:bg-transparent">
                   I agree to the{" "}
-                  <Link href="/terms" target="_blank" className="font-bold text-teal-600 hover:text-teal-500 hover:underline">
+                  <Link href="/terms" target="_blank" className="font-bold text-zinc-600 hover:text-zinc-500 hover:underline">
                     Terms of Service
                   </Link>{" "}
                   and{" "}
-                  <Link href="/privacy" target="_blank" className="font-bold text-teal-600 hover:text-teal-500 hover:underline">
+                  <Link href="/privacy" target="_blank" className="font-bold text-zinc-600 hover:text-zinc-500 hover:underline">
                     Privacy Policy
                   </Link>
                   .
@@ -604,7 +604,7 @@ export default function SignupPage() {
 
             <p className="mt-10 text-center text-sm font-medium text-zinc-500">
               Already have an account?{" "}
-              <Link href="/login" className="font-bold text-teal-600 hover:text-teal-500">
+              <Link href="/login" className="font-bold text-zinc-600 hover:text-zinc-500">
                 Sign in
               </Link>
             </p>
@@ -612,7 +612,7 @@ export default function SignupPage() {
           
           <div className="pt-8 pb-4 text-center">
             <p className="text-xs text-zinc-400">
-              © 2026 ANSH Task. All rights reserved.
+              © 2026 TasksOS. All rights reserved.
             </p>
           </div>
 
@@ -636,7 +636,7 @@ export default function SignupPage() {
               className="w-full max-w-sm rounded-3xl border border-white/[0.08] bg-zinc-900/90 p-8 text-center shadow-2xl backdrop-blur-xl"
             >
               <div className="flex justify-center mb-6">
-                <div className="relative flex h-14 w-14 items-center justify-center rounded-2xl bg-teal-500/15 border border-teal-500/30 text-teal-400">
+                <div className="relative flex h-14 w-14 items-center justify-center rounded-2xl bg-zinc-500/15 border border-zinc-500/30 text-zinc-400">
                   <ArrowPathIcon className="h-6 w-6 animate-spin" />
                 </div>
               </div>

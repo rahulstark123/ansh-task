@@ -4,37 +4,37 @@
 
 :root {
   /* Crisp white base — sharp and professional */
-  --background: #f5f5f7;
-  --foreground: #111114;
-  --app-font-family: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --background: #ffffff;
+  --foreground: #0a0a0a;
+  --app-font-family: var(--font-instrument), ui-sans-serif, system-ui, sans-serif;
   --app-canvas-tint: var(--background);
 
-  --app-primary: #0d9488;
-  --app-primary-hover: #0f7669;
+  --app-primary: #0a0a0a;
+  --app-primary-hover: #0a0a0a;
   --app-primary-foreground: #ffffff;
-  --app-primary-soft: #f0fdfa;
-  --app-primary-soft-text: #0f766e;
-  --app-primary-soft-border: #99f6e4;
-  --app-primary-muted-icon: #0d9488;
+  --app-primary-soft: #f4f4f5;
+  --app-primary-soft-text: #0a0a0a;
+  --app-primary-soft-border: #e4e4e7;
+  --app-primary-muted-icon: #0a0a0a;
   --app-focus-border: #2dd4bf;
-  --app-ring: rgba(13, 148, 136, 0.22);
-  --app-row-hover: rgba(13, 148, 136, 0.05);
-  --app-gradient-from: #14b8a6;
-  --app-gradient-to: #0f7669;
+  --app-ring: rgba(10, 10, 10, 0.14);
+  --app-row-hover: rgba(10, 10, 10, 0.04);
+  --app-gradient-from: #0a0a0a;
+  --app-gradient-to: #0a0a0a;
 
   /* Sharper border colors */
-  --border-base: #e2e2e7;
-  --border-strong: #d1d1d8;
-  --border-subtle: #ebebef;
+  --border-base: #e4e4e7;
+  --border-strong: #d4d4d8;
+  --border-subtle: #f4f4f5;
 }
 
 .dark {
-  --background: #09090b;
-  --foreground: #f4f4f5;
+  --background: #000000;
+  --foreground: #fafafa;
   --app-canvas-tint: transparent;
-  --app-primary-soft: rgba(20, 184, 166, 0.10);
-  --app-primary-soft-text: #5eead4;
-  --app-primary-soft-border: rgba(255, 255, 255, 0.10);
+  --app-primary-soft: #18181b;
+  --app-primary-soft-text: #fafafa;
+  --app-primary-soft-border: #27272a;
   --app-row-hover: rgba(255, 255, 255, 0.045);
   --border-base: rgba(255,255,255,0.10);
   --border-strong: rgba(255,255,255,0.16);
@@ -44,9 +44,9 @@
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
-  --font-heading: var(--font-outfit), var(--font-inter), ui-sans-serif, system-ui,
-    sans-serif;
+  --font-sans: var(--font-instrument), ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-instrument), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, monospace;
 }
 
 html {
@@ -73,29 +73,20 @@ body {
   background: var(--background);
   color: var(--foreground);
   font-family: var(--app-font-family);
+  font-weight: 450;
+  font-feature-settings: "ss01";
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
 .dark body {
-  background:
-    radial-gradient(ellipse 120% 80% at 10% -10%, rgba(13, 148, 136, 0.14), transparent 42%),
-    radial-gradient(ellipse 90% 60% at 100% 100%, rgba(59, 130, 246, 0.06), transparent 40%),
-    #09090b;
-  background-attachment: fixed;
+  background: #000000;
 }
 
 /* Main column: clean, sharp light-mode with subtle tint */
 .app-main-column {
-  background-color: #f5f5f7;
-  background-image: linear-gradient(
-    175deg,
-    #f0fdfa 0%,
-    #f5f5f7 30%,
-    #f5f5f7 100%
-  );
-  background-repeat: no-repeat;
+  background-color: #ffffff;
 }
 
 .dark .app-main-column {
@@ -105,18 +96,18 @@ body {
 
 /* Sidebar — sharp light-mode background */
 .app-sidebar {
-  background-color: #e8e8ed;
-  background-image: linear-gradient(
-    180deg,
-    #e4f7f5 0%,
-    #e8e8ed 35%,
-    #e8e8ed 100%
-  );
+  background-color: #fafafa;
+  border-color: #e4e4e7;
 }
 
 .dark .app-sidebar {
-  background-color: rgba(9, 9, 11, 0.92) !important;
+  background-color: #000000 !important;
   background-image: none !important;
+}
+
+/* Solid primary surfaces: text stays readable when the primary flips to white in dark mode */
+.dark .bg-\[var\(--app-primary\)\].text-white {
+  color: #0a0a0a;
 }
 
 /* Sidebar nav — slim custom scrollbar (only when content overflows) */
@@ -428,3 +419,104 @@ input:-webkit-autofill:active {
   animation: border-rotate 3s linear infinite;
 }
 
+
+/* ------------------------------------------------------------------ */
+/* Rasim Labs design system — scoped to the public landing page (.rl) */
+/* Black, white and greys only. Instrument Sans + JetBrains Mono.     */
+/* ------------------------------------------------------------------ */
+.rl {
+  --rl-bg: #ffffff;
+  --rl-fg: #0a0a0a;
+  --rl-card: #ffffff;
+  --rl-primary: #0a0a0a;
+  --rl-primary-fg: #ffffff;
+  --rl-muted: #f4f4f5;
+  --rl-muted-fg: #44444d;
+  --rl-silver: #d4d4d8;
+  --rl-border: #e4e4e7;
+  --font-sans: var(--font-instrument), ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-instrument), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, monospace;
+  font-family: var(--font-sans);
+  font-weight: 450;
+  font-feature-settings: "ss01";
+  background: var(--rl-bg);
+  color: var(--rl-fg);
+}
+
+.dark .rl {
+  --rl-bg: #000000;
+  --rl-fg: #fafafa;
+  --rl-card: #09090b;
+  --rl-primary: #fafafa;
+  --rl-primary-fg: #0a0a0a;
+  --rl-muted: #18181b;
+  --rl-muted-fg: #b4b4bd;
+  --rl-silver: #3f3f46;
+  --rl-border: #27272a;
+}
+
+@theme inline {
+  --color-rl-bg: var(--rl-bg);
+  --color-rl-fg: var(--rl-fg);
+  --color-rl-card: var(--rl-card);
+  --color-rl-primary: var(--rl-primary);
+  --color-rl-primary-fg: var(--rl-primary-fg);
+  --color-rl-muted: var(--rl-muted);
+  --color-rl-muted-fg: var(--rl-muted-fg);
+  --color-rl-silver: var(--rl-silver);
+  --color-rl-border: var(--rl-border);
+}
+
+.rl h1,
+.rl h2,
+.rl h3,
+.rl h4 {
+  text-wrap: balance;
+}
+
+.rl-hero-mesh {
+  background:
+    radial-gradient(60% 55% at 50% 0%, rgb(0 0 0 / 0.1), transparent 75%),
+    linear-gradient(180deg, #f1f1f3 0%, #ffffff 75%);
+}
+
+.dark .rl-hero-mesh {
+  background: radial-gradient(50% 45% at 50% 0%, rgb(255 255 255 / 0.08), transparent 70%);
+}
+
+.rl-bg-grid {
+  background-image:
+    linear-gradient(to right, var(--rl-border) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--rl-border) 1px, transparent 1px);
+  background-size: 56px 56px;
+  mask-image: radial-gradient(ellipse 70% 60% at 50% 0%, black 30%, transparent 75%);
+  -webkit-mask-image: radial-gradient(ellipse 70% 60% at 50% 0%, black 30%, transparent 75%);
+}
+
+.rl-bg-grid-dark {
+  background-image:
+    linear-gradient(to right, rgb(255 255 255 / 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(255 255 255 / 0.08) 1px, transparent 1px);
+  background-size: 56px 56px;
+  mask-image: radial-gradient(ellipse 70% 60% at 50% 0%, black 30%, transparent 75%);
+  -webkit-mask-image: radial-gradient(ellipse 70% 60% at 50% 0%, black 30%, transparent 75%);
+}
+
+.rl-text-gradient {
+  background-image: linear-gradient(180deg, #0a0a0a 0%, #52525b 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.dark .rl-text-gradient {
+  background-image: linear-gradient(180deg, #ffffff 0%, #71717a 100%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rl * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

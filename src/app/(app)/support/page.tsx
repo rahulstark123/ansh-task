@@ -241,7 +241,7 @@ export default function SupportPage() {
       case "Low":
         return "bg-zinc-100 text-zinc-700 dark:bg-zinc-800 dark:text-zinc-300";
       case "Medium":
-        return "bg-blue-50 text-blue-700 dark:bg-blue-950/30 dark:text-blue-300";
+        return "bg-zinc-50 text-zinc-700 dark:bg-zinc-950/30 dark:text-zinc-300";
       case "High":
         return "bg-amber-50 text-amber-700 dark:bg-amber-950/30 dark:text-amber-300";
       case "Urgent":
@@ -297,7 +297,7 @@ export default function SupportPage() {
     <div className="mx-auto max-w-6xl px-6 py-10 lg:px-10">
       
       {/* Header Banner */}
-      <div className="relative overflow-hidden rounded-3xl bg-gradient-to-r from-[var(--app-primary)] to-[var(--app-primary-hover)] p-8 text-white shadow-xl">
+      <div className="relative overflow-hidden rounded-3xl bg-[var(--app-primary)] p-8 text-white shadow-xl">
         <div className="relative z-10 max-w-2xl">
           <div className="inline-flex items-center gap-2 rounded-full bg-white/20 px-3 py-1 text-xs font-semibold backdrop-blur-md">
             <LifebuoyIcon className="h-4 w-4" />
@@ -306,7 +306,7 @@ export default function SupportPage() {
           <h1 className="mt-4 font-heading text-3xl font-extrabold tracking-tight md:text-4xl">
             How can we help you today?
           </h1>
-          <p className="mt-2 text-sm text-teal-50/80">
+          <p className="mt-2 text-sm text-zinc-50/80">
             Submit a support request to our engineering team or track the status of your existing requests.
           </p>
         </div>
@@ -421,7 +421,7 @@ export default function SupportPage() {
                     {files.map((fileItem, idx) => (
                       <div key={idx} className="flex items-center justify-between gap-2 rounded-xl border border-zinc-200 bg-zinc-50 p-2.5 dark:border-white/5 dark:bg-zinc-900/40">
                         <div className="flex min-w-0 flex-1 items-center gap-2">
-                          <PaperClipIcon className="h-4 w-4 shrink-0 text-indigo-500" />
+                          <PaperClipIcon className="h-4 w-4 shrink-0 text-zinc-500" />
                           <span
                             className="truncate text-[11px] font-semibold dark:text-zinc-300"
                             title={fileItem.name}
@@ -524,7 +524,7 @@ export default function SupportPage() {
             {loading ? (
               <div className="flex h-48 items-center justify-center">
                 <div className="flex flex-col items-center gap-3">
-                  <div className="h-6 w-6 animate-spin rounded-full border-2 border-indigo-500 border-t-transparent" />
+                  <div className="h-6 w-6 animate-spin rounded-full border-2 border-zinc-500 border-t-transparent" />
                   <span className="text-xs text-zinc-450">Loading ticket history…</span>
                 </div>
               </div>
@@ -646,7 +646,7 @@ export default function SupportPage() {
                   >
                     Replies
                     {replies.length > 0 && (
-                      <span className="rounded-full bg-teal-500/15 px-1.5 py-0.5 text-[9px] font-black text-teal-700 dark:text-teal-300">
+                      <span className="rounded-full bg-zinc-500/15 px-1.5 py-0.5 text-[9px] font-black text-zinc-700 dark:text-zinc-300">
                         {replies.length}
                       </span>
                     )}
@@ -659,7 +659,7 @@ export default function SupportPage() {
                 {modalTab === "details" ? (
                   <div className="min-w-0 space-y-4">
                     {/* Ticket summary */}
-                    <div className="min-w-0 rounded-xl border border-zinc-200/80 bg-gradient-to-br from-stone-50 to-zinc-50/80 p-4 dark:border-white/[0.06] dark:from-zinc-900/60 dark:to-zinc-950/40">
+                    <div className="min-w-0 rounded-xl border border-zinc-200/80 bg-gradient-to-br from-stone-50 to-zinc-50/80 p-4 dark:border-white/[0.06]">
                       <dl className="grid min-w-0 grid-cols-1 gap-3 sm:grid-cols-2">
                         <div className="min-w-0 sm:col-span-2">
                           <dt className="text-[10px] font-bold uppercase tracking-wider text-zinc-400 dark:text-zinc-500">
@@ -772,7 +772,7 @@ export default function SupportPage() {
                                 href={resolvedUrl}
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                className="group flex overflow-hidden rounded-xl border border-zinc-200/80 bg-white transition-all hover:border-indigo-300 hover:shadow-md dark:border-white/[0.08] dark:bg-zinc-900/50 dark:hover:border-indigo-500/40"
+                                className="group flex overflow-hidden rounded-xl border border-zinc-200/80 bg-white transition-all hover:border-zinc-300 hover:shadow-md dark:border-white/[0.08] dark:bg-zinc-900/50 dark:hover:border-zinc-500/40"
                               >
                                 {isImage ? (
                                   <div className="flex w-full flex-col">
@@ -785,7 +785,7 @@ export default function SupportPage() {
                                       />
                                     </div>
                                     <div className="flex items-center gap-2 border-t border-zinc-100 px-3 py-2 dark:border-white/5">
-                                      <PaperClipIcon className="h-3.5 w-3.5 shrink-0 text-indigo-500" />
+                                      <PaperClipIcon className="h-3.5 w-3.5 shrink-0 text-zinc-500" />
                                       <span className="truncate text-[10px] font-bold text-zinc-700 dark:text-zinc-300">
                                         {name}
                                       </span>
@@ -793,8 +793,8 @@ export default function SupportPage() {
                                   </div>
                                 ) : (
                                   <div className="flex w-full items-center gap-2.5 px-3 py-3">
-                                    <PaperClipIcon className="h-4 w-4 shrink-0 text-indigo-500" />
-                                    <span className="truncate text-[11px] font-bold text-zinc-700 group-hover:text-indigo-600 dark:text-zinc-300 dark:group-hover:text-indigo-400">
+                                    <PaperClipIcon className="h-4 w-4 shrink-0 text-zinc-500" />
+                                    <span className="truncate text-[11px] font-bold text-zinc-700 group-hover:text-zinc-600 dark:text-zinc-300 dark:group-hover:text-zinc-400">
                                       {name}
                                     </span>
                                   </div>
@@ -810,7 +810,7 @@ export default function SupportPage() {
                   <div className="flex h-full min-h-[200px] flex-col">
                     {loadingReplies ? (
                       <div className="flex flex-1 items-center justify-center py-8">
-                        <div className="h-5 w-5 animate-spin rounded-full border-2 border-teal-500 border-t-transparent" />
+                        <div className="h-5 w-5 animate-spin rounded-full border-2 border-zinc-500 border-t-transparent" />
                       </div>
                     ) : replies.length === 0 ? (
                       <p className="rounded-xl bg-zinc-50 p-4 text-center text-[11px] text-zinc-500 dark:bg-zinc-900/40">
@@ -826,12 +826,12 @@ export default function SupportPage() {
                             <div
                               className={`min-w-0 max-w-[90%] overflow-hidden rounded-xl p-3 text-xs ${
                                 r.authorRole === "admin"
-                                  ? "bg-teal-500/10 text-zinc-700 dark:text-zinc-300"
+                                  ? "bg-zinc-500/10 text-zinc-700 dark:text-zinc-300"
                                   : "bg-zinc-100 text-zinc-700 dark:bg-zinc-800 dark:text-zinc-300"
                               }`}
                             >
                               <p className="truncate font-semibold text-zinc-800 dark:text-zinc-100">
-                                {r.authorName || (r.authorRole === "admin" ? "ANSH Support" : "You")}
+                                {r.authorName || (r.authorRole === "admin" ? "Support" : "You")}
                               </p>
                               <p className="mt-1 break-words text-[11px] leading-relaxed whitespace-pre-wrap [overflow-wrap:anywhere]">
                                 {r.message}

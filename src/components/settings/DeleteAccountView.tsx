@@ -9,7 +9,7 @@ export function DeleteAccountView() {
       <SettingsPageHeader
         eyebrow="Account Settings"
         title="Delete Account"
-        description="Request permanent deletion of your ANSH Task account and associated data."
+        description="Request permanent deletion of your TasksOS account and associated data."
       />
 
       <div className="max-w-4xl">
@@ -20,7 +20,7 @@ export function DeleteAccountView() {
               <UserXIcon className="h-5 w-5" />
             </div>
             <h2 className="text-sm font-extrabold uppercase tracking-wider text-zinc-800 dark:text-zinc-100">
-              DELETE YOUR ANSH TASK ACCOUNT
+              DELETE YOUR TASKSOS ACCOUNT
             </h2>
           </div>
 
@@ -28,13 +28,13 @@ export function DeleteAccountView() {
           <div className="p-6 sm:p-8 space-y-6">
             <div className="space-y-4">
               <p className="text-sm leading-relaxed text-zinc-600 dark:text-zinc-400">
-                If you would like to delete your ANSH Task account and associated data, please send an email from your registered email address to:
+                If you would like to delete your TasksOS account and associated data, please send an email from your registered email address to:
               </p>
 
               <div>
                 <a
                   href="mailto:support@anshapps.com?subject=Account%20Deletion%20Request"
-                  className="inline-flex items-center gap-2 rounded-2xl border border-teal-200/80 bg-teal-50/30 px-5 py-3 text-sm font-bold text-teal-600 transition-all hover:bg-teal-50/70 hover:border-teal-300 dark:border-teal-500/20 dark:bg-teal-950/10 dark:text-teal-400 dark:hover:bg-teal-950/20"
+                  className="inline-flex items-center gap-2 rounded-2xl border border-zinc-200/80 bg-zinc-50/30 px-5 py-3 text-sm font-bold text-zinc-600 transition-all hover:bg-zinc-50/70 hover:border-zinc-300 dark:border-zinc-500/20 dark:bg-zinc-950/10 dark:text-zinc-400 dark:hover:bg-zinc-950/20"
                 >
                   <EnvelopeIcon className="h-4.5 w-4.5" />
                   support@anshapps.com
@@ -88,7 +88,7 @@ export function DeleteAccountView() {
                 If you have any questions regarding account deletion, please contact us at{" "}
                 <a
                   href="mailto:support@anshapps.com"
-                  className="font-semibold text-teal-600 hover:underline dark:text-teal-400"
+                  className="font-semibold text-zinc-600 hover:underline dark:text-zinc-400"
                 >
                   support@anshapps.com
                 </a>

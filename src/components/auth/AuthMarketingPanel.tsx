@@ -14,34 +14,34 @@ const SLIDES = [
     id: 0,
     badge: "Smart Workflows",
     badgeIcon: BoltIcon,
-    badgeColor: "text-orange-400",
+    badgeColor: "text-zinc-300",
     title: (
       <>
         Elevate your
         <br />
-        <span className="bg-gradient-to-r from-teal-400 to-cyan-400 bg-clip-text text-transparent">
+        <span className="text-white">
           Task Management
         </span>
         <br />
-        <span className="text-blue-500">with ANSH</span>
+        <span className="text-zinc-400">with TasksOS</span>
       </>
     ),
     copy: "Focus on what actually matters. Let our system automatically track priorities, set reminders, and organize your day without the manual busywork.",
   },
   {
     id: 1,
-    badge: "ANSH Copilot",
+    badge: "TasksOS Copilot",
     badgeIcon: SparklesIcon,
-    badgeColor: "text-indigo-400",
+    badgeColor: "text-zinc-400",
     title: (
       <>
         Supercharge with
         <br />
-        <span className="bg-gradient-to-r from-purple-400 to-indigo-400 bg-clip-text text-transparent">
+        <span className="text-white">
           Built-in AI Copilot
         </span>
         <br />
-        <span className="text-indigo-500">intelligence</span>
+        <span className="text-zinc-400">intelligence</span>
       </>
     ),
     copy: "Generate subtasks, summarize project status, draft announcements, and organize workloads instantly with intelligent AI assistance.",
@@ -50,16 +50,16 @@ const SLIDES = [
     id: 2,
     badge: "Visual Boards",
     badgeIcon: SquaresPlusIcon,
-    badgeColor: "text-rose-400",
+    badgeColor: "text-zinc-300",
     title: (
       <>
         Track progress
         <br />
-        <span className="bg-gradient-to-r from-orange-400 to-amber-400 bg-clip-text text-transparent">
+        <span className="text-white">
           Without friction
         </span>
         <br />
-        <span className="text-rose-500">beautifully</span>
+        <span className="text-zinc-400">beautifully</span>
       </>
     ),
     copy: "Visualize your workload using lightning-fast Kanban boards. Drag, drop, and complete tasks effortlessly with real-time updates.",
@@ -151,13 +151,13 @@ export function AuthMarketingPanel() {
               >
                 <div className="absolute bottom-16 left-16 w-84 rounded-2xl border border-white/10 bg-zinc-900/85 p-5 shadow-2xl backdrop-blur-xl">
                   <div className="flex items-start gap-3">
-                    <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-gradient-to-tr from-purple-500 to-indigo-500 text-white shadow-md">
+                    <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-zinc-900 text-white shadow-md">
                       <SparklesIcon className="h-5 w-5" />
                     </div>
                     <div>
                       <div className="flex items-center gap-2">
-                        <p className="text-[13px] font-bold text-white">ANSH Copilot</p>
-                        <span className="rounded-full bg-indigo-500/20 px-2 py-0.5 text-[9px] font-bold text-indigo-300 border border-indigo-500/30">
+                        <p className="text-[13px] font-bold text-white">TasksOS Copilot</p>
+                        <span className="rounded-full bg-zinc-500/20 px-2 py-0.5 text-[9px] font-bold text-zinc-300 border border-zinc-500/30">
                           AI Active
                         </span>
                       </div>
@@ -187,7 +187,7 @@ export function AuthMarketingPanel() {
                   <p className="mt-2 text-sm font-bold text-white">Ship Task Dashboard</p>
                   <div className="mt-3 flex items-center justify-between">
                     <span className="rounded bg-rose-500/20 px-2 py-0.5 text-[10px] font-bold text-rose-300">High</span>
-                    <div className="flex h-5 w-5 items-center justify-center rounded-full bg-teal-600 text-[9px] font-bold text-white">
+                    <div className="flex h-5 w-5 items-center justify-center rounded-full bg-zinc-600 text-[9px] font-bold text-white">
                       ME
                     </div>
                   </div>
@@ -203,7 +203,7 @@ export function AuthMarketingPanel() {
               key={item.id}
               onClick={() => setCurrentSlide(index)}
               className={`h-1.5 rounded-full transition-all ${
-                currentSlide === index ? "w-8 bg-teal-500" : "w-4 bg-white/20 hover:bg-white/40"
+                currentSlide === index ? "w-8 bg-zinc-500" : "w-4 bg-white/20 hover:bg-white/40"
               }`}
               aria-label={`Go to slide ${index + 1}`}
             />

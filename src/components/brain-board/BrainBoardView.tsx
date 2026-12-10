@@ -56,17 +56,17 @@ const COLOR_OPTIONS = [
   },
   {
     name: "Blue",
-    value: "bg-sky-50 border-sky-350 text-sky-950 dark:bg-sky-950/30 dark:border-sky-700/50 dark:text-sky-100 shadow-[0_6px_20px_rgba(14,165,233,0.08)]",
-    dotClass: "bg-sky-400 dark:bg-sky-800",
+    value: "bg-zinc-50 border-zinc-350 text-zinc-950 dark:bg-zinc-950/30 dark:border-zinc-700/50 dark:text-zinc-100 shadow-[0_6px_20px_rgba(14,165,233,0.08)]",
+    dotClass: "bg-zinc-400 dark:bg-zinc-800",
   },
   {
     name: "Purple",
-    value: "bg-violet-50 border-violet-350 text-violet-950 dark:bg-violet-950/30 dark:border-violet-700/50 dark:text-violet-100 shadow-[0_6px_20px_rgba(139,92,246,0.08)]",
-    dotClass: "bg-violet-400 dark:bg-violet-800",
+    value: "bg-zinc-50 border-zinc-350 text-zinc-950 dark:bg-zinc-950/30 dark:border-zinc-700/50 dark:text-zinc-100 shadow-[0_6px_20px_rgba(10,10,10,0.08)]",
+    dotClass: "bg-zinc-400 dark:bg-zinc-800",
   },
   {
     name: "Green",
-    value: "bg-emerald-50 border-emerald-350 text-emerald-950 dark:bg-emerald-950/30 dark:border-emerald-700/50 dark:text-emerald-100 shadow-[0_6px_20px_rgba(16,185,129,0.08)]",
+    value: "bg-emerald-50 border-emerald-350 text-emerald-950 dark:bg-emerald-950/30 dark:border-emerald-700/50 dark:text-emerald-100 shadow-[0_6px_20px_rgba(10,10,10,0.08)]",
     dotClass: "bg-emerald-400 dark:bg-emerald-800",
   },
   {
@@ -310,7 +310,7 @@ export function BrainBoardView() {
     return (
       <div className="flex h-[calc(100vh-3.75rem)] w-full items-center justify-center bg-transparent dark:bg-zinc-950">
         <div className="flex flex-col items-center gap-3">
-          <div className="h-10 w-10 animate-spin rounded-full border-4 border-pink-500 border-t-transparent" />
+          <div className="h-10 w-10 animate-spin rounded-full border-4 border-zinc-500 border-t-transparent" />
           <span className="text-sm font-semibold text-zinc-500">Connecting to your brain board...</span>
         </div>
       </div>
@@ -325,7 +325,7 @@ export function BrainBoardView() {
         <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
           
           <div className="flex items-center gap-3">
-            <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br from-pink-500 to-rose-600 text-white shadow-md">
+            <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-zinc-900 text-white shadow-md">
               <SparklesIcon className="h-5 w-5" />
             </div>
             <div>
@@ -363,12 +363,12 @@ export function BrainBoardView() {
               <button
                 type="button"
                 onClick={() => setIsCopilotOpen(true)}
-                className="relative inline-flex h-9 items-center gap-2 overflow-hidden rounded-lg bg-white px-3.5 text-xs font-bold text-zinc-800 shadow-sm transition-all hover:bg-stone-50/50 hover:scale-105 active:scale-95 dark:bg-zinc-900 dark:text-zinc-100 cursor-pointer border border-indigo-400/50"
+                className="relative inline-flex h-9 items-center gap-2 overflow-hidden rounded-lg bg-white px-3.5 text-xs font-bold text-zinc-800 shadow-sm transition-all hover:bg-stone-50/50 hover:scale-105 active:scale-95 dark:bg-zinc-900 dark:text-zinc-100 cursor-pointer border border-zinc-400/50"
               >
-                <div className="absolute inset-0 bg-gradient-to-r from-indigo-500/10 to-purple-500/10 animate-pulse" />
-                <RobotIcon className="h-4 w-4 text-indigo-500 dark:text-indigo-400 shrink-0" />
-                <span className="relative bg-gradient-to-r from-indigo-600 to-purple-600 bg-clip-text text-transparent dark:from-indigo-400 dark:to-purple-400">
-                  ANSH Copilot
+                <div className="absolute inset-0 bg-zinc-500/10 animate-pulse" />
+                <RobotIcon className="h-4 w-4 text-zinc-500 dark:text-zinc-400 shrink-0" />
+                <span className="relative text-foreground">
+                  TasksOS Copilot
                 </span>
               </button>
             )}
@@ -396,7 +396,7 @@ export function BrainBoardView() {
           backgroundSize: "24px 24px",
         }}
       >
-        <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-white/10 to-transparent dark:from-zinc-950/10 z-0" />
+        <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-white/10 to-transparent z-0" />
         
         {/* Canvas Content Plane */}
         <div 
@@ -470,7 +470,7 @@ export function BrainBoardView() {
             animate={{ opacity: 1, scale: 1, y: 0 }}
             className="max-w-md text-center p-8 rounded-2xl border border-zinc-250 bg-white shadow-2xl shadow-zinc-950/10 dark:border-white/10 dark:bg-zinc-900/90 pointer-events-auto"
           >
-            <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-2xl bg-gradient-to-br from-pink-500 to-rose-600 text-white shadow-lg shadow-pink-500/20 mb-5">
+            <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-2xl bg-zinc-900 text-white shadow-lg shadow-zinc-500/20 mb-5">
               <SparklesIcon className="h-7 w-7 animate-pulse" />
             </div>
             <h3 className="font-heading text-base font-bold text-zinc-900 dark:text-zinc-50 tracking-tight">
@@ -549,7 +549,7 @@ export function BrainBoardView() {
             >
               <div className="flex items-center justify-between border-b border-zinc-100 pb-4 dark:border-white/5">
                 <div className="flex items-center gap-2">
-                  <SparklesIcon className="h-5 w-5 text-pink-500" />
+                  <SparklesIcon className="h-5 w-5 text-zinc-500" />
                   <h3 className="font-heading text-base font-bold text-zinc-900 dark:text-zinc-50">
                     {editingNote ? "Edit Sticky Note" : "Create Sticky Note"}
                   </h3>

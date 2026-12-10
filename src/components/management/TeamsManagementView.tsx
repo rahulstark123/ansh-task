@@ -439,12 +439,12 @@ function getAvatarInitials(name: string) {
 function getAvatarBgColor(name: string) {
   if (!name || name === "Unassigned") return "bg-zinc-500";
   const colors = [
-    "bg-indigo-600",
-    "bg-teal-600",
-    "bg-purple-600",
+    "bg-zinc-600",
+    "bg-zinc-600",
+    "bg-zinc-600",
     "bg-amber-600",
     "bg-rose-600",
-    "bg-sky-600",
+    "bg-zinc-600",
     "bg-emerald-600",
   ];
   let hash = 0;
@@ -1039,7 +1039,7 @@ export function TeamsManagementView() {
     return (
       <div className="flex h-[calc(100vh-3.75rem)] w-full items-center justify-center bg-transparent dark:bg-zinc-950">
         <div className="flex flex-col items-center gap-3">
-          <div className="h-10 w-10 animate-spin rounded-full border-4 border-teal-500 border-t-transparent" />
+          <div className="h-10 w-10 animate-spin rounded-full border-4 border-zinc-500 border-t-transparent" />
           <span className="text-sm font-semibold text-zinc-500">Loading team members...</span>
         </div>
       </div>
@@ -1053,7 +1053,7 @@ export function TeamsManagementView() {
       <div className="shrink-0 border-b border-zinc-200/80 bg-white px-6 py-4 dark:border-white/[0.06] dark:bg-zinc-950/80 backdrop-blur-sm z-20 shadow-sm">
         <div className="flex items-center justify-between">
           <div className="flex items-center gap-3">
-            <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br from-teal-500 to-emerald-600 text-white shadow-md">
+            <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-zinc-900 text-white shadow-md">
               <UserGroupIcon className="h-5 w-5" />
             </div>
             <div>
@@ -1151,7 +1151,7 @@ export function TeamsManagementView() {
                     >
                       <td className="max-w-0 px-6 py-4">
                         <div className="flex min-w-0 items-center gap-3">
-                          <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-zinc-200 to-zinc-300 text-xs font-bold text-zinc-700 dark:from-zinc-700 dark:to-zinc-800 dark:text-zinc-300">
+                          <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-zinc-200 to-zinc-300 text-xs font-bold text-zinc-700 dark:text-zinc-300">
                             {m.name.split(" ").map(n => n[0]).join("")}
                           </div>
                           <TruncateText text={m.name} className="font-bold text-zinc-900 dark:text-zinc-100" />
@@ -1173,7 +1173,7 @@ export function TeamsManagementView() {
                       </td>
                       <td className="max-w-0 px-6 py-4">
                         <span
-                          className="inline-block max-w-full truncate rounded-md border border-[var(--app-primary-soft-border)] bg-[var(--app-primary-soft)] px-2.5 py-0.5 text-[11px] font-bold text-[var(--app-primary-soft-text)] dark:border-teal-500/15 dark:bg-teal-950/35 dark:text-teal-100"
+                          className="inline-block max-w-full truncate rounded-md border border-[var(--app-primary-soft-border)] bg-[var(--app-primary-soft)] px-2.5 py-0.5 text-[11px] font-bold text-[var(--app-primary-soft-text)] dark:border-zinc-500/15 dark:bg-zinc-950/35 dark:text-zinc-100"
                           title={m.role}
                         >
                           {m.role}
@@ -1320,7 +1320,7 @@ export function TeamsManagementView() {
               {/* Header */}
               <div className="flex items-center justify-between border-b border-zinc-100 p-6 dark:border-white/5 bg-zinc-50/50 dark:bg-zinc-950/20">
                 <div className="flex min-w-0 flex-1 items-center gap-3">
-                  <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-[var(--app-gradient-from)] to-[var(--app-gradient-to)] text-sm font-bold text-white shadow-md">
+                  <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-[var(--app-primary)] text-sm font-bold text-white shadow-md">
                     {activeMember.name.split(" ").map(n => n[0]).join("")}
                   </div>
                   <div className="min-w-0 flex-1">
@@ -1328,7 +1328,7 @@ export function TeamsManagementView() {
                       {activeMember.name}
                     </h3>
                     <div className="mt-1 flex min-w-0 items-center gap-2">
-                      <span className="shrink-0 rounded-md border border-[var(--app-primary-soft-border)] bg-[var(--app-primary-soft)] px-2 py-0.5 text-[10px] font-bold text-[var(--app-primary-soft-text)] dark:border-teal-500/15 dark:bg-teal-950/35 dark:text-teal-100">
+                      <span className="shrink-0 rounded-md border border-[var(--app-primary-soft-border)] bg-[var(--app-primary-soft)] px-2 py-0.5 text-[10px] font-bold text-[var(--app-primary-soft-text)] dark:border-zinc-500/15 dark:bg-zinc-950/35 dark:text-zinc-100">
                         {activeMember.role}
                       </span>
                       <span className="min-w-0 truncate text-[10px] font-bold uppercase tracking-widest text-zinc-400 dark:text-zinc-500" title={activeMember.dept}>
@@ -1372,7 +1372,7 @@ export function TeamsManagementView() {
                 <button
                   type="button"
                   onClick={() => setIsSummaryOpen(true)}
-                  className="inline-flex items-center gap-1.5 rounded-lg border border-indigo-200/60 bg-indigo-50/20 hover:bg-indigo-100/30 dark:border-indigo-500/20 dark:bg-indigo-950/20 dark:hover:bg-indigo-900/20 px-2.5 py-1.5 text-[10px] font-bold text-indigo-600 dark:text-indigo-400 transition-colors cursor-pointer mb-1.5"
+                  className="inline-flex items-center gap-1.5 rounded-lg border border-zinc-200/60 bg-zinc-50/20 hover:bg-zinc-100/30 dark:border-zinc-500/20 dark:bg-zinc-950/20 dark:hover:bg-zinc-900/20 px-2.5 py-1.5 text-[10px] font-bold text-zinc-600 dark:text-zinc-400 transition-colors cursor-pointer mb-1.5"
                 >
                   <RobotIcon className="h-3 w-3" />
                   AI Summary
@@ -1411,7 +1411,7 @@ export function TeamsManagementView() {
                         </div>
                         <div className="flex items-center justify-between gap-3 border-t border-zinc-100 pt-3 text-xs dark:border-white/5">
                           <span className="shrink-0 text-zinc-400">Reports To</span>
-                          <span className="max-w-[60%] truncate rounded border border-[var(--app-primary-soft-border)] bg-[var(--app-primary-soft)] px-2 py-0.5 text-[11px] font-bold text-[var(--app-primary-soft-text)] dark:border-teal-500/15 dark:bg-teal-950/35" title={activeMember.reportsTo}>
+                          <span className="max-w-[60%] truncate rounded border border-[var(--app-primary-soft-border)] bg-[var(--app-primary-soft)] px-2 py-0.5 text-[11px] font-bold text-[var(--app-primary-soft-text)] dark:border-zinc-500/15 dark:bg-zinc-950/35" title={activeMember.reportsTo}>
                             {activeMember.reportsTo}
                           </span>
                         </div>
@@ -1463,7 +1463,7 @@ export function TeamsManagementView() {
                           setIsTaskModalOpen(true);
                         }}
                         disabled={!canCreateTasks}
-                        className="flex h-8 items-center gap-1.5 rounded-xl bg-teal-500 px-3 text-xs font-bold text-white shadow-sm hover:bg-teal-650 active:scale-95 transition-all disabled:cursor-not-allowed disabled:opacity-45"
+                        className="flex h-8 items-center gap-1.5 rounded-xl bg-zinc-500 px-3 text-xs font-bold text-white shadow-sm hover:bg-zinc-650 active:scale-95 transition-all disabled:cursor-not-allowed disabled:opacity-45"
                       >
                         <PlusIcon className="h-4 w-4" />
                         Add Task
@@ -1497,7 +1497,7 @@ export function TeamsManagementView() {
                             </div>
 
                             {/* Task Title */}
-                            <h5 className="mt-2 text-xs font-bold leading-snug tracking-tight text-zinc-900 group-hover:text-teal-500 dark:text-zinc-100 dark:group-hover:text-teal-400 transition-colors">
+                            <h5 className="mt-2 text-xs font-bold leading-snug tracking-tight text-zinc-900 group-hover:text-zinc-500 dark:text-zinc-100 dark:group-hover:text-zinc-400 transition-colors">
                               {task.title}
                             </h5>
 

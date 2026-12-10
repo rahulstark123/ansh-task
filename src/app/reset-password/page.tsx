@@ -135,7 +135,7 @@ export default function ResetPasswordPage() {
           {recoveryState === "checking" && (
             <div className="rounded-xl border border-zinc-200 bg-zinc-50 p-4 text-sm font-semibold text-zinc-600">
               <div className="flex items-center gap-3">
-                <ArrowPathIcon className="h-5 w-5 animate-spin text-teal-600" />
+                <ArrowPathIcon className="h-5 w-5 animate-spin text-zinc-600" />
                 Verifying your reset link...
               </div>
             </div>
@@ -181,7 +181,7 @@ export default function ResetPasswordPage() {
                     value={password}
                     onChange={(event) => setPassword(event.target.value)}
                     placeholder="Enter your new password"
-                    className="block w-full rounded-xl border border-zinc-300 bg-white py-3.5 pl-12 pr-12 text-sm text-zinc-900 shadow-[0_1px_2px_rgba(0,0,0,0.04)] outline-none transition-all placeholder:text-zinc-400 focus:border-teal-500 focus:ring-1 focus:ring-teal-500"
+                    className="block w-full rounded-xl border border-zinc-300 bg-white py-3.5 pl-12 pr-12 text-sm text-zinc-900 shadow-[0_1px_2px_rgba(0,0,0,0.04)] outline-none transition-all placeholder:text-zinc-400 focus:border-zinc-500 focus:ring-1 focus:ring-zinc-500"
                   />
                   <button
                     type="button"
@@ -210,7 +210,7 @@ export default function ResetPasswordPage() {
                     value={confirmPassword}
                     onChange={(event) => setConfirmPassword(event.target.value)}
                     placeholder="Repeat your new password"
-                    className="block w-full rounded-xl border border-zinc-300 bg-white py-3.5 pl-12 pr-12 text-sm text-zinc-900 shadow-[0_1px_2px_rgba(0,0,0,0.04)] outline-none transition-all placeholder:text-zinc-400 focus:border-teal-500 focus:ring-1 focus:ring-teal-500"
+                    className="block w-full rounded-xl border border-zinc-300 bg-white py-3.5 pl-12 pr-12 text-sm text-zinc-900 shadow-[0_1px_2px_rgba(0,0,0,0.04)] outline-none transition-all placeholder:text-zinc-400 focus:border-zinc-500 focus:ring-1 focus:ring-zinc-500"
                   />
                   <button
                     type="button"
@@ -251,7 +251,7 @@ export default function ResetPasswordPage() {
           <p className="text-center text-sm font-medium text-zinc-500">
             <Link
               href={recoveryState === "invalid" ? "/forgot-password" : "/login"}
-              className="font-bold text-teal-600 hover:text-teal-500"
+              className="font-bold text-zinc-600 hover:text-zinc-500"
             >
               {recoveryState === "invalid" ? "Request a new reset link" : "Back to Sign in"}
             </Link>
@@ -259,7 +259,7 @@ export default function ResetPasswordPage() {
 
           <div className="pt-8 pb-4 text-center">
             <p className="text-xs text-zinc-400">
-              © 2026 ANSH Task. All rights reserved.
+              © 2026 TasksOS. All rights reserved.
             </p>
           </div>
         </div>

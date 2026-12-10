@@ -53,7 +53,7 @@ export async function sendContactEmailViaSmtp(
   const transporter = createTransporter();
 
   const mail = {
-    from: `"ANSH Task" <${fromAddress}>`,
+    from: `"TasksOS" <${fromAddress}>`,
     to: SUPPORT_EMAIL,
     replyTo: `"${name}" <${fromEmail}>`,
     subject: `[Contact] ${subject}`,
@@ -87,7 +87,7 @@ export async function sendContactEmailViaSmtp(
       // If alias From fails, retry using authenticated mailbox address
       if (fromAddress.toLowerCase() !== smtpUser.toLowerCase()) {
         console.warn("SMTP: retry send using SMTP_USER as From address");
-        await transporter.sendMail({ ...mail, from: `"ANSH Task" <${smtpUser}>` });
+        await transporter.sendMail({ ...mail, from: `"TasksOS" <${smtpUser}>` });
         return { ok: true };
       }
       throw firstErr;

@@ -9,7 +9,7 @@ import {
 
 const TREE = [
   { label: "Company docs", icon: FolderIcon, children: ["Handbook.pdf", "Brand.zip"] },
-  { label: "Project docs", icon: FolderIcon, children: ["PRD — ANSH Task", "API spec"] },
+  { label: "Project docs", icon: FolderIcon, children: ["PRD — TasksOS", "API spec"] },
   { label: "Attachments", icon: PaperClipIcon, children: ["Invoice — July", "NDA draft"] },
 ];
 

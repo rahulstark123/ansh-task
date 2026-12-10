@@ -30,8 +30,8 @@ function ContactSuccessView({ onSendAnother }: { onSendAnother: () => void }) {
       className="flex flex-col items-center px-4 py-12 text-center sm:py-16"
     >
       <div className="relative">
-        <div className="absolute inset-0 scale-150 rounded-full bg-teal-400/20 blur-2xl" />
-        <div className="relative flex h-20 w-20 items-center justify-center rounded-full bg-gradient-to-br from-teal-500 to-emerald-600 shadow-lg shadow-teal-500/30">
+        <div className="absolute inset-0 scale-150 rounded-full bg-zinc-400/20 blur-2xl" />
+        <div className="relative flex h-20 w-20 items-center justify-center rounded-full bg-zinc-900 shadow-lg shadow-zinc-500/30">
           <CheckCircleIcon className="h-10 w-10 text-white" strokeWidth={2} />
         </div>
       </div>
@@ -42,7 +42,7 @@ function ContactSuccessView({ onSendAnother }: { onSendAnother: () => void }) {
         transition={{ delay: 0.15, duration: 0.4 }}
         className="mt-8 max-w-md"
       >
-        <div className="mb-3 inline-flex items-center gap-1.5 rounded-full bg-teal-50 px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-teal-700 ring-1 ring-teal-100">
+        <div className="mb-3 inline-flex items-center gap-1.5 rounded-full bg-zinc-50 px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-zinc-700 ring-1 ring-zinc-100">
           <SparklesIcon className="h-3.5 w-3.5" />
           Message received
         </div>
@@ -57,7 +57,7 @@ function ContactSuccessView({ onSendAnother }: { onSendAnother: () => void }) {
           A confirmation has been recorded. For urgent matters, email{" "}
           <a
             href={`mailto:${SUPPORT_EMAIL}`}
-            className="font-semibold text-teal-700 hover:underline"
+            className="font-semibold text-zinc-700 hover:underline"
           >
             {SUPPORT_EMAIL}
           </a>
@@ -73,7 +73,7 @@ function ContactSuccessView({ onSendAnother }: { onSendAnother: () => void }) {
       >
         <Link
           href="/"
-          className="inline-flex items-center justify-center rounded-xl bg-teal-600 px-6 py-3 text-sm font-semibold text-white shadow-md shadow-teal-600/20 transition hover:bg-teal-700"
+          className="inline-flex items-center justify-center rounded-xl bg-zinc-600 px-6 py-3 text-sm font-semibold text-white shadow-md shadow-zinc-600/20 transition hover:bg-zinc-700"
         >
           Back to home
         </Link>
@@ -141,8 +141,8 @@ export default function ContactPage() {
     <div className="min-h-screen bg-[#f4f6f8] px-4 py-10 sm:px-6 sm:py-14">
       <div className="mx-auto max-w-3xl">
         <p className="mb-4 text-center text-xs font-medium text-slate-500">
-          <Link href="/" className="hover:text-teal-700">
-            ← Back to ANSH Task
+          <Link href="/" className="hover:text-zinc-700">
+            ← Back to TasksOS
           </Link>
         </p>
 
@@ -169,16 +169,16 @@ export default function ContactPage() {
                     Contact Us
                   </h1>
                   <p className="mt-3 text-[15px] leading-relaxed text-slate-600">
-                    Have a question about ANSH Task, billing, or your workspace? Send us a message
+                    Have a question about TasksOS, billing, or your workspace? Send us a message
                     and our team will get back to you.
                   </p>
-                  <div className="mt-4 inline-flex items-center gap-2 rounded-xl bg-teal-50 px-4 py-2.5 text-sm text-teal-900 ring-1 ring-teal-100">
-                    <EnvelopeIcon className="h-5 w-5 shrink-0 text-teal-600" />
+                  <div className="mt-4 inline-flex items-center gap-2 rounded-xl bg-zinc-50 px-4 py-2.5 text-sm text-zinc-900 ring-1 ring-zinc-100">
+                    <EnvelopeIcon className="h-5 w-5 shrink-0 text-zinc-600" />
                     <span>
                       All inquiries go to{" "}
                       <a
                         href={`mailto:${SUPPORT_EMAIL}`}
-                        className="font-semibold underline decoration-teal-600/40 underline-offset-2 hover:text-teal-800"
+                        className="font-semibold underline decoration-zinc-600/40 underline-offset-2 hover:text-zinc-800"
                       >
                         {SUPPORT_EMAIL}
                       </a>
@@ -202,7 +202,7 @@ export default function ContactPage() {
                         value={name}
                         onChange={(e) => setName(e.target.value)}
                         placeholder="Your name"
-                        className="mt-2 block w-full rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm text-slate-900 outline-none transition focus:border-teal-500 focus:ring-1 focus:ring-teal-500"
+                        className="mt-2 block w-full rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm text-slate-900 outline-none transition focus:border-zinc-500 focus:ring-1 focus:ring-zinc-500"
                       />
                     </div>
 
@@ -221,7 +221,7 @@ export default function ContactPage() {
                         value={email}
                         onChange={(e) => setEmail(e.target.value)}
                         placeholder="you@company.com"
-                        className="mt-2 block w-full rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm text-slate-900 outline-none transition focus:border-teal-500 focus:ring-1 focus:ring-teal-500"
+                        className="mt-2 block w-full rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm text-slate-900 outline-none transition focus:border-zinc-500 focus:ring-1 focus:ring-zinc-500"
                       />
                     </div>
                   </div>
@@ -238,7 +238,7 @@ export default function ContactPage() {
                       required
                       value={subject}
                       onChange={(e) => setSubject(e.target.value)}
-                      className="mt-2 block w-full rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm font-medium text-slate-900 outline-none transition focus:border-teal-500 focus:ring-1 focus:ring-teal-500"
+                      className="mt-2 block w-full rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm font-medium text-slate-900 outline-none transition focus:border-zinc-500 focus:ring-1 focus:ring-zinc-500"
                     >
                       {SUBJECT_OPTIONS.map((opt) => (
                         <option key={opt} value={opt}>
@@ -262,7 +262,7 @@ export default function ContactPage() {
                       value={message}
                       onChange={(e) => setMessage(e.target.value)}
                       placeholder="Tell us how we can help…"
-                      className="mt-2 block w-full resize-none rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm leading-relaxed text-slate-900 outline-none transition focus:border-teal-500 focus:ring-1 focus:ring-teal-500"
+                      className="mt-2 block w-full resize-none rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm leading-relaxed text-slate-900 outline-none transition focus:border-zinc-500 focus:ring-1 focus:ring-zinc-500"
                     />
                   </div>
 
@@ -275,7 +275,7 @@ export default function ContactPage() {
                   <button
                     type="submit"
                     disabled={loading}
-                    className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-teal-600 py-3.5 text-sm font-semibold text-white transition hover:bg-teal-700 disabled:opacity-60 sm:w-auto sm:px-8"
+                    className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-zinc-600 py-3.5 text-sm font-semibold text-white transition hover:bg-zinc-700 disabled:opacity-60 sm:w-auto sm:px-8"
                   >
                     {loading ? (
                       <span className="h-4 w-4 animate-spin rounded-full border-2 border-white border-t-transparent" />
@@ -290,7 +290,7 @@ export default function ContactPage() {
                   <p className="text-xs leading-relaxed text-slate-500">
                     By submitting this form, you agree that we may use your details to respond to
                     your request. See our{" "}
-                    <Link href="/privacy" className="font-semibold text-teal-700 hover:underline">
+                    <Link href="/privacy" className="font-semibold text-zinc-700 hover:underline">
                       Privacy Policy
                     </Link>
                     .
@@ -303,7 +303,7 @@ export default function ContactPage() {
                     Write to{" "}
                     <a
                       href={`mailto:${SUPPORT_EMAIL}`}
-                      className="font-semibold text-teal-700 underline decoration-teal-700/30 underline-offset-2"
+                      className="font-semibold text-zinc-700 underline decoration-zinc-700/30 underline-offset-2"
                     >
                       {SUPPORT_EMAIL}
                     </a>{" "}

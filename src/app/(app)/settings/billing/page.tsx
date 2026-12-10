@@ -455,7 +455,7 @@ export default function BillingSettingsPage() {
 
   const handleProceedToPay = async () => {
     if (saathiRequiredMissing) {
-      setPaymentError("Please enter your ANSH Saathi code to continue.");
+      setPaymentError("Please enter your Saathi code to continue.");
       setPaymentStatus("error");
       return;
     }
@@ -545,7 +545,7 @@ export default function BillingSettingsPage() {
           order_id: orderId,
           amount,
           currency: currency || "INR",
-          name: "ANSH Tasks",
+          name: "TasksOS",
           description:
             checkoutMode === "add_seats"
               ? `Additional seats — ${subscriptionBilling === "yearly" ? "Yearly" : "Monthly"} (${additionalSeats} seat${additionalSeats > 1 ? "s" : ""})`
@@ -701,7 +701,7 @@ export default function BillingSettingsPage() {
       {/* ── Active plan status banner ── */}
       <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between rounded-2xl border border-zinc-200 bg-white px-5 py-4 shadow-sm dark:border-white/[0.08] dark:bg-zinc-900/60">
         <div className="flex items-center gap-3.5">
-          <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[var(--app-primary-soft)] dark:bg-teal-950/40">
+          <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[var(--app-primary-soft)] dark:bg-zinc-950/40">
             <CreditCardIcon className="h-5 w-5 text-[var(--app-primary)]" />
           </div>
           <div>
@@ -744,7 +744,7 @@ export default function BillingSettingsPage() {
                 </p>
               )}
               {!planLoading && seatsVacant != null && (
-                <p className="text-[10px] font-medium text-teal-600 dark:text-teal-400">
+                <p className="text-[10px] font-medium text-zinc-600 dark:text-zinc-400">
                   {seatsVacant} vacant
                 </p>
               )}
@@ -768,7 +768,7 @@ export default function BillingSettingsPage() {
       </div>
 
       {canAddSeats && (
-        <div className="flex flex-col gap-4 rounded-2xl border border-teal-200/80 bg-gradient-to-r from-teal-50/80 to-emerald-50/40 px-5 py-4 dark:border-teal-900/50 dark:from-teal-950/30 dark:to-emerald-950/20 sm:flex-row sm:items-center sm:justify-between">
+        <div className="flex flex-col gap-4 rounded-2xl border border-zinc-200/80 bg-zinc-50 px-5 py-4 dark:border-zinc-900/50 sm:flex-row sm:items-center sm:justify-between">
           <div>
             <p className="text-sm font-bold text-zinc-900 dark:text-zinc-50">
               Need more team members?
@@ -782,7 +782,7 @@ export default function BillingSettingsPage() {
           <button
             type="button"
             onClick={handleOpenAddSeats}
-            className="inline-flex shrink-0 items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-[var(--app-primary)] to-emerald-500 px-4 py-2.5 text-xs font-bold text-white shadow-md transition-all hover:brightness-110 active:scale-[0.98]"
+            className="inline-flex shrink-0 items-center justify-center gap-2 rounded-xl bg-[var(--app-primary)] px-4 py-2.5 text-xs font-bold text-white shadow-md transition-all hover:brightness-110 active:scale-[0.98]"
           >
             <UsersIcon className="h-4 w-4" />
             Add more users
@@ -838,7 +838,7 @@ export default function BillingSettingsPage() {
           layout
           className={`relative flex flex-col rounded-3xl border p-7 ${
             currentPlan === "free"
-              ? "border-[var(--app-primary)] bg-[var(--app-primary-soft)] shadow-[0_0_0_4px_rgba(13,148,136,0.1)] dark:border-teal-600/60 dark:bg-teal-950/10"
+              ? "border-[var(--app-primary)] bg-[var(--app-primary-soft)] shadow-[0_0_0_4px_rgba(10,10,10,0.1)] dark:border-zinc-600/60 dark:bg-zinc-950/10"
               : "border-zinc-200 bg-white shadow-sm dark:border-white/[0.08] dark:bg-zinc-900/50"
           }`}
         >
@@ -907,18 +907,18 @@ export default function BillingSettingsPage() {
           layout
           className={`relative flex flex-col rounded-3xl border p-7 ${
             isProActive
-              ? "border-[var(--app-primary)] bg-[var(--app-primary-soft)] shadow-[0_0_0_4px_rgba(13,148,136,0.1)] dark:border-teal-600/60 dark:bg-teal-950/10"
+              ? "border-[var(--app-primary)] bg-[var(--app-primary-soft)] shadow-[0_0_0_4px_rgba(10,10,10,0.1)] dark:border-zinc-600/60 dark:bg-zinc-950/10"
               : "border-transparent bg-zinc-900 shadow-xl shadow-zinc-900/20 dark:bg-zinc-800/80"
           }`}
         >
           {/* Most popular badge */}
-          <span className="absolute -top-3.5 left-1/2 -translate-x-1/2 inline-flex items-center gap-1 rounded-full bg-gradient-to-r from-[var(--app-primary)] to-emerald-500 px-4 py-1 text-[11px] font-black uppercase tracking-wider text-white shadow-lg shadow-teal-600/30">
+          <span className="absolute -top-3.5 left-1/2 -translate-x-1/2 inline-flex items-center gap-1 rounded-full bg-[var(--app-primary)] px-4 py-1 text-[11px] font-black uppercase tracking-wider text-white shadow-lg shadow-zinc-600/30">
             <StarIcon className="h-3 w-3" />
             Most Popular
           </span>
 
           {isPaidProActive && (
-            <span className="absolute right-5 top-5 inline-flex items-center gap-1.5 rounded-full bg-teal-500 px-3 py-1 text-[10px] font-black uppercase tracking-wider text-white shadow-sm">
+            <span className="absolute right-5 top-5 inline-flex items-center gap-1.5 rounded-full bg-zinc-500 px-3 py-1 text-[10px] font-black uppercase tracking-wider text-white shadow-sm">
               <CheckCircleIcon className="h-3.5 w-3.5" />
               Active
             </span>
@@ -931,11 +931,11 @@ export default function BillingSettingsPage() {
           )}
 
           <div className="flex items-center gap-3">
-            <div className="flex h-10 w-10 items-center justify-center rounded-2xl bg-gradient-to-br from-[var(--app-primary)] to-emerald-500 shadow-md shadow-teal-600/30">
+            <div className="flex h-10 w-10 items-center justify-center rounded-2xl bg-[var(--app-primary)] shadow-md shadow-zinc-600/30">
               <BoltIcon className="h-5 w-5 text-white" />
             </div>
             <div>
-              <p className={`text-[10px] font-bold uppercase tracking-widest ${isProActive ? "text-teal-600" : "text-teal-400"}`}>Plan</p>
+              <p className={`text-[10px] font-bold uppercase tracking-widest ${isProActive ? "text-zinc-600" : "text-zinc-400"}`}>Plan</p>
               <h2 className={`font-heading text-xl font-extrabold ${isProActive ? "text-zinc-900 dark:text-zinc-50" : "text-white"}`}>Pro</h2>
             </div>
           </div>
@@ -970,16 +970,16 @@ export default function BillingSettingsPage() {
                   initial={{ opacity: 0 }}
                   animate={{ opacity: 1 }}
                   exit={{ opacity: 0 }}
-                  className={`mt-2 inline-flex items-center gap-2 rounded-xl px-3 py-1.5 ${isProActive ? "bg-teal-500/10" : "bg-white/10"}`}
+                  className={`mt-2 inline-flex items-center gap-2 rounded-xl px-3 py-1.5 ${isProActive ? "bg-zinc-500/10" : "bg-white/10"}`}
                 >
-                  <UsersIcon className={`h-3.5 w-3.5 ${isProActive ? "text-teal-600" : "text-teal-300"}`} />
+                  <UsersIcon className={`h-3.5 w-3.5 ${isProActive ? "text-zinc-600" : "text-zinc-300"}`} />
                   <span className={`text-xs font-semibold ${isProActive ? "text-zinc-700 dark:text-zinc-200" : "text-zinc-200"}`}>
                     {userCount} {userCount === 1 ? "user" : "users"} ={" "}
                     <span className={`font-black ${isProActive ? "text-zinc-900 dark:text-white" : "text-white"}`}>
                       {formatPrice(totalMonthly, billingLocale)}/mo
                     </span>
                     {billing === "yearly" && (
-                      <span className={`ml-1 ${isProActive ? "text-teal-700 dark:text-teal-300" : "text-teal-300"}`}>
+                      <span className={`ml-1 ${isProActive ? "text-zinc-700 dark:text-zinc-300" : "text-zinc-300"}`}>
                         · {formatPrice(totalYearlyFull, billingLocale)}/yr
                       </span>
                     )}
@@ -995,10 +995,10 @@ export default function BillingSettingsPage() {
                   initial={{ opacity: 0 }}
                   animate={{ opacity: 1 }}
                   exit={{ opacity: 0 }}
-                  className={`mt-2 text-xs font-semibold ${isProActive ? "text-teal-700 dark:text-teal-400" : "text-teal-400"}`}
+                  className={`mt-2 text-xs font-semibold ${isProActive ? "text-zinc-700 dark:text-zinc-400" : "text-zinc-400"}`}
                 >
                   Billed annually — save&nbsp;
-                  <span className={`rounded px-1.5 py-0.5 ${isProActive ? "bg-teal-500/15 text-teal-700 dark:text-teal-300" : "bg-teal-500/20 text-teal-300"}`}>
+                  <span className={`rounded px-1.5 py-0.5 ${isProActive ? "bg-zinc-500/15 text-zinc-700 dark:text-zinc-300" : "bg-zinc-500/20 text-zinc-300"}`}>
                     {formatPrice(yearlySavingsPerUser, billingLocale)} per user
                   </span>
                 </motion.p>
@@ -1024,8 +1024,8 @@ export default function BillingSettingsPage() {
             disabled={!canPurchasePro || planLoading}
             className={`mt-6 flex w-full items-center justify-center gap-2 rounded-2xl py-3 text-sm font-bold transition-all active:scale-[0.98] disabled:cursor-default disabled:opacity-60 ${
               hasScheduledPro
-                ? "bg-teal-500/20 text-teal-700 dark:text-teal-300"
-                : "bg-gradient-to-r from-[var(--app-primary)] to-emerald-500 text-white shadow-lg shadow-teal-600/25 hover:brightness-110"
+                ? "bg-zinc-500/20 text-zinc-700 dark:text-zinc-300"
+                : "bg-[var(--app-primary)] text-white shadow-lg shadow-zinc-600/25 hover:brightness-110"
             }`}
           >
             {hasScheduledPro ? (
@@ -1065,7 +1065,7 @@ export default function BillingSettingsPage() {
               "CSV / PDF export (Soon)",
             ].map((f) => (
               <li key={f} className="flex items-start gap-2.5 text-sm">
-                <SparklesIcon className={`mt-0.5 h-4 w-4 shrink-0 ${isProActive ? "text-teal-600 dark:text-teal-400" : "text-teal-400"}`} />
+                <SparklesIcon className={`mt-0.5 h-4 w-4 shrink-0 ${isProActive ? "text-zinc-600 dark:text-zinc-400" : "text-zinc-400"}`} />
                 <span className={isProActive ? "text-zinc-700 dark:text-zinc-300" : "text-zinc-300"}>{f}</span>
               </li>
             ))}
@@ -1112,7 +1112,7 @@ export default function BillingSettingsPage() {
             id="compare-upgrade-cta"
             onClick={handleOpenCheckout}
             disabled={!canPurchasePro}
-            className="inline-flex items-center gap-1.5 rounded-xl bg-gradient-to-r from-[var(--app-primary)] to-emerald-500 px-4 py-2 text-xs font-bold text-white shadow-sm transition-all hover:brightness-110 active:scale-[0.98] disabled:cursor-default disabled:opacity-60"
+            className="inline-flex items-center gap-1.5 rounded-xl bg-[var(--app-primary)] px-4 py-2 text-xs font-bold text-white shadow-sm transition-all hover:brightness-110 active:scale-[0.98] disabled:cursor-default disabled:opacity-60"
           >
             {hasScheduledPro
               ? "Pro Scheduled"
@@ -1150,7 +1150,7 @@ export default function BillingSettingsPage() {
                   {/* Header */}
                   <div className="flex items-center justify-between border-b border-zinc-150 pb-4 dark:border-white/5">
                     <div className="flex items-center gap-2.5">
-                      <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-[var(--app-primary)] to-emerald-500 text-white shadow-md">
+                      <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-[var(--app-primary)] text-white shadow-md">
                         <SparklesIcon className="h-5 w-5 text-white" />
                       </div>
                       <div className="text-left">
@@ -1187,13 +1187,13 @@ export default function BillingSettingsPage() {
                     {/* Billing Cycle */}
                     <div className="flex items-center justify-between rounded-xl bg-zinc-50 dark:bg-zinc-900/50 px-4 py-3">
                       <span className="text-xs font-semibold text-zinc-550 dark:text-zinc-400">Billing Cycle</span>
-                      <span className="inline-flex items-center gap-1.5 rounded-full bg-teal-500/10 px-3 py-1 text-xs font-bold text-teal-600 dark:text-teal-300 capitalize">
+                      <span className="inline-flex items-center gap-1.5 rounded-full bg-zinc-500/10 px-3 py-1 text-xs font-bold text-zinc-600 dark:text-zinc-300 capitalize">
                         {checkoutMode === "add_seats" ? subscriptionBilling : billing}
                       </span>
                     </div>
 
                     {checkoutMode === "add_seats" && seatsPurchased != null && (
-                      <p className="rounded-xl bg-teal-500/10 px-3 py-2 text-[11px] font-medium text-teal-800 dark:text-teal-200">
+                      <p className="rounded-xl bg-zinc-500/10 px-3 py-2 text-[11px] font-medium text-zinc-800 dark:text-zinc-200">
                         Current plan: {seatsUsed} of {seatsPurchased} seats used
                         {seatsVacant != null ? ` · ${seatsVacant} vacant` : ""}
                         {renewalDateLabel
@@ -1364,7 +1364,7 @@ export default function BillingSettingsPage() {
                       <div className="rounded-xl border border-zinc-200 bg-zinc-50/80 px-4 py-3 dark:border-white/10 dark:bg-zinc-900/40">
                         <label className="flex cursor-pointer items-center justify-between gap-3">
                           <span className="text-xs font-semibold text-zinc-700 dark:text-zinc-300">
-                            Helped by ANSH Saathi
+                            Helped by Saathi
                           </span>
                           <button
                             type="button"
@@ -1412,7 +1412,7 @@ export default function BillingSettingsPage() {
                                   className="block w-full rounded-lg border border-zinc-200 bg-white px-3 py-2.5 font-mono text-[12px] font-semibold uppercase tracking-wide text-zinc-900 outline-none transition-all placeholder:font-sans placeholder:normal-case placeholder:tracking-normal placeholder:text-zinc-400 focus:border-[var(--app-primary)] focus:ring-1 focus:ring-[var(--app-primary)] dark:border-white/10 dark:bg-zinc-950 dark:text-zinc-100"
                                 />
                                 <p className="mt-1.5 text-[10px] font-medium text-zinc-500 dark:text-zinc-400">
-                                  Required when Helped by ANSH Saathi is on.
+                                  Required when Helped by Saathi is on.
                                 </p>
                               </div>
                             )}
@@ -1438,7 +1438,7 @@ export default function BillingSettingsPage() {
                         (checkoutMode === "add_seats" && !addSeatsProration) ||
                         saathiRequiredMissing
                       }
-                      className="flex-1 inline-flex h-11 items-center justify-center gap-1.5 rounded-2xl bg-gradient-to-r from-[var(--app-primary)] to-emerald-500 text-xs font-bold text-white shadow-md hover:brightness-110 active:scale-[0.98] transition-all cursor-pointer disabled:cursor-not-allowed disabled:opacity-50"
+                      className="flex-1 inline-flex h-11 items-center justify-center gap-1.5 rounded-2xl bg-[var(--app-primary)] text-xs font-bold text-white shadow-md hover:brightness-110 active:scale-[0.98] transition-all cursor-pointer disabled:cursor-not-allowed disabled:opacity-50"
                     >
                       Proceed to Pay {formatPrice(payableTotal, billingLocale)}
                     </button>
@@ -1450,8 +1450,8 @@ export default function BillingSettingsPage() {
               {paymentStatus === "processing" && (
                 <div className="flex flex-col items-center justify-center py-12 space-y-4">
                   <div className="relative flex h-14 w-14 items-center justify-center">
-                    <div className="absolute h-full w-full animate-spin rounded-full border-4 border-teal-500/20 border-t-teal-500" />
-                    <BoltIcon className="h-6 w-6 text-teal-500 animate-pulse" />
+                    <div className="absolute h-full w-full animate-spin rounded-full border-4 border-zinc-500/20 border-t-zinc-500" />
+                    <BoltIcon className="h-6 w-6 text-zinc-500 animate-pulse" />
                   </div>
                   <div className="text-center">
                     <h3 className="font-heading text-sm font-bold text-zinc-900 dark:text-zinc-50">
@@ -1503,7 +1503,7 @@ export default function BillingSettingsPage() {
                   <button
                     type="button"
                     onClick={() => setPaymentStatus("idle")}
-                    className="inline-flex h-10 items-center justify-center rounded-2xl bg-gradient-to-r from-[var(--app-primary)] to-emerald-500 px-6 text-xs font-bold text-white shadow-md hover:brightness-110 transition-all"
+                    className="inline-flex h-10 items-center justify-center rounded-2xl bg-[var(--app-primary)] px-6 text-xs font-bold text-white shadow-md hover:brightness-110 transition-all"
                   >
                     Try Again
                   </button>
@@ -1533,7 +1533,7 @@ export default function BillingSettingsPage() {
             >
               <div className="flex items-center justify-between border-b border-zinc-100 px-5 py-4 dark:border-white/5">
                 <div className="flex items-center gap-2.5">
-                  <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-[var(--app-primary-soft)] dark:bg-teal-950/40">
+                  <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-[var(--app-primary-soft)] dark:bg-zinc-950/40">
                     <DocumentTextIcon className="h-5 w-5 text-[var(--app-primary)]" />
                   </div>
                   <div>
@@ -1541,7 +1541,7 @@ export default function BillingSettingsPage() {
                       My receipts
                     </h3>
                     <p className="text-[10px] text-zinc-400">
-                      Download ANSH Apps payment PDFs
+                      Download Rasim Labs payment PDFs
                     </p>
                   </div>
                 </div>
@@ -1597,7 +1597,7 @@ export default function BillingSettingsPage() {
                               year: "numeric",
                             })}
                           </p>
-                          <p className="mt-0.5 text-xs font-semibold text-teal-700 dark:text-teal-400">
+                          <p className="mt-0.5 text-xs font-semibold text-zinc-700 dark:text-zinc-400">
                             {formatChargeAmount(
                               r.amountMinor / 100,
                               r.currency === "USD" ? "USD" : "INR"

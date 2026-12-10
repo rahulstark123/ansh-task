@@ -1,11 +1,10 @@
 import { buildSiteMetadata, buildLandingJsonLd, buildWebSiteNameJsonLd } from "@/lib/seo";
 import { LandingPageClient } from "@/components/landing/LandingPageClient";
 import { LandingSeoContent } from "@/components/landing/LandingSeoContent";
-
 const LANDING_TITLE =
-  "ANSH Tasks — All-in-One Task & Project Management for MSMEs";
+  "TasksOS X Rasim Labs — All-in-One Task & Project Management for MSMEs";
 const LANDING_DESCRIPTION =
-  "ANSH Tasks by ANSH Apps helps MSME teams manage Kanban boards, Brain Boards, activity feed, and announcements in one workspace. Free plan + 14-day Pro trial at tasks.anshapps.com.";
+  "TasksOS X Rasim Labs, an initiative by Rasim Labs, helps MSME teams manage Kanban boards, Brain Boards, activity feed, and announcements in one workspace. Free plan + 14-day Pro trial at tasks.anshapps.com.";
 
 export const metadata = buildSiteMetadata({
   title: LANDING_TITLE,

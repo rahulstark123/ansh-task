@@ -78,7 +78,7 @@ type Project = {
 const INITIAL_PROJECTS: Project[] = [
   {
     id: "p1",
-    name: "ANSH Task — Core platform",
+    name: "TasksOS — Core platform",
     description: "Building the core task management layout and real-time synchronization engine.",
     progress: 68,
     startDate: "2026-04-10",
@@ -175,7 +175,7 @@ const AVAILABLE_USERS = [
 ];
 
 function healthDot(health: string) {
-  if (health === "good") return "bg-emerald-500 shadow-[0_0_0_4px_rgba(16,185,129,0.25)]";
+  if (health === "good") return "bg-emerald-500 shadow-[0_0_0_4px_rgba(10,10,10,0.25)]";
   if (health === "warn") return "bg-amber-400 shadow-[0_0_0_4px_rgba(251,191,36,0.28)]";
   if (health === "danger") return "bg-rose-500 shadow-[0_0_0_4px_rgba(244,63,94,0.25)]";
   return "bg-zinc-300 shadow-[0_0_0_4px_rgba(212,212,216,0.25)] dark:bg-zinc-500 dark:shadow-white/10";
@@ -192,7 +192,7 @@ function priorityColor(priority: string) {
   switch (priority) {
     case "Urgent": return "bg-rose-100 text-rose-800 border-rose-200 dark:bg-rose-950/40 dark:text-rose-300 dark:border-rose-900/50";
     case "High": return "bg-amber-100 text-amber-800 border-amber-200 dark:bg-amber-950/40 dark:text-amber-300 dark:border-amber-900/50";
-    case "Normal": return "bg-blue-100 text-blue-800 border-blue-200 dark:bg-blue-950/40 dark:text-blue-300 dark:border-blue-900/50";
+    case "Normal": return "bg-zinc-100 text-zinc-800 border-zinc-200 dark:bg-zinc-950/40 dark:text-zinc-300 dark:border-zinc-900/50";
     case "Low": return "bg-emerald-100 text-emerald-800 border-emerald-200 dark:bg-emerald-950/40 dark:text-emerald-300 dark:border-emerald-900/50";
     default: return "bg-zinc-100 text-zinc-800 border-zinc-200 dark:bg-zinc-800 dark:text-zinc-300 dark:border-zinc-700";
   }
@@ -208,15 +208,15 @@ function formatDate(dateStr: string) {
 function statusStyle(status: string) {
   switch (status) {
     case "Discovery":
-      return "bg-purple-50 text-purple-700 border-purple-200 dark:bg-purple-950/30 dark:text-purple-300 dark:border-purple-900/40";
+      return "bg-zinc-50 text-zinc-700 border-zinc-200 dark:bg-zinc-950/30 dark:text-zinc-300 dark:border-zinc-900/40";
     case "Planning":
-      return "bg-sky-50 text-sky-700 border-sky-200 dark:bg-sky-950/30 dark:text-sky-300 dark:border-sky-900/40";
+      return "bg-zinc-50 text-zinc-700 border-zinc-200 dark:bg-zinc-950/30 dark:text-zinc-300 dark:border-zinc-900/40";
     case "Active":
       return "bg-emerald-50 text-emerald-700 border-emerald-200 dark:bg-emerald-950/30 dark:text-emerald-300 dark:border-emerald-900/40";
     case "Review":
       return "bg-amber-50 text-amber-700 border-amber-200 dark:bg-amber-950/30 dark:text-amber-300 dark:border-amber-900/40";
     case "Completed":
-      return "bg-teal-50 text-teal-700 border-teal-200 dark:bg-teal-950/30 dark:text-teal-350 dark:border-teal-900/40";
+      return "bg-zinc-50 text-zinc-700 border-zinc-200 dark:bg-zinc-950/30 dark:text-zinc-350 dark:border-zinc-900/40";
     case "On Hold":
       return "bg-rose-50 text-rose-700 border-rose-200 dark:bg-rose-950/30 dark:text-rose-300 dark:border-rose-900/40";
     default:
@@ -259,7 +259,7 @@ function CustomSelect({ value, onChange, options, placeholder = "Select...", cla
       <button
         type="button"
         onClick={() => setIsOpen(!isOpen)}
-        className="flex h-9 w-full items-center justify-between gap-2 rounded-xl border border-zinc-200 bg-white px-3 py-2 text-xs font-semibold text-zinc-750 outline-none hover:bg-zinc-50 dark:border-white/10 dark:bg-zinc-900 dark:text-zinc-200 dark:hover:bg-zinc-800/80 transition-all focus:ring-2 focus:ring-indigo-500/20 focus:border-indigo-500"
+        className="flex h-9 w-full items-center justify-between gap-2 rounded-xl border border-zinc-200 bg-white px-3 py-2 text-xs font-semibold text-zinc-750 outline-none hover:bg-zinc-50 dark:border-white/10 dark:bg-zinc-900 dark:text-zinc-200 dark:hover:bg-zinc-800/80 transition-all focus:ring-2 focus:ring-zinc-500/20 focus:border-zinc-500"
       >
         <div className="flex items-center gap-2 truncate">
           {selectedOption?.colorDot && (
@@ -293,7 +293,7 @@ function CustomSelect({ value, onChange, options, placeholder = "Select...", cla
                     setIsOpen(false);
                   }}
                   className={`flex w-full items-center justify-between rounded-lg px-2.5 py-2 text-xs font-semibold text-left transition-colors ${isSelected
-                      ? "bg-indigo-50 text-indigo-650 dark:bg-indigo-950/40 dark:text-indigo-300"
+                      ? "bg-zinc-50 text-zinc-650 dark:bg-zinc-950/40 dark:text-zinc-300"
                       : "text-zinc-650 hover:bg-zinc-50 dark:text-zinc-400 dark:hover:bg-zinc-800/40"
                     }`}
                 >
@@ -319,11 +319,11 @@ function CustomSelect({ value, onChange, options, placeholder = "Select...", cla
 
 function statusColorDot(status: string) {
   switch (status) {
-    case "Discovery": return "bg-purple-500";
-    case "Planning": return "bg-sky-550";
+    case "Discovery": return "bg-zinc-500";
+    case "Planning": return "bg-zinc-550";
     case "Active": return "bg-emerald-500";
     case "Review": return "bg-amber-400";
-    case "Completed": return "bg-teal-500";
+    case "Completed": return "bg-zinc-500";
     case "On Hold": return "bg-rose-500";
     default: return "bg-zinc-400";
   }
@@ -333,7 +333,7 @@ function priorityColorDot(priority: string) {
   switch (priority) {
     case "Urgent": return "bg-rose-500";
     case "High": return "bg-amber-400";
-    case "Normal": return "bg-blue-500";
+    case "Normal": return "bg-zinc-500";
     case "Low": return "bg-emerald-500";
     default: return "bg-zinc-400";
   }
@@ -706,7 +706,7 @@ export function ProjectsListView() {
     value: user.name,
     label: user.name,
     icon: (
-      <span className="flex h-4 w-4 items-center justify-center rounded-full bg-indigo-150 text-[8px] font-black text-indigo-700 dark:bg-indigo-950/60 dark:text-indigo-300">
+      <span className="flex h-4 w-4 items-center justify-center rounded-full bg-zinc-150 text-[8px] font-black text-zinc-700 dark:bg-zinc-950/60 dark:text-zinc-300">
         {user.initial}
       </span>
     )
@@ -905,7 +905,7 @@ export function ProjectsListView() {
     return (
       <div className="flex h-[calc(100vh-3.75rem)] w-full items-center justify-center bg-transparent dark:bg-zinc-950">
         <div className="flex flex-col items-center gap-3">
-          <div className="h-10 w-10 animate-spin rounded-full border-4 border-indigo-500 border-t-transparent" />
+          <div className="h-10 w-10 animate-spin rounded-full border-4 border-zinc-500 border-t-transparent" />
           <span className="text-sm font-semibold text-zinc-500">Loading projects portfolio...</span>
         </div>
       </div>
@@ -920,7 +920,7 @@ export function ProjectsListView() {
         <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
 
           <div className="flex items-center gap-3">
-            <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br from-indigo-500 to-purple-600 text-white shadow-md">
+            <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-zinc-900 text-white shadow-md">
               <FolderIcon className="h-5 w-5" />
             </div>
             <div>
@@ -980,16 +980,16 @@ export function ProjectsListView() {
               </button>
             </div>
 
-            {/* ANSH Copilot Button */}
+            {/* TasksOS Copilot Button */}
             <button
               type="button"
               onClick={() => setIsCopilotOpen(true)}
-              className="relative inline-flex h-9 items-center gap-2 overflow-hidden rounded-lg bg-white px-3.5 text-xs font-bold text-zinc-800 shadow-sm transition-all hover:bg-stone-50/50 hover:scale-105 active:scale-95 dark:bg-zinc-900 dark:text-zinc-100 cursor-pointer border border-indigo-400/50"
+              className="relative inline-flex h-9 items-center gap-2 overflow-hidden rounded-lg bg-white px-3.5 text-xs font-bold text-zinc-800 shadow-sm transition-all hover:bg-stone-50/50 hover:scale-105 active:scale-95 dark:bg-zinc-900 dark:text-zinc-100 cursor-pointer border border-zinc-400/50"
             >
-              <div className="absolute inset-0 bg-gradient-to-r from-indigo-500/10 to-purple-500/10 animate-pulse" />
-              <RobotIcon className="h-4 w-4 text-indigo-500 dark:text-indigo-400 shrink-0" />
-              <span className="relative bg-gradient-to-r from-indigo-600 to-purple-600 bg-clip-text text-transparent dark:from-indigo-400 dark:to-purple-400">
-                ANSH Copilot
+              <div className="absolute inset-0 bg-zinc-500/10 animate-pulse" />
+              <RobotIcon className="h-4 w-4 text-zinc-500 dark:text-zinc-400 shrink-0" />
+              <span className="relative text-foreground">
+                TasksOS Copilot
               </span>
             </button>
 
@@ -1030,7 +1030,7 @@ export function ProjectsListView() {
               >
                 <div className="flex items-start justify-between gap-3">
                   <div className="min-w-0 flex-1">
-                    <span className="text-[9px] font-black text-indigo-500 uppercase tracking-widest block mb-1">
+                    <span className="text-[9px] font-black text-zinc-500 uppercase tracking-widest block mb-1">
                       {p.category}
                     </span>
                     <h2 className="truncate font-heading text-[15px] font-extrabold text-zinc-900 dark:text-zinc-50">
@@ -1121,7 +1121,7 @@ export function ProjectsListView() {
                     <span className="text-zinc-700 dark:text-zinc-300">{p.progress}%</span>
                   </div>
                   <div className="h-1.5 overflow-hidden rounded-full bg-zinc-100 dark:bg-zinc-800">
-                    <div className="h-full rounded-full bg-indigo-500 transition-all duration-500" style={{ width: `${p.progress}%` }} />
+                    <div className="h-full rounded-full bg-zinc-500 transition-all duration-500" style={{ width: `${p.progress}%` }} />
                   </div>
                 </div>
 
@@ -1180,7 +1180,7 @@ export function ProjectsListView() {
                             <TruncateText text={p.name} className="font-bold text-zinc-900 dark:text-zinc-100" />
                           </div>
                         </td>
-                        <td className="max-w-0 px-5 py-3 text-xs font-semibold text-indigo-500">
+                        <td className="max-w-0 px-5 py-3 text-xs font-semibold text-zinc-500">
                           <TruncateText text={p.category} />
                         </td>
                         <td className="max-w-0 px-5 py-3 text-xs font-semibold text-zinc-700 dark:text-zinc-300">
@@ -1199,7 +1199,7 @@ export function ProjectsListView() {
                         <td className="px-5 py-3">
                           <div className="flex items-center gap-3">
                             <div className="h-1.5 w-20 shrink-0 overflow-hidden rounded-full bg-zinc-100 dark:bg-zinc-800">
-                              <div className="h-full rounded-full bg-indigo-500" style={{ width: `${p.progress}%` }} />
+                              <div className="h-full rounded-full bg-zinc-500" style={{ width: `${p.progress}%` }} />
                             </div>
                             <span className="shrink-0 text-[11px] font-bold text-zinc-500">{p.progress}%</span>
                           </div>
@@ -1414,7 +1414,7 @@ export function ProjectsListView() {
                           maxLength={80}
                           onChange={(e) => setTempName(e.target.value)}
                           placeholder="Project Name"
-                          className="w-48 rounded-xl border border-zinc-200 bg-zinc-50 px-3 py-1.5 text-xs font-semibold text-zinc-800 outline-none transition-all dark:border-white/10 dark:bg-zinc-900 dark:text-zinc-200 focus:border-indigo-500 focus:ring-1 focus:ring-indigo-500"
+                          className="w-48 rounded-xl border border-zinc-200 bg-zinc-50 px-3 py-1.5 text-xs font-semibold text-zinc-800 outline-none transition-all dark:border-white/10 dark:bg-zinc-900 dark:text-zinc-200 focus:border-zinc-500 focus:ring-1 focus:ring-zinc-500"
                         />
                         <span className="text-[9px] font-bold text-zinc-400 dark:text-zinc-550 pr-1">{tempName.length}/80</span>
                       </div>
@@ -1439,7 +1439,7 @@ export function ProjectsListView() {
                           onChange={(e) => setTempDescription(e.target.value)}
                           rows={3}
                           placeholder="Project Description"
-                          className="w-full rounded-xl border border-zinc-200 bg-zinc-50 px-3 py-2 text-xs text-zinc-800 outline-none transition-all dark:border-white/10 dark:bg-zinc-900 dark:text-zinc-250 focus:border-indigo-500 focus:ring-1 focus:ring-indigo-500 resize-none leading-relaxed"
+                          className="w-full rounded-xl border border-zinc-200 bg-zinc-50 px-3 py-2 text-xs text-zinc-800 outline-none transition-all dark:border-white/10 dark:bg-zinc-900 dark:text-zinc-250 focus:border-zinc-500 focus:ring-1 focus:ring-zinc-500 resize-none leading-relaxed"
                         />
                         <span className="text-[9px] font-bold text-zinc-400 dark:text-zinc-555 pr-1">{tempDescription.length}/300</span>
                       </div>
@@ -1469,7 +1469,7 @@ export function ProjectsListView() {
                           className="w-48"
                         />
                       ) : (
-                        <span className="inline-flex items-center gap-1.5 rounded-lg bg-indigo-50/80 px-2.5 py-1 text-xs font-bold text-indigo-650 border border-indigo-100/50 dark:bg-indigo-950/30 dark:text-indigo-350 dark:border-indigo-900/30">
+                        <span className="inline-flex items-center gap-1.5 rounded-lg bg-zinc-50/80 px-2.5 py-1 text-xs font-bold text-zinc-650 border border-zinc-100/50 dark:bg-zinc-950/30 dark:text-zinc-350 dark:border-zinc-900/30">
                           {selectedProject.category}
                         </span>
                       )}
@@ -1490,7 +1490,7 @@ export function ProjectsListView() {
                         />
                       ) : (
                         <div className="flex items-center gap-2">
-                          <div className="flex h-6 w-6 items-center justify-center rounded-full bg-indigo-100 text-[10px] font-black text-indigo-750 dark:bg-indigo-950/60 dark:text-indigo-300">
+                          <div className="flex h-6 w-6 items-center justify-center rounded-full bg-zinc-100 text-[10px] font-black text-zinc-750 dark:bg-zinc-950/60 dark:text-zinc-300">
                             {selectedProject.owner ? selectedProject.owner.split(' ').map((n: string) => n[0]).join('').toUpperCase().slice(0, 2) : "A"}
                           </div>
                           <span className="text-xs font-bold text-zinc-700 dark:text-zinc-300">{selectedProject.owner}</span>
@@ -1571,7 +1571,7 @@ export function ProjectsListView() {
                             type="number"
                             value={tempEstimatedHours}
                             onChange={(e) => setTempEstimatedHours(parseInt(e.target.value) || 0)}
-                            className="w-20 rounded-xl border border-zinc-200 bg-zinc-50 px-2.5 py-1.5 text-center text-xs font-bold text-zinc-700 outline-none focus:border-indigo-500 dark:border-white/10 dark:bg-zinc-900 dark:text-zinc-300"
+                            className="w-20 rounded-xl border border-zinc-200 bg-zinc-50 px-2.5 py-1.5 text-center text-xs font-bold text-zinc-700 outline-none focus:border-zinc-500 dark:border-white/10 dark:bg-zinc-900 dark:text-zinc-300"
                           />
                           <span className="text-[10px] text-zinc-400 font-bold uppercase">hrs</span>
                         </div>
@@ -1594,7 +1594,7 @@ export function ProjectsListView() {
                             type="date"
                             value={tempStartDate}
                             onChange={(e) => setTempStartDate(e.target.value)}
-                            className="rounded-xl border border-zinc-200 bg-zinc-50 px-3 py-1.5 text-xs font-bold text-zinc-750 outline-none transition-all dark:border-white/10 dark:bg-zinc-900 dark:text-zinc-300 focus:border-indigo-500"
+                            className="rounded-xl border border-zinc-200 bg-zinc-50 px-3 py-1.5 text-xs font-bold text-zinc-750 outline-none transition-all dark:border-white/10 dark:bg-zinc-900 dark:text-zinc-300 focus:border-zinc-500"
                           />
                         </div>
 
@@ -1607,7 +1607,7 @@ export function ProjectsListView() {
                             type="date"
                             value={tempDue}
                             onChange={(e) => setTempDue(e.target.value)}
-                            className="rounded-xl border border-zinc-200 bg-zinc-50 px-3 py-1.5 text-xs font-bold text-zinc-750 outline-none transition-all dark:border-white/10 dark:bg-zinc-900 dark:text-zinc-300 focus:border-indigo-500"
+                            className="rounded-xl border border-zinc-200 bg-zinc-50 px-3 py-1.5 text-xs font-bold text-zinc-750 outline-none transition-all dark:border-white/10 dark:bg-zinc-900 dark:text-zinc-300 focus:border-zinc-500"
                           />
                         </div>
                       </>
@@ -1631,13 +1631,13 @@ export function ProjectsListView() {
                         <div className="flex items-center gap-2 text-xs font-bold text-zinc-550 uppercase tracking-wide">
                           Completion Status
                         </div>
-                        <span className="text-xs font-extrabold text-indigo-500">
+                        <span className="text-xs font-extrabold text-zinc-500">
                           {selectedProject.progress}%
                         </span>
                       </div>
                       <div className="mt-3 h-2 w-full rounded-full bg-zinc-150 dark:bg-zinc-800 overflow-hidden shadow-inner">
                         <div
-                          className="h-full rounded-full bg-gradient-to-r from-indigo-500 to-purple-600 transition-all duration-500"
+                          className="h-full rounded-full bg-zinc-900 transition-all duration-500"
                           style={{ width: `${selectedProject.progress}%` }}
                         />
                       </div>
@@ -1660,10 +1660,10 @@ export function ProjectsListView() {
                                 if (!isEditing) return;
                                 setTempMembers((prev) => prev.filter((x) => x !== m));
                               }}
-                              className={`flex h-8 w-8 items-center justify-center rounded-full bg-indigo-50 text-xs font-black text-indigo-600 transition-colors shadow-sm ${isEditing
+                              className={`flex h-8 w-8 items-center justify-center rounded-full bg-zinc-50 text-xs font-black text-zinc-600 transition-colors shadow-sm ${isEditing
                                   ? "cursor-pointer hover:bg-rose-50 hover:text-rose-600 dark:hover:bg-rose-950/30 dark:hover:text-rose-350"
                                   : "cursor-default"
-                                } dark:bg-indigo-950/30 dark:text-indigo-300`}
+                                } dark:bg-zinc-950/30 dark:text-zinc-300`}
                               title={isEditing ? `Click to remove ${m} from project` : m}
                             >
                               {initial}
@@ -1679,7 +1679,7 @@ export function ProjectsListView() {
                               key={user.name}
                               type="button"
                               onClick={() => setTempMembers((prev) => [...prev, user.name])}
-                              className="flex h-8 w-8 items-center justify-center rounded-full border border-dashed border-zinc-300 text-zinc-400 hover:border-indigo-500 hover:bg-indigo-50/50 hover:text-indigo-600 dark:border-zinc-700 dark:hover:bg-zinc-800/50 text-[10px] font-bold"
+                              className="flex h-8 w-8 items-center justify-center rounded-full border border-dashed border-zinc-300 text-zinc-400 hover:border-zinc-500 hover:bg-zinc-50/50 hover:text-zinc-600 dark:border-zinc-700 dark:hover:bg-zinc-800/50 text-[10px] font-bold"
                               title={`Add ${user.name}`}
                             >
                               +{user.initial}
@@ -1755,7 +1755,7 @@ export function ProjectsListView() {
                           task.status === "done"
                             ? "bg-emerald-50 text-emerald-700 border-emerald-200 dark:bg-emerald-950/20 dark:text-emerald-400 dark:border-emerald-900/30"
                             : task.status === "in_progress"
-                              ? "bg-teal-50 text-teal-700 border-teal-200 dark:bg-teal-950/20 dark:text-teal-400 dark:border-teal-900/30"
+                              ? "bg-zinc-50 text-zinc-700 border-zinc-200 dark:bg-zinc-950/20 dark:text-zinc-400 dark:border-zinc-900/30"
                               : task.status === "blocked"
                                 ? "bg-rose-50 text-rose-700 border-rose-200 dark:bg-rose-950/20 dark:text-rose-400 dark:border-rose-900/30"
                                 : task.status === "on_hold"
@@ -1889,7 +1889,7 @@ export function ProjectsListView() {
                   <button
                     type="button"
                     onClick={handleSaveDrawerEdits}
-                    className="rounded-xl bg-gradient-to-r from-indigo-500 to-purple-600 px-5 py-2.5 text-xs font-bold text-white shadow-md hover:brightness-110 active:scale-98 transition-all"
+                    className="rounded-xl bg-zinc-900 px-5 py-2.5 text-xs font-bold text-white shadow-md hover:brightness-110 active:scale-98 transition-all"
                   >
                     Save Changes
                   </button>
@@ -2222,7 +2222,7 @@ export function ProjectsListView() {
         defaultProjectId={selectedProject?.id ?? null}
       />
 
-      {/* ANSH PROJECT COPILOT MODAL */}
+      {/* PROJECT COPILOT MODAL */}
       <AnshProjectCopilotModal
         open={isCopilotOpen}
         onClose={() => setIsCopilotOpen(false)}

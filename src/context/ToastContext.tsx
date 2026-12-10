@@ -60,7 +60,7 @@ export function ToastProvider({ children }: { children: React.ReactNode }) {
                 ? "text-emerald-500 bg-emerald-500/10 dark:bg-emerald-500/20" 
                 : toast.type === "error" 
                 ? "text-rose-500 bg-rose-500/10 dark:bg-rose-500/20" 
-                : "text-indigo-500 bg-indigo-500/10 dark:bg-indigo-500/20";
+                : "text-zinc-500 bg-zinc-500/10 dark:bg-zinc-500/20";
 
             return (
               <motion.div

@@ -210,20 +210,20 @@ export function AnshProjectCopilotModal({
           animate={{ opacity: 1, y: 0, scale: 1 }}
           exit={{ opacity: 0, y: 15, scale: 0.96 }}
           transition={{ duration: 0.25, ease: [0.16, 1, 0.3, 1] }}
-          className="relative z-10 flex w-full max-w-[600px] flex-col overflow-hidden rounded-2xl border border-indigo-500/25 bg-white shadow-[0_20px_50px_rgba(99,102,241,0.15)] dark:border-indigo-500/15 dark:bg-zinc-900/95"
+          className="relative z-10 flex w-full max-w-[600px] flex-col overflow-hidden rounded-2xl border border-zinc-500/25 bg-white shadow-[0_20px_50px_rgba(10,10,10,0.15)] dark:border-zinc-500/15 dark:bg-zinc-900/95"
         >
           {/* Neon top bar */}
-          <div className="h-1.5 w-full bg-gradient-to-r from-teal-400 via-indigo-500 to-purple-600" />
+          <div className="h-1.5 w-full bg-zinc-900" />
 
           {/* Header */}
           <div className="flex shrink-0 items-center justify-between border-b border-zinc-150 px-6 py-4 dark:border-white/[0.06]">
             <div className="flex items-center gap-2.5">
-              <div className="flex h-8 w-8 items-center justify-center rounded-xl bg-indigo-50 dark:bg-indigo-950/50">
-                <RobotIcon className="h-5 w-5 text-indigo-500 dark:text-indigo-400 animate-pulse" />
+              <div className="flex h-8 w-8 items-center justify-center rounded-xl bg-zinc-50 dark:bg-zinc-950/50">
+                <RobotIcon className="h-5 w-5 text-zinc-500 dark:text-zinc-400 animate-pulse" />
               </div>
               <div>
                 <h2 id={titleId} className="font-heading text-base font-bold text-zinc-900 dark:text-zinc-50">
-                  Create Project with ANSH Copilot
+                  Create Project with TasksOS Copilot
                 </h2>
                 <p className="text-[10px] text-zinc-500 dark:text-zinc-400 font-medium">
                   Describe your project — Copilot will set it up for you
@@ -250,7 +250,7 @@ export function AnshProjectCopilotModal({
                     value={prompt}
                     onChange={(e) => setPrompt(e.target.value)}
                     placeholder="E.g., Set up a recruitment project for hiring 3 accountants, including job posting, interviews, and onboarding..."
-                    className="h-28 w-full rounded-xl border border-zinc-200 bg-stone-50/50 p-4 text-sm font-medium text-zinc-800 placeholder-zinc-400 outline-none transition-[border-color,box-shadow] focus:border-indigo-400 focus:shadow-[0_0_0_3px_rgba(99,102,241,0.15)] dark:border-white/[0.08] dark:bg-zinc-950/40 dark:text-zinc-100 dark:placeholder-zinc-600 dark:focus:border-indigo-500 resize-none"
+                    className="h-28 w-full rounded-xl border border-zinc-200 bg-stone-50/50 p-4 text-sm font-medium text-zinc-800 placeholder-zinc-400 outline-none transition-[border-color,box-shadow] focus:border-zinc-400 focus:shadow-[0_0_0_3px_rgba(10,10,10,0.15)] dark:border-white/[0.08] dark:bg-zinc-950/40 dark:text-zinc-100 dark:placeholder-zinc-600 dark:focus:border-zinc-500 resize-none"
                     rows={4}
                   />
                 </div>
@@ -266,7 +266,7 @@ export function AnshProjectCopilotModal({
                         key={s.label}
                         type="button"
                         onClick={() => setPrompt(s.text)}
-                        className="text-left rounded-xl border border-zinc-200/80 bg-white p-3.5 transition-all hover:border-indigo-300 hover:bg-indigo-50/30 dark:border-white/[0.06] dark:bg-zinc-950/20 dark:hover:border-indigo-500/50 dark:hover:bg-indigo-950/20 hover:scale-[1.01] cursor-pointer"
+                        className="text-left rounded-xl border border-zinc-200/80 bg-white p-3.5 transition-all hover:border-zinc-300 hover:bg-zinc-50/30 dark:border-white/[0.06] dark:bg-zinc-950/20 dark:hover:border-zinc-500/50 dark:hover:bg-zinc-950/20 hover:scale-[1.01] cursor-pointer"
                       >
                         <div className="font-bold text-xs text-zinc-800 dark:text-zinc-200 mb-0.5">
                           {s.label}
@@ -279,8 +279,8 @@ export function AnshProjectCopilotModal({
                   </div>
                 </div>
 
-                <div className="rounded-xl border border-indigo-100 bg-indigo-50/50 px-4 py-3 dark:border-indigo-900/30 dark:bg-indigo-950/20">
-                  <p className="text-[11px] text-indigo-700 dark:text-indigo-300 font-semibold leading-relaxed">
+                <div className="rounded-xl border border-zinc-100 bg-zinc-50/50 px-4 py-3 dark:border-zinc-900/30 dark:bg-zinc-950/20">
+                  <p className="text-[11px] text-zinc-700 dark:text-zinc-300 font-semibold leading-relaxed">
                     🤖 Copilot will auto-fill the project name, description, category, priority, status, and estimated hours based on your description. You can review and edit everything before saving.
                   </p>
                 </div>
@@ -290,8 +290,8 @@ export function AnshProjectCopilotModal({
             {modalState === "loading" && (
               <div className="flex flex-col items-center justify-center py-12 space-y-6">
                 <div className="relative flex h-16 w-16 items-center justify-center">
-                  <div className="absolute inset-0 animate-spin rounded-full border-4 border-indigo-500/10 border-t-indigo-500" />
-                  <RobotIcon className="h-7 w-7 text-indigo-500 animate-pulse" />
+                  <div className="absolute inset-0 animate-spin rounded-full border-4 border-zinc-500/10 border-t-zinc-500" />
+                  <RobotIcon className="h-7 w-7 text-zinc-500 animate-pulse" />
                 </div>
 
                 <div className="w-full max-w-[300px] space-y-3">
@@ -300,7 +300,7 @@ export function AnshProjectCopilotModal({
                       {loadingStep > i ? (
                         <CheckIcon className="h-4 w-4 text-emerald-500 stroke-[3] shrink-0" />
                       ) : (
-                        <ArrowPathIcon className={`h-4 w-4 shrink-0 text-indigo-400 ${loadingStep === i ? "animate-spin" : "opacity-30"}`} />
+                        <ArrowPathIcon className={`h-4 w-4 shrink-0 text-zinc-400 ${loadingStep === i ? "animate-spin" : "opacity-30"}`} />
                       )}
                       <span className={loadingStep > i ? "text-zinc-800 dark:text-zinc-200" : ""}>
                         {step}
@@ -317,9 +317,9 @@ export function AnshProjectCopilotModal({
             {modalState === "input" ? (
               <>
                 <div className="flex items-center gap-1.5 text-[11px] font-bold text-zinc-400">
-                  <RobotIcon className="h-4 w-4 text-indigo-500 animate-pulse" />
+                  <RobotIcon className="h-4 w-4 text-zinc-500 animate-pulse" />
                   <span>Credit Cost:</span>
-                  <span className="text-indigo-600 dark:text-indigo-400">2 Credits</span>
+                  <span className="text-zinc-600 dark:text-zinc-400">2 Credits</span>
                 </div>
                 <div className="flex gap-2">
                   <button

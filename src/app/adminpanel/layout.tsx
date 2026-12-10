@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "ANSH Admin | Support Desk",
+  title: "Admin | Support Desk",
   robots: "noindex, nofollow",
 };
 

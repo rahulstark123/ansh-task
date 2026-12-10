@@ -202,7 +202,7 @@ function mapApiTask(t: any): Task {
 
 const COLUMNS: { id: TaskStatus; label: string; bg: string; dot: string; border: string; darkBorder: string; headerBorder: string }[] = [
   { id: "todo", label: "To Do", bg: "bg-zinc-100/80 dark:bg-zinc-900/40", dot: "bg-zinc-400", border: "border-zinc-300", darkBorder: "dark:border-zinc-600/70", headerBorder: "border-b-zinc-300/70 dark:border-b-zinc-600/50" },
-  { id: "in_progress", label: "In Progress", bg: "bg-teal-50/60 dark:bg-teal-950/20", dot: "bg-teal-500", border: "border-teal-300", darkBorder: "dark:border-teal-700/60", headerBorder: "border-b-teal-300/80 dark:border-b-teal-700/50" },
+  { id: "in_progress", label: "In Progress", bg: "bg-zinc-50/60 dark:bg-zinc-950/20", dot: "bg-zinc-500", border: "border-zinc-300", darkBorder: "dark:border-zinc-700/60", headerBorder: "border-b-zinc-300/80 dark:border-b-zinc-700/50" },
   { id: "on_hold", label: "On Hold", bg: "bg-amber-50/60 dark:bg-amber-950/20", dot: "bg-amber-500", border: "border-amber-300", darkBorder: "dark:border-amber-700/60", headerBorder: "border-b-amber-300/80 dark:border-b-amber-700/50" },
   { id: "blocked", label: "Blocked", bg: "bg-rose-50/60 dark:bg-rose-950/20", dot: "bg-rose-500", border: "border-rose-300", darkBorder: "dark:border-rose-700/60", headerBorder: "border-b-rose-300/80 dark:border-b-rose-700/50" },
   { id: "overdue", label: "Overdue", bg: "bg-red-50/60 dark:bg-red-950/20", dot: "bg-red-600", border: "border-red-400", darkBorder: "dark:border-red-700/60", headerBorder: "border-b-red-400/80 dark:border-b-red-700/50" },
@@ -249,9 +249,9 @@ function getAvatar(name: string) {
   }
   const initials = name === "Me" ? "ME" : name.trim().split(/\s+/).map(n => n[0]).join("").toUpperCase().slice(0, 2);
   const colorMap: Record<string, string> = {
-    "ME": "bg-teal-600 text-teal-50 shadow-sm shadow-teal-700/10",
-    "AR": "bg-indigo-600 text-indigo-50 shadow-sm shadow-indigo-700/10",
-    "JL": "bg-purple-600 text-purple-50 shadow-sm shadow-purple-700/10",
+    "ME": "bg-zinc-600 text-zinc-50 shadow-sm shadow-zinc-700/10",
+    "AR": "bg-zinc-600 text-zinc-50 shadow-sm shadow-zinc-700/10",
+    "JL": "bg-zinc-600 text-zinc-50 shadow-sm shadow-zinc-700/10",
     "SC": "bg-amber-600 text-amber-50 shadow-sm shadow-amber-700/10",
   };
   const colorClass = colorMap[initials] || "";
@@ -313,7 +313,7 @@ function CustomSelect({ value, onChange, options, placeholder = "Select...", cla
       <button
         type="button"
         onClick={() => setIsOpen(!isOpen)}
-        className="flex h-9 w-full items-center justify-between gap-2 rounded-xl border border-zinc-200 bg-white px-3 py-2 text-xs font-semibold text-zinc-705 outline-none hover:bg-zinc-50 dark:border-white/10 dark:bg-zinc-900 dark:text-zinc-200 dark:hover:bg-zinc-800/80 transition-all focus:ring-2 focus:ring-indigo-500/20 focus:border-indigo-500 cursor-pointer"
+        className="flex h-9 w-full items-center justify-between gap-2 rounded-xl border border-zinc-200 bg-white px-3 py-2 text-xs font-semibold text-zinc-705 outline-none hover:bg-zinc-50 dark:border-white/10 dark:bg-zinc-900 dark:text-zinc-200 dark:hover:bg-zinc-800/80 transition-all focus:ring-2 focus:ring-zinc-500/20 focus:border-zinc-500 cursor-pointer"
       >
         <div className="flex items-center gap-2 truncate">
           {selectedOption?.colorDot && (
@@ -348,7 +348,7 @@ function CustomSelect({ value, onChange, options, placeholder = "Select...", cla
                   }}
                   className={`flex w-full items-center justify-between rounded-lg px-2.5 py-2 text-xs font-semibold text-left transition-colors cursor-pointer ${
                     isSelected
-                      ? "bg-indigo-50 text-indigo-650 dark:bg-indigo-950/40 dark:text-indigo-300"
+                      ? "bg-zinc-50 text-zinc-650 dark:bg-zinc-950/40 dark:text-zinc-300"
                       : "text-zinc-650 hover:bg-zinc-50 dark:text-zinc-400 dark:hover:bg-zinc-800/40"
                   }`}
                 >
@@ -419,7 +419,7 @@ function CustomMultiSelect({
       <button
         type="button"
         onClick={() => setIsOpen((prev) => !prev)}
-        className="flex h-9 w-full items-center justify-between gap-2 rounded-xl border border-zinc-200 bg-white px-3 text-xs font-semibold text-zinc-755 shadow-sm outline-none cursor-pointer transition-all hover:bg-stone-50/60 focus:border-indigo-400 focus:ring-2 focus:ring-indigo-455/20 dark:border-zinc-800 dark:bg-zinc-950 dark:text-zinc-200 dark:hover:bg-zinc-900"
+        className="flex h-9 w-full items-center justify-between gap-2 rounded-xl border border-zinc-200 bg-white px-3 text-xs font-semibold text-zinc-755 shadow-sm outline-none cursor-pointer transition-all hover:bg-stone-50/60 focus:border-zinc-400 focus:ring-2 focus:ring-zinc-455/20 dark:border-zinc-800 dark:bg-zinc-950 dark:text-zinc-200 dark:hover:bg-zinc-900"
       >
         <div className="flex items-center gap-2 truncate">
           <span className="truncate">{displayLabel}</span>
@@ -448,7 +448,7 @@ function CustomMultiSelect({
                   onClick={() => handleToggle(opt.value)}
                   className={`flex w-full items-center justify-between rounded-lg px-2.5 py-2 text-xs font-semibold text-left transition-colors cursor-pointer ${
                     isSelected
-                      ? "bg-indigo-50 text-indigo-650 dark:bg-indigo-950/40 dark:text-indigo-300"
+                      ? "bg-zinc-50 text-zinc-650 dark:bg-zinc-950/40 dark:text-zinc-300"
                       : "text-zinc-655 hover:bg-zinc-50 dark:text-zinc-400 dark:hover:bg-zinc-800/40"
                   }`}
                 >
@@ -557,34 +557,34 @@ export function TaskDashboard({
 
     // Cycle colors/styles for custom columns
     const bgColors = [
-      "bg-indigo-50/40 dark:bg-indigo-950/10",
-      "bg-purple-50/40 dark:bg-purple-950/10",
-      "bg-fuchsia-50/40 dark:bg-fuchsia-950/10",
-      "bg-cyan-50/40 dark:bg-cyan-950/10",
+      "bg-zinc-50/40 dark:bg-zinc-950/10",
+      "bg-zinc-50/40 dark:bg-zinc-950/10",
+      "bg-zinc-50/40 dark:bg-zinc-950/10",
+      "bg-zinc-50/40 dark:bg-zinc-950/10",
     ];
     const borderColors = [
-      "border-indigo-300",
-      "border-purple-300",
-      "border-fuchsia-300",
-      "border-cyan-300",
+      "border-zinc-300",
+      "border-zinc-300",
+      "border-zinc-300",
+      "border-zinc-300",
     ];
     const darkBorderColors = [
-      "dark:border-indigo-700/60",
-      "dark:border-purple-700/60",
-      "dark:border-fuchsia-700/60",
-      "dark:border-cyan-700/60",
+      "dark:border-zinc-700/60",
+      "dark:border-zinc-700/60",
+      "dark:border-zinc-700/60",
+      "dark:border-zinc-700/60",
     ];
     const headerBorderColors = [
-      "border-b-indigo-300/80 dark:border-b-indigo-700/50",
-      "border-b-purple-300/80 dark:border-b-purple-700/50",
-      "border-b-fuchsia-300/80 dark:border-b-fuchsia-700/50",
-      "border-b-cyan-300/80 dark:border-b-cyan-700/50",
+      "border-b-zinc-300/80 dark:border-b-zinc-700/50",
+      "border-b-zinc-300/80 dark:border-b-zinc-700/50",
+      "border-b-zinc-300/80 dark:border-b-zinc-700/50",
+      "border-b-zinc-300/80 dark:border-b-zinc-700/50",
     ];
     const dotColors = [
-      "bg-indigo-500",
-      "bg-purple-500",
-      "bg-fuchsia-500",
-      "bg-cyan-500",
+      "bg-zinc-500",
+      "bg-zinc-500",
+      "bg-zinc-500",
+      "bg-zinc-500",
     ];
 
     const styleIndex = index % bgColors.length;
@@ -1728,7 +1728,7 @@ export function TaskDashboard({
               {eyebrow}
             </span>
             <span className="h-1 w-1 rounded-full bg-zinc-300 dark:bg-zinc-700" />
-            <span className="text-xs font-semibold text-[var(--app-primary)] bg-[var(--app-primary-soft)] px-2 py-0.5 rounded-full dark:bg-teal-950/40 dark:text-teal-200">
+            <span className="text-xs font-semibold text-[var(--app-primary)] bg-[var(--app-primary-soft)] px-2 py-0.5 rounded-full dark:bg-zinc-950/40 dark:text-zinc-200">
               Active: {viewMode === "table" ? tableTotal : filteredTasks.length}
             </span>
           </div>
@@ -1790,16 +1790,16 @@ export function TaskDashboard({
           </div>
 
           <div className="flex items-center gap-2.5">
-            {/* ANSH Copilot AI Action Button */}
+            {/* TasksOS Copilot AI Action Button */}
             <motion.button
               type="button"
               whileHover={{ scale: 1.01 }}
               whileTap={{ scale: 0.99 }}
               onClick={() => setIsCopilotOpen(true)}
-              className="inline-flex h-9 shrink-0 items-center justify-center gap-1.5 rounded-xl border border-indigo-200 bg-indigo-50/40 hover:bg-indigo-100/40 dark:border-indigo-500/25 dark:bg-indigo-950/20 dark:hover:bg-indigo-900/20 px-3.5 text-xs font-bold text-indigo-600 dark:text-indigo-400 shadow-sm transition-colors cursor-pointer"
+              className="inline-flex h-9 shrink-0 items-center justify-center gap-1.5 rounded-xl border border-zinc-200 bg-zinc-50/40 hover:bg-zinc-100/40 dark:border-zinc-500/25 dark:bg-zinc-950/20 dark:hover:bg-zinc-900/20 px-3.5 text-xs font-bold text-zinc-600 dark:text-zinc-400 shadow-sm transition-colors cursor-pointer"
             >
-              <RobotIcon className="h-4 w-4 text-indigo-500 dark:text-indigo-400" />
-              ANSH Copilot
+              <RobotIcon className="h-4 w-4 text-zinc-500 dark:text-zinc-400" />
+              TasksOS Copilot
             </motion.button>
 
             <div className="min-w-[10.5rem]">
@@ -1976,7 +1976,7 @@ export function TaskDashboard({
                     onDrop={(e) => handleDrop(e, col.id)}
                     className={`flex h-full min-h-[400px] w-72 shrink-0 flex-col rounded-2xl border-2 transition-all duration-200 ${col.bg} ${
                       isOver
-                        ? "border-[var(--app-primary)] shadow-[0_0_0_3px_rgba(13,148,136,0.15)] scale-[1.01]"
+                        ? "border-[var(--app-primary)] shadow-[0_0_0_3px_rgba(10,10,10,0.15)] scale-[1.01]"
                         : `${col.border} ${col.darkBorder} shadow-sm`
                     }`}
                   >
@@ -2058,7 +2058,7 @@ export function TaskDashboard({
 
                           {/* Task Title */}
                           <h4
-                            className="mt-2 truncate text-[13px] font-semibold leading-snug tracking-tight text-zinc-900 group-hover:text-[var(--app-primary)] dark:text-zinc-100 dark:group-hover:text-teal-400 transition-colors"
+                            className="mt-2 truncate text-[13px] font-semibold leading-snug tracking-tight text-zinc-900 group-hover:text-[var(--app-primary)] dark:text-zinc-100 dark:group-hover:text-zinc-400 transition-colors"
                             title={task.title}
                           >
                             {task.title}
@@ -2295,7 +2295,7 @@ export function TaskDashboard({
                           <div className="flex items-center gap-2">
                             <span
                               onClick={() => setSelectedTask(task)}
-                              className={`cursor-pointer hover:text-[var(--app-primary)] dark:hover:text-teal-400 transition-colors ${
+                              className={`cursor-pointer hover:text-[var(--app-primary)] dark:hover:text-zinc-400 transition-colors ${
                                 task.done ? "line-through text-zinc-400 dark:text-zinc-500 font-normal" : ""
                               }`}
                             >
@@ -2625,7 +2625,7 @@ export function TaskDashboard({
                       setDetailDrawerTab("notes");
                       openNotesModal();
                     }}
-                    className="rounded-lg p-1.5 text-zinc-400 hover:bg-teal-50 hover:text-teal-700 dark:hover:bg-teal-950/30 dark:hover:text-teal-400 transition-colors"
+                    className="rounded-lg p-1.5 text-zinc-400 hover:bg-zinc-50 hover:text-zinc-700 dark:hover:bg-zinc-950/30 dark:hover:text-zinc-400 transition-colors"
                     title="Add or edit notes"
                   >
                     <DocumentTextIcon className="h-4.5 w-4.5" />
@@ -2677,7 +2677,7 @@ export function TaskDashboard({
                     <button
                       type="button"
                       onClick={() => handleAiSummarise(selectedTask)}
-                      className="inline-flex items-center gap-1 rounded-lg border border-indigo-200/60 bg-indigo-50/20 hover:bg-indigo-100/30 dark:border-indigo-500/20 dark:bg-indigo-950/20 dark:hover:bg-indigo-900/20 px-2 py-0.5 text-[10px] font-bold text-indigo-600 dark:text-indigo-400 transition-colors cursor-pointer"
+                      className="inline-flex items-center gap-1 rounded-lg border border-zinc-200/60 bg-zinc-50/20 hover:bg-zinc-100/30 dark:border-zinc-500/20 dark:bg-zinc-950/20 dark:hover:bg-zinc-900/20 px-2 py-0.5 text-[10px] font-bold text-zinc-600 dark:text-zinc-400 transition-colors cursor-pointer"
                     >
                       <RobotIcon className="h-3 w-3" />
                       AI Summarise
@@ -2688,7 +2688,7 @@ export function TaskDashboard({
                       type="text"
                       value={tempTitle}
                       onChange={(e) => setTempTitle(e.target.value)}
-                      className="w-full text-base font-bold bg-transparent border-b border-zinc-200 focus:border-[var(--app-primary)] py-1.5 outline-none tracking-tight text-zinc-900 dark:text-zinc-100 dark:border-zinc-700 dark:focus:border-teal-500 transition-colors"
+                      className="w-full text-base font-bold bg-transparent border-b border-zinc-200 focus:border-[var(--app-primary)] py-1.5 outline-none tracking-tight text-zinc-900 dark:text-zinc-100 dark:border-zinc-700 dark:focus:border-zinc-500 transition-colors"
                     />
                   ) : (
                     <div
@@ -2707,14 +2707,14 @@ export function TaskDashboard({
                     onClick={() => setDetailDrawerTab("details")}
                     className={`relative flex items-center gap-1.5 px-3 py-2.5 text-xs font-bold transition-colors ${
                       detailDrawerTab === "details"
-                        ? "text-[var(--app-primary)] dark:text-teal-400"
+                        ? "text-[var(--app-primary)] dark:text-zinc-400"
                         : "text-zinc-500 hover:text-zinc-700 dark:text-zinc-400 dark:hover:text-zinc-200"
                     }`}
                   >
                     <ClipboardDocumentListIcon className="h-4 w-4" />
                     Details
                     {detailDrawerTab === "details" && (
-                      <span className="absolute inset-x-2 -bottom-px h-0.5 rounded-full bg-[var(--app-primary)] dark:bg-teal-400" />
+                      <span className="absolute inset-x-2 -bottom-px h-0.5 rounded-full bg-[var(--app-primary)] dark:bg-zinc-400" />
                     )}
                   </button>
                   <button
@@ -2722,19 +2722,19 @@ export function TaskDashboard({
                     onClick={() => setDetailDrawerTab("notes")}
                     className={`relative flex items-center gap-1.5 px-3 py-2.5 text-xs font-bold transition-colors ${
                       detailDrawerTab === "notes"
-                        ? "text-[var(--app-primary)] dark:text-teal-400"
+                        ? "text-[var(--app-primary)] dark:text-zinc-400"
                         : "text-zinc-500 hover:text-zinc-700 dark:text-zinc-400 dark:hover:text-zinc-200"
                     }`}
                   >
                     <DocumentTextIcon className="h-4 w-4" />
                     Notes
                     {taskNotes.length > 0 && (
-                      <span className="rounded-full bg-indigo-100 px-1.5 py-0.5 text-[9px] font-bold text-indigo-600 dark:bg-indigo-950/40 dark:text-indigo-300">
+                      <span className="rounded-full bg-zinc-100 px-1.5 py-0.5 text-[9px] font-bold text-zinc-600 dark:bg-zinc-950/40 dark:text-zinc-300">
                         {taskNotes.length}
                       </span>
                     )}
                     {detailDrawerTab === "notes" && (
-                      <span className="absolute inset-x-2 -bottom-px h-0.5 rounded-full bg-[var(--app-primary)] dark:bg-teal-400" />
+                      <span className="absolute inset-x-2 -bottom-px h-0.5 rounded-full bg-[var(--app-primary)] dark:bg-zinc-400" />
                     )}
                   </button>
                 </div>
@@ -2788,7 +2788,7 @@ export function TaskDashboard({
                           onChange={(val) => setTempStatus(val as TaskStatus)}
                           options={[
                             { value: "todo", label: "To Do", colorDot: "bg-zinc-450" },
-                            { value: "in_progress", label: "In Progress", colorDot: "bg-teal-500" },
+                            { value: "in_progress", label: "In Progress", colorDot: "bg-zinc-500" },
                             { value: "on_hold", label: "On Hold", colorDot: "bg-amber-500" },
                             { value: "blocked", label: "Blocked", colorDot: "bg-rose-505" },
                             { value: "overdue", label: "Overdue", colorDot: "bg-red-600" },
@@ -2799,7 +2799,7 @@ export function TaskDashboard({
                         <div className="flex flex-wrap items-center gap-2">
                           <span className={`inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1 text-xs font-bold ${
                             getEffectiveStatus(selectedTask) === "done" ? "bg-emerald-50 text-emerald-700 border-emerald-200 dark:bg-emerald-950/30 dark:text-emerald-300 dark:border-emerald-900/40" :
-                            getEffectiveStatus(selectedTask) === "in_progress" ? "bg-teal-50 text-teal-700 border-teal-200 dark:bg-teal-950/30 dark:text-teal-300 dark:border-teal-900/40" :
+                            getEffectiveStatus(selectedTask) === "in_progress" ? "bg-zinc-50 text-zinc-700 border-zinc-200 dark:bg-zinc-950/30 dark:text-zinc-300 dark:border-zinc-900/40" :
                             getEffectiveStatus(selectedTask) === "on_hold" ? "bg-amber-50 text-amber-700 border-amber-200 dark:bg-amber-950/30 dark:text-amber-300 dark:border-amber-900/40" :
                             getEffectiveStatus(selectedTask) === "blocked" ? "bg-rose-50 text-rose-700 border-rose-200 dark:bg-rose-950/30 dark:text-rose-300 dark:border-rose-900/40" :
                             getEffectiveStatus(selectedTask) === "overdue" ? "bg-red-50 text-red-700 border-red-200 dark:bg-red-950/30 dark:text-red-300 dark:border-red-900/40" :
@@ -2807,7 +2807,7 @@ export function TaskDashboard({
                           }`}>
                             <span className={`h-1.5 w-1.5 rounded-full ${
                               getEffectiveStatus(selectedTask) === "done" ? "bg-emerald-500" :
-                              getEffectiveStatus(selectedTask) === "in_progress" ? "bg-teal-500" :
+                              getEffectiveStatus(selectedTask) === "in_progress" ? "bg-zinc-500" :
                               getEffectiveStatus(selectedTask) === "on_hold" ? "bg-amber-500" :
                               getEffectiveStatus(selectedTask) === "blocked" ? "bg-rose-500" :
                               getEffectiveStatus(selectedTask) === "overdue" ? "bg-red-600" :
@@ -2891,7 +2891,7 @@ export function TaskDashboard({
                               value: a,
                               label: a,
                               icon: (
-                                <span className="flex h-4.5 w-4.5 items-center justify-center rounded-full bg-indigo-100 text-[8px] font-black text-indigo-700 dark:bg-indigo-950/40 dark:text-indigo-300 shrink-0">
+                                <span className="flex h-4.5 w-4.5 items-center justify-center rounded-full bg-zinc-100 text-[8px] font-black text-zinc-700 dark:bg-zinc-950/40 dark:text-zinc-300 shrink-0">
                                   {initials}
                                 </span>
                               )
@@ -2943,7 +2943,7 @@ export function TaskDashboard({
                           }))}
                         />
                       ) : (
-                        <span className="inline-flex items-center gap-1.5 rounded-lg bg-indigo-50/80 px-2.5 py-1 text-xs font-bold text-indigo-650 border border-indigo-100/50 dark:bg-indigo-950/30 dark:text-indigo-350 dark:border-indigo-900/30">
+                        <span className="inline-flex items-center gap-1.5 rounded-lg bg-zinc-50/80 px-2.5 py-1 text-xs font-bold text-zinc-650 border border-zinc-100/50 dark:bg-zinc-950/30 dark:text-zinc-350 dark:border-zinc-900/30">
                           {selectedTask.category || "General"}
                         </span>
                       )}
@@ -2982,7 +2982,7 @@ export function TaskDashboard({
                         Attachments
                       </h5>
                       {(isEditingTaskDetails ? tempAttachments : urlsToAttachments(selectedTask.attachmentUrls)).length > 0 && (
-                        <span className="rounded-full bg-indigo-100 px-1.5 py-0.5 text-[9px] font-bold text-indigo-600 dark:bg-indigo-950/40 dark:text-indigo-300">
+                        <span className="rounded-full bg-zinc-100 px-1.5 py-0.5 text-[9px] font-bold text-zinc-600 dark:bg-zinc-950/40 dark:text-zinc-300">
                           {(isEditingTaskDetails ? tempAttachments : urlsToAttachments(selectedTask.attachmentUrls)).length}
                         </span>
                       )}
@@ -2993,7 +2993,7 @@ export function TaskDashboard({
                           type="button"
                           onClick={() => detailAttachInputRef.current?.click()}
                           disabled={attachmentsUploading}
-                          className="flex items-center gap-1 rounded-lg border border-dashed border-zinc-300 px-2.5 py-1 text-[10px] font-semibold text-zinc-500 hover:border-indigo-400 hover:bg-indigo-50 hover:text-indigo-600 dark:border-white/10 dark:hover:border-indigo-600/50 dark:hover:bg-indigo-950/20 dark:hover:text-indigo-300 transition-all disabled:opacity-50 disabled:cursor-not-allowed"
+                          className="flex items-center gap-1 rounded-lg border border-dashed border-zinc-300 px-2.5 py-1 text-[10px] font-semibold text-zinc-500 hover:border-zinc-400 hover:bg-zinc-50 hover:text-zinc-600 dark:border-white/10 dark:hover:border-zinc-600/50 dark:hover:bg-zinc-950/20 dark:hover:text-zinc-300 transition-all disabled:opacity-50 disabled:cursor-not-allowed"
                         >
                           <PaperClipIcon className="h-3 w-3" />
                           {attachmentsUploading ? "Uploading…" : "Add files"}
@@ -3059,11 +3059,11 @@ export function TaskDashboard({
                                   </div>
                                 </button>
                                 <div className="flex items-center gap-2 px-3 py-2">
-                                  <PaperClipIcon className="h-3.5 w-3.5 shrink-0 text-indigo-400" />
+                                  <PaperClipIcon className="h-3.5 w-3.5 shrink-0 text-zinc-400" />
                                   <button
                                     type="button"
                                     onClick={() => openAttachment(att)}
-                                    className="flex-1 truncate text-left text-[11px] font-semibold text-zinc-700 hover:text-[var(--app-primary)] dark:text-zinc-300 dark:hover:text-teal-400 transition-colors"
+                                    className="flex-1 truncate text-left text-[11px] font-semibold text-zinc-700 hover:text-[var(--app-primary)] dark:text-zinc-300 dark:hover:text-zinc-400 transition-colors"
                                     title="Preview image"
                                   >
                                     {att.name}
@@ -3101,11 +3101,11 @@ export function TaskDashboard({
                             key={`${att.name}-${idx}`}
                             className="flex items-center gap-2 rounded-xl border border-zinc-200/80 bg-zinc-50 px-3 py-2 dark:border-white/[0.06] dark:bg-zinc-900/60"
                           >
-                            <PaperClipIcon className="h-3.5 w-3.5 shrink-0 text-indigo-400" />
+                            <PaperClipIcon className="h-3.5 w-3.5 shrink-0 text-zinc-400" />
                             <button
                               type="button"
                               onClick={() => openAttachment(att)}
-                              className="flex-1 truncate text-left text-[11px] font-semibold text-zinc-700 hover:text-[var(--app-primary)] dark:text-zinc-300 dark:hover:text-teal-400 transition-colors"
+                              className="flex-1 truncate text-left text-[11px] font-semibold text-zinc-700 hover:text-[var(--app-primary)] dark:text-zinc-300 dark:hover:text-zinc-400 transition-colors"
                               title="Open file"
                             >
                               {att.name}
@@ -3145,7 +3145,7 @@ export function TaskDashboard({
                       type="button"
                       onClick={() => detailAttachInputRef.current?.click()}
                       disabled={attachmentsUploading}
-                      className="flex w-full items-center justify-center gap-2 rounded-xl border border-dashed border-zinc-200 py-3 text-[11px] font-semibold text-zinc-400 hover:border-indigo-300 hover:bg-indigo-50/40 hover:text-indigo-500 dark:border-white/[0.06] dark:hover:bg-indigo-950/10 transition-all disabled:opacity-50 disabled:cursor-not-allowed"
+                      className="flex w-full items-center justify-center gap-2 rounded-xl border border-dashed border-zinc-200 py-3 text-[11px] font-semibold text-zinc-400 hover:border-zinc-300 hover:bg-zinc-50/40 hover:text-zinc-500 dark:border-white/[0.06] dark:hover:bg-zinc-950/10 transition-all disabled:opacity-50 disabled:cursor-not-allowed"
                     >
                       <PaperClipIcon className="h-4 w-4" />
                       {attachmentsUploading ? "Uploading…" : "Click to attach files"}
@@ -3176,7 +3176,7 @@ export function TaskDashboard({
 
                   {taskNotesLoading ? (
                     <div className="flex justify-center py-12">
-                      <div className="h-7 w-7 animate-spin rounded-full border-2 border-teal-500 border-t-transparent" />
+                      <div className="h-7 w-7 animate-spin rounded-full border-2 border-zinc-500 border-t-transparent" />
                     </div>
                   ) : taskNotes.length === 0 ? (
                     <div className="rounded-xl border border-dashed border-zinc-200 bg-zinc-50/40 px-4 py-10 text-center dark:border-white/10 dark:bg-zinc-900/30">
@@ -3271,7 +3271,7 @@ export function TaskDashboard({
                     <button
                       type="button"
                       onClick={handleSaveTaskEdits}
-                      className="rounded-xl bg-gradient-to-r from-indigo-500 to-purple-600 px-5 py-2 text-xs font-bold text-white shadow-md hover:brightness-110 active:scale-98 transition-all"
+                      className="rounded-xl bg-zinc-900 px-5 py-2 text-xs font-bold text-white shadow-md hover:brightness-110 active:scale-98 transition-all"
                     >
                       Save Changes
                     </button>
