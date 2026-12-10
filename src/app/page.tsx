@@ -4,7 +4,7 @@ import { LandingSeoContent } from "@/components/landing/LandingSeoContent";
 const LANDING_TITLE =
   "TasksOS X Rasim Labs — All-in-One Task & Project Management for MSMEs";
 const LANDING_DESCRIPTION =
-  "TasksOS X Rasim Labs, an initiative by Rasim Labs, helps MSME teams manage Kanban boards, Brain Boards, activity feed, and announcements in one workspace. Free plan + 14-day Pro trial at tasks.anshapps.com.";
+  "TasksOS X Rasim Labs, an initiative by Rasim Labs, helps MSME teams manage Kanban boards, Brain Boards, activity feed, and announcements in one workspace. Free plan + 14-day Pro trial at tasksos.rasimlabs.store.";
 
 export const metadata = buildSiteMetadata({
   title: LANDING_TITLE,

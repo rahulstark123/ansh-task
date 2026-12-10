@@ -62,7 +62,7 @@ export default function OpenGraphImage() {
             color: "#94a3b8",
           }}
         >
-          tasks.anshapps.com · Free to start
+          tasksos.rasimlabs.store · Free to start
         </div>
       </div>
     ),

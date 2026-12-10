@@ -8,7 +8,7 @@ export const LANDING_FAQS = [
   {
     question: "What is TasksOS and what does it do?",
     answer:
-      "TasksOS (tasks.anshapps.com) is a task and project management workspace by Rasim Labs. It helps MSME teams assign work on Kanban boards, brainstorm on Brain Boards, track progress in an activity feed, post pinned announcements, manage teams with granular permissions, and raise support tickets — all in one app. Free plan available; Pro is ₹299/user/month + GST 18%.",
+      "TasksOS (tasksos.rasimlabs.store) is a task and project management workspace by Rasim Labs. It helps MSME teams assign work on Kanban boards, brainstorm on Brain Boards, track progress in an activity feed, post pinned announcements, manage teams with granular permissions, and raise support tickets — all in one app. Free plan available; Pro is ₹299/user/month + GST 18%.",
   },
   {
     question: "How does TasksOS benefit MSMEs compared to other task management apps?",

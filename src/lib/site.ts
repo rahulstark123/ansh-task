@@ -1,6 +1,6 @@
 export const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") ||
-  "https://tasks.anshapps.com";
+  "https://tasksos.rasimlabs.store";
 
 /** Product name shown across the app. Sits alongside the Rasim Labs parent brand. */
 export const SITE_NAME = "TasksOS X Rasim Labs";
@@ -26,7 +26,7 @@ export const GSTIN = "10DIUPR1358M1ZP";
 export const DEFAULT_TITLE =
   "TasksOS X Rasim Labs — Task & Project Management App for MSME Teams";
 export const DEFAULT_DESCRIPTION =
-  "TasksOS X Rasim Labs, an initiative by Rasim Labs, is an all-in-one task and project workspace for MSMEs — Kanban boards, Brain Boards, activity feed, announcements, and support. Free to start at tasks.anshapps.com.";
+  "TasksOS X Rasim Labs, an initiative by Rasim Labs, is an all-in-one task and project workspace for MSMEs — Kanban boards, Brain Boards, activity feed, announcements, and support. Free to start at tasksos.rasimlabs.store.";
 
 /** Used when file-based opengraph-image is unavailable. */
 export const OG_IMAGE_PATH = "/rasim-labs-logo.svg";
@@ -39,7 +39,7 @@ export const SEO_KEYWORDS = [
   "Rasim Labs",
   "ansh tasks",
   "ansh task app",
-  "tasks.anshapps.com",
+  "tasksos.rasimlabs.store",
   "task management app",
   "project management software",
   "MSME task manager",
@@ -57,7 +57,7 @@ export const SEO_KEYWORDS = [
 ] as const;
 
 /** Subdomain hostname for Google site-name alternateName fallback (must be lowercase). */
-export const SITE_HOSTNAME = "tasks.anshapps.com";
+export const SITE_HOSTNAME = "tasksos.rasimlabs.store";
 
 /** Optional: set GOOGLE_SITE_VERIFICATION in env for Search Console. */
 export const GOOGLE_SITE_VERIFICATION =

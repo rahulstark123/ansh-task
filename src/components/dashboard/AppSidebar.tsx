@@ -37,7 +37,7 @@ const ECOSYSTEM_APPS = [
     subtext: "Team task & project tracker",
     status: "HERE",
     dotColor: "#3b82f6",
-    link: "https://tasks.anshapps.com",
+    link: "https://tasksos.rasimlabs.store",
     statusColor: "blue",
   },
   {
