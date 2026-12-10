@@ -551,7 +551,7 @@ export default function BillingSettingsPage() {
               ? `Additional seats — ${subscriptionBilling === "yearly" ? "Yearly" : "Monthly"} (${additionalSeats} seat${additionalSeats > 1 ? "s" : ""})`
               : `Pro Plan — ${billing === "yearly" ? "Yearly" : "Monthly"} (${checkoutUsers} seat${checkoutUsers > 1 ? "s" : ""})`,
           // Razorpay requires a public HTTPS URL (relative paths often fail → default/ wrong logo)
-          image: `${SITE_URL.replace(/\/$/, "")}/logoAnshapps.png`,
+          image: `${SITE_URL.replace(/\/$/, "")}/rasim-labs-logo.svg`,
           prefill: checkoutPrefill,
           ...(checkoutReadonly ? { readonly: checkoutReadonly } : {}),
           theme: { color: "#0d9488" },

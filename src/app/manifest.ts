@@ -13,9 +13,9 @@ export default function manifest(): MetadataRoute.Manifest {
     theme_color: "#6366f1",
     icons: [
       {
-        src: "/anshFavicon.png",
-        sizes: "512x512",
-        type: "image/png",
+        src: "/rasim-labs-logo.svg",
+        sizes: "any",
+        type: "image/svg+xml",
       },
     ],
     scope: SITE_URL,

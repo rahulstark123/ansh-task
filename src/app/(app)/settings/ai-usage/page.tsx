@@ -207,7 +207,7 @@ export default function AiUsagePage() {
           currency: currency || "INR",
           name: "TasksOS",
           description: `Buy AI Credits — ${pkg.label} (${pkg.credits} credits)`,
-          image: `${window.location.origin}/logoAnshapps.png`,
+          image: `${window.location.origin}/rasim-labs-logo.svg`,
           prefill: {
             email,
             name: session?.user?.user_metadata?.full_name || email.split("@")[0],

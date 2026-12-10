@@ -68,9 +68,9 @@ export function buildSiteMetadata(options: BuildMetadataOptions = {}): Metadata 
       description,
     },
     icons: {
-      icon: "/anshFavicon.png",
-      shortcut: "/anshFavicon.png",
-      apple: "/anshFavicon.png",
+      icon: [{ url: "/rasim-labs-logo.svg", type: "image/svg+xml" }],
+      shortcut: "/rasim-labs-logo.svg",
+      apple: "/rasim-labs-logo.svg",
     },
     appleWebApp: {
       title: SITE_NAME,
@@ -116,7 +116,7 @@ export function buildLandingJsonLd() {
         "@id": `${SITE_URL}/#organization`,
         name: SITE_NAME,
         url: SITE_URL,
-        logo: `${SITE_URL}/logoAnshapps.png`,
+        logo: `${SITE_URL}/rasim-labs-logo.svg`,
         parentOrganization: {
           "@type": "Organization",
           name: PARENT_NAME,
@@ -128,7 +128,7 @@ export function buildLandingJsonLd() {
         "@id": `${PARENT_URL}/#organization`,
         name: PARENT_NAME,
         url: PARENT_URL,
-        logo: `${SITE_URL}/logoAnshapps.png`,
+        logo: `${SITE_URL}/rasim-labs-logo.svg`,
         sameAs: ECOSYSTEM_LINKS.map((link) => link.url),
       },
       {

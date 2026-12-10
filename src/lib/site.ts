@@ -29,7 +29,7 @@ export const DEFAULT_DESCRIPTION =
   "TasksOS X Rasim Labs, an initiative by Rasim Labs, is an all-in-one task and project workspace for MSMEs — Kanban boards, Brain Boards, activity feed, announcements, and support. Free to start at tasks.anshapps.com.";
 
 /** Used when file-based opengraph-image is unavailable. */
-export const OG_IMAGE_PATH = "/logoAnshapps.png";
+export const OG_IMAGE_PATH = "/rasim-labs-logo.svg";
 export const OG_IMAGE_ALT =
   "TasksOS X Rasim Labs — task and project management workspace for MSME teams, an initiative by Rasim Labs";
 
