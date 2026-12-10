@@ -101,7 +101,7 @@ export function AppTopBar() {
       id: "seed-2",
       type: "project",
       title: "Project Progress",
-      description: "Project 'ANSH Task — Core platform' reached 68% completion.",
+      description: "Project 'TasksOS — Core platform' reached 68% completion.",
       time: "1h ago",
       read: false,
     },
@@ -603,11 +603,11 @@ export function AppTopBar() {
 
   const getItemIcon = (type: SearchItem["type"]) => {
     switch (type) {
-      case "page": return <GlobeAltIcon className="h-4.5 w-4.5 text-indigo-500" />;
+      case "page": return <GlobeAltIcon className="h-4.5 w-4.5 text-zinc-500" />;
       case "project": return <FolderIcon className="h-4.5 w-4.5 text-amber-500" />;
       case "task": return <ClipboardDocumentIcon className="h-4.5 w-4.5 text-emerald-500" />;
-      case "member": return <UserIcon className="h-4.5 w-4.5 text-pink-500" />;
-      case "action": return <SparklesIcon className="h-4.5 w-4.5 text-purple-500" />;
+      case "member": return <UserIcon className="h-4.5 w-4.5 text-zinc-500" />;
+      case "action": return <SparklesIcon className="h-4.5 w-4.5 text-zinc-500" />;
       default: return <Cog6ToothIcon className="h-4.5 w-4.5 text-zinc-500" />;
     }
   };
@@ -643,7 +643,7 @@ export function AppTopBar() {
                 isTrial || isPlanExpiringSoon
                   ? "bg-gradient-to-r from-amber-500 to-orange-500 text-white shadow-md shadow-amber-500/10 hover:brightness-110"
                   : plan === "pro"
-                  ? "bg-gradient-to-r from-[var(--app-primary)] to-emerald-500 text-white shadow-md shadow-teal-500/10 hover:brightness-110"
+                  ? "bg-[var(--app-primary)] text-white shadow-md shadow-zinc-500/10 hover:brightness-110"
                   : "border border-zinc-200 bg-zinc-50/50 text-zinc-550 hover:bg-zinc-100 hover:text-zinc-700 dark:border-white/10 dark:bg-zinc-900/50 dark:text-zinc-400 dark:hover:bg-zinc-800/80 dark:hover:text-zinc-300"
               }`}
             >
@@ -661,12 +661,12 @@ export function AppTopBar() {
                 </>
               ) : hasScheduledPro && plan === "pro" ? (
                 <>
-                  <SparklesIcon className="h-3 w-3 animate-pulse text-teal-200" />
+                  <SparklesIcon className="h-3 w-3 animate-pulse text-zinc-200" />
                   PRO · Renewal scheduled
                 </>
               ) : plan === "pro" ? (
                 <>
-                  <SparklesIcon className="h-3 w-3 animate-pulse text-teal-200" />
+                  <SparklesIcon className="h-3 w-3 animate-pulse text-zinc-200" />
                   PRO
                 </>
               ) : (
@@ -682,10 +682,10 @@ export function AppTopBar() {
           {aiCredits !== null && (
             <Link
               href="/billing/ai-usage"
-              className="inline-flex h-7 items-center gap-1.5 rounded-full border border-indigo-250 bg-indigo-50/50 hover:bg-indigo-100/50 dark:border-indigo-500/20 dark:bg-indigo-950/20 dark:hover:bg-indigo-900/30 px-3 text-[10px] font-black uppercase tracking-wider text-indigo-650 dark:text-indigo-400 transition-colors shadow-sm cursor-pointer"
+              className="inline-flex h-7 items-center gap-1.5 rounded-full border border-zinc-250 bg-zinc-50/50 hover:bg-zinc-100/50 dark:border-zinc-500/20 dark:bg-zinc-950/20 dark:hover:bg-zinc-900/30 px-3 text-[10px] font-black uppercase tracking-wider text-zinc-650 dark:text-zinc-400 transition-colors shadow-sm cursor-pointer"
               title="AI Credits Remaining"
             >
-              <CpuChipIcon className="h-3.5 w-3.5 text-indigo-500 dark:text-indigo-400" />
+              <CpuChipIcon className="h-3.5 w-3.5 text-zinc-500 dark:text-zinc-400" />
               <span>AI Credits: {aiCredits}</span>
             </Link>
           )}
@@ -696,13 +696,13 @@ export function AppTopBar() {
             <button
               onClick={() => setIsNotificationOpen(!isNotificationOpen)}
               className={`relative flex h-9 w-9 items-center justify-center rounded-xl border border-zinc-200/90 bg-white/90 text-zinc-550 shadow-[0_1px_0_rgba(0,0,0,0.04)] transition-all hover:bg-zinc-50 dark:border-white/[0.08] dark:bg-zinc-900/50 dark:text-zinc-400 dark:hover:bg-zinc-800/80 cursor-pointer outline-none ${
-                isNotificationOpen ? "ring-2 ring-teal-500/20 border-teal-500/50 text-teal-600 dark:text-teal-400" : ""
+                isNotificationOpen ? "ring-2 ring-zinc-500/20 border-zinc-500/50 text-zinc-600 dark:text-zinc-400" : ""
               }`}
               title="Notifications"
             >
               <BellIcon className="h-5 w-5" />
               {unreadCount > 0 && (
-                <span className="absolute -top-1.5 -right-1.5 flex h-4.5 min-w-[18px] items-center justify-center rounded-full bg-teal-500 px-1 text-[9px] font-black text-white ring-2 ring-white dark:bg-teal-500 dark:ring-zinc-950 animate-pulse">
+                <span className="absolute -top-1.5 -right-1.5 flex h-4.5 min-w-[18px] items-center justify-center rounded-full bg-zinc-500 px-1 text-[9px] font-black text-white ring-2 ring-white dark:bg-zinc-500 dark:ring-zinc-950 animate-pulse">
                   {unreadCount}
                 </span>
               )}
@@ -727,7 +727,7 @@ export function AppTopBar() {
                         onClick={() => {
                           setNotifications((prev) => prev.map((n) => ({ ...n, read: true })));
                         }}
-                        className="text-[10px] font-extrabold text-teal-600 hover:text-teal-700 dark:text-teal-405 dark:hover:text-teal-300 transition-colors cursor-pointer"
+                        className="text-[10px] font-extrabold text-zinc-600 hover:text-zinc-700 dark:text-zinc-405 dark:hover:text-zinc-300 transition-colors cursor-pointer"
                       >
                         Mark all read
                       </button>
@@ -763,13 +763,13 @@ export function AppTopBar() {
                             }
                           }}
                           className={`flex items-start gap-3 p-3.5 hover:bg-zinc-50/80 dark:hover:bg-white/[0.01] transition-all cursor-pointer ${
-                            !n.read ? "bg-teal-50/15 dark:bg-teal-500/[0.01]" : ""
+                            !n.read ? "bg-zinc-50/15 dark:bg-zinc-500/[0.01]" : ""
                           }`}
                         >
                           {/* Notification icon */}
                           <div className={`flex h-7 w-7 shrink-0 items-center justify-center rounded-lg border shadow-sm ${
                             !n.read 
-                              ? "bg-teal-50 border-teal-100 text-teal-600 dark:bg-teal-950/20 dark:border-teal-900/30 dark:text-teal-400" 
+                              ? "bg-zinc-50 border-zinc-100 text-zinc-600 dark:bg-zinc-950/20 dark:border-zinc-900/30 dark:text-zinc-400" 
                               : "bg-zinc-50 border-zinc-100 text-zinc-400 dark:bg-zinc-900 dark:border-white/5 dark:text-zinc-500"
                           }`}>
                             {getNotificationIcon(n.type)}
@@ -793,7 +793,7 @@ export function AppTopBar() {
 
                           {/* Unread indicator dot */}
                           {!n.read && (
-                            <span className="h-1.5 w-1.5 rounded-full bg-teal-500 shrink-0 mt-1.5" />
+                            <span className="h-1.5 w-1.5 rounded-full bg-zinc-500 shrink-0 mt-1.5" />
                           )}
                         </div>
                       ))
@@ -827,7 +827,7 @@ export function AppTopBar() {
           >
             <button 
               onClick={() => setIsProfileCardOpen(!isProfileCardOpen)}
-              className="flex h-9 w-9 items-center justify-center rounded-full bg-gradient-to-br from-[var(--app-gradient-from)] to-[var(--app-gradient-to)] text-[11px] font-semibold text-white shadow-sm ring-1 ring-black/5 dark:ring-white/10 cursor-pointer overflow-hidden outline-none"
+              className="flex h-9 w-9 items-center justify-center rounded-full bg-[var(--app-primary)] text-[11px] font-semibold text-white shadow-sm ring-1 ring-black/5 dark:ring-white/10 cursor-pointer overflow-hidden outline-none"
             >
               {userInfo?.avatar ? (
                 <img src={userInfo.avatar} alt={userInfo.name} className="h-full w-full object-cover" />
@@ -846,7 +846,7 @@ export function AppTopBar() {
                   className="absolute right-0 mt-2.5 w-64 z-50 rounded-2xl border border-zinc-200 bg-white p-4 shadow-xl dark:border-white/10 dark:bg-[#121418] text-left"
                 >
                   <div className="flex items-center gap-3 pb-3 border-b border-zinc-100 dark:border-white/[0.04]">
-                    <div className="h-10 w-10 shrink-0 rounded-full bg-gradient-to-br from-[var(--app-gradient-from)] to-[var(--app-gradient-to)] flex items-center justify-center text-xs font-bold text-white overflow-hidden">
+                    <div className="h-10 w-10 shrink-0 rounded-full bg-[var(--app-primary)] flex items-center justify-center text-xs font-bold text-white overflow-hidden">
                       {userInfo?.avatar ? (
                         <img src={userInfo.avatar} alt={userInfo.name} className="h-full w-full object-cover" />
                       ) : (
@@ -855,7 +855,7 @@ export function AppTopBar() {
                     </div>
                     <div className="min-w-0 flex-1">
                       <h4 className="text-xs font-bold text-zinc-900 dark:text-zinc-50 truncate">
-                        {userInfo?.name || "ANSH User"}
+                        {userInfo?.name || "User"}
                       </h4>
                       <p className="text-[10px] text-zinc-500 dark:text-zinc-400 truncate mt-0.5">
                         {userInfo?.email || ""}
@@ -991,7 +991,7 @@ export function AppTopBar() {
                           
                           {/* Navigation Indicator / Hint */}
                           {isSelected && (
-                            <span className="text-[9px] font-black uppercase tracking-wider text-[var(--app-primary-soft-text)]/70 bg-[var(--app-primary)]/10 dark:bg-teal-500/20 px-2 py-0.5 rounded">
+                            <span className="text-[9px] font-black uppercase tracking-wider text-[var(--app-primary-soft-text)]/70 bg-[var(--app-primary)]/10 dark:bg-zinc-500/20 px-2 py-0.5 rounded">
                               Jump to ↵
                             </span>
                           )}

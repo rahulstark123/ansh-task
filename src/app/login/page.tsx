@@ -185,7 +185,7 @@ export default function LoginPage() {
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
                     placeholder="alex@example.com"
-                    className="block w-full rounded-xl border border-zinc-300 bg-white px-4 py-3.5 text-sm text-zinc-900 shadow-[0_1px_2px_rgba(0,0,0,0.04)] outline-none transition-all placeholder:text-zinc-400 focus:border-teal-500 focus:ring-1 focus:ring-teal-500 dark:!bg-white dark:!text-zinc-900"
+                    className="block w-full rounded-xl border border-zinc-300 bg-white px-4 py-3.5 text-sm text-zinc-900 shadow-[0_1px_2px_rgba(0,0,0,0.04)] outline-none transition-all placeholder:text-zinc-400 focus:border-zinc-500 focus:ring-1 focus:ring-zinc-500 dark:!bg-white dark:!text-zinc-900"
                   />
                 </div>
               </div>
@@ -204,7 +204,7 @@ export default function LoginPage() {
                     value={password}
                     onChange={(e) => setPassword(e.target.value)}
                     placeholder="password123"
-                    className="block w-full rounded-xl border border-zinc-300 bg-white pl-4 pr-10 py-3.5 text-sm text-zinc-900 shadow-[0_1px_2px_rgba(0,0,0,0.04)] outline-none transition-all placeholder:text-zinc-400 focus:border-teal-500 focus:ring-1 focus:ring-teal-500 dark:!bg-white dark:!text-zinc-900"
+                    className="block w-full rounded-xl border border-zinc-300 bg-white pl-4 pr-10 py-3.5 text-sm text-zinc-900 shadow-[0_1px_2px_rgba(0,0,0,0.04)] outline-none transition-all placeholder:text-zinc-400 focus:border-zinc-500 focus:ring-1 focus:ring-zinc-500 dark:!bg-white dark:!text-zinc-900"
                   />
                   <button
                     type="button"
@@ -225,7 +225,7 @@ export default function LoginPage() {
                         ? `/forgot-password?email=${encodeURIComponent(email)}`
                         : "/forgot-password"
                     }
-                    className="text-[10px] font-bold tracking-widest text-teal-600 hover:text-teal-500"
+                    className="text-[10px] font-bold tracking-widest text-zinc-600 hover:text-zinc-500"
                   >
                     Forgot password?
                   </Link>
@@ -254,8 +254,8 @@ export default function LoginPage() {
             </form>
 
             <p className="mt-10 text-center text-sm font-medium text-zinc-500">
-              New to ANSH?{" "}
-              <Link href="/signup" className="font-bold text-teal-600 hover:text-teal-500">
+              New to TasksOS?{" "}
+              <Link href="/signup" className="font-bold text-zinc-600 hover:text-zinc-500">
                 Create an account
               </Link>
             </p>
@@ -263,7 +263,7 @@ export default function LoginPage() {
           
           <div className="pt-8 pb-4 text-center">
             <p className="text-xs text-zinc-400">
-              © 2026 ANSH Task. All rights reserved.
+              © 2026 TasksOS. All rights reserved.
             </p>
           </div>
 
@@ -287,7 +287,7 @@ export default function LoginPage() {
               className="w-full max-w-sm rounded-3xl border border-white/[0.08] bg-zinc-900/90 p-8 text-center shadow-2xl backdrop-blur-xl"
             >
               <div className="flex justify-center mb-6">
-                <div className="relative flex h-14 w-14 items-center justify-center rounded-2xl bg-teal-500/15 border border-teal-500/30 text-teal-400">
+                <div className="relative flex h-14 w-14 items-center justify-center rounded-2xl bg-zinc-500/15 border border-zinc-500/30 text-zinc-400">
                   <ArrowPathIcon className="h-6 w-6 animate-spin" />
                 </div>
               </div>

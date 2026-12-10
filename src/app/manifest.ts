@@ -6,7 +6,7 @@ export default function manifest(): MetadataRoute.Manifest {
     name: `${SITE_NAME} — Task & Project Management`,
     short_name: SITE_NAME,
     description:
-      "All-in-one task and project workspace for MSME teams by ANSH Apps.",
+      "All-in-one task and project workspace for MSME teams by Rasim Labs.",
     start_url: "/",
     display: "standalone",
     background_color: "#ffffff",

@@ -41,7 +41,7 @@ type TicketDetail = TicketListItem & {
 };
 
 function statusBadgeClass(status: TicketStatus) {
-  if (status === "Open") return "bg-sky-500/15 text-sky-300";
+  if (status === "Open") return "bg-zinc-500/15 text-zinc-300";
   if (status === "In Progress") return "bg-amber-500/15 text-amber-300";
   return "bg-emerald-500/15 text-emerald-300";
 }
@@ -147,7 +147,7 @@ export function AdminTicketsView() {
     <>
       <header className="border-b border-white/10 px-6 py-5">
         <div className="flex items-center gap-2">
-          <ChatBubbleLeftRightIcon className="h-5 w-5 text-violet-400" />
+          <ChatBubbleLeftRightIcon className="h-5 w-5 text-zinc-400" />
           <div>
             <h1 className="text-lg font-bold text-white">Support Tickets</h1>
             <p className="text-xs text-zinc-500">All workspaces · select a ticket to reply</p>
@@ -165,7 +165,7 @@ export function AdminTicketsView() {
                 onClick={() => setStatusFilter(tab)}
                 className={`rounded-lg px-2.5 py-1 text-[11px] font-semibold ${
                   statusFilter === tab
-                    ? "bg-violet-500/20 text-violet-300"
+                    ? "bg-zinc-500/20 text-zinc-300"
                     : "text-zinc-500 hover:bg-white/5"
                 }`}
               >
@@ -187,7 +187,7 @@ export function AdminTicketsView() {
                   onClick={() => setSelectedId(t.id)}
                   className={`block w-full border-b border-white/5 px-4 py-3.5 text-left transition-colors ${
                     selectedId === t.id
-                      ? "bg-violet-500/10"
+                      ? "bg-zinc-500/10"
                       : "hover:bg-white/5"
                   }`}
                 >
@@ -217,7 +217,7 @@ export function AdminTicketsView() {
             </div>
           ) : loadingDetail || !detail ? (
             <div className="flex h-full min-h-[400px] items-center justify-center">
-              <div className="h-7 w-7 animate-spin rounded-full border-2 border-violet-500 border-t-transparent" />
+              <div className="h-7 w-7 animate-spin rounded-full border-2 border-zinc-500 border-t-transparent" />
             </div>
           ) : (
             <div className="mx-auto max-w-3xl space-y-4">
@@ -268,7 +268,7 @@ export function AdminTicketsView() {
                         <div
                           className={`max-w-[85%] rounded-xl px-3 py-2.5 text-xs ${
                             r.authorRole === "admin"
-                              ? "bg-violet-500/15 text-zinc-200"
+                              ? "bg-zinc-500/15 text-zinc-200"
                               : "bg-white/5 text-zinc-200"
                           }`}
                         >
@@ -289,13 +289,13 @@ export function AdminTicketsView() {
                     value={replyText}
                     onChange={(e) => setReplyText(e.target.value)}
                     placeholder="Type your reply to the customer…"
-                    className="flex-1 resize-none rounded-xl border border-white/10 bg-[#0b0f1a] p-3 text-xs text-zinc-100 outline-none focus:border-violet-500"
+                    className="flex-1 resize-none rounded-xl border border-white/10 bg-[#0b0f1a] p-3 text-xs text-zinc-100 outline-none focus:border-zinc-500"
                   />
                   <button
                     type="button"
                     disabled={sending || !replyText.trim()}
                     onClick={handleSendReply}
-                    className="flex h-10 w-10 shrink-0 items-center justify-center self-end rounded-xl bg-violet-600 text-white hover:bg-violet-500 disabled:opacity-50"
+                    className="flex h-10 w-10 shrink-0 items-center justify-center self-end rounded-xl bg-zinc-600 text-white hover:bg-zinc-500 disabled:opacity-50"
                     title="Send reply"
                   >
                     {sending ? (

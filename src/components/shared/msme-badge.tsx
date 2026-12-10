@@ -49,7 +49,7 @@ export function UdyamNumberBadge({
       className={`inline-flex w-fit max-w-full items-center gap-2.5 rounded-xl border border-zinc-200/80 bg-white px-3 py-2.5 text-left transition-colors hover:bg-zinc-50 dark:border-zinc-800 dark:bg-zinc-900/80 dark:hover:bg-zinc-900 ${className}`}
       aria-label={`Udyam registration number ${UDYAM_REGISTRATION_NUMBER}`}
     >
-      <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-violet-500/15 text-violet-500 dark:bg-violet-500/20 dark:text-violet-400">
+      <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-zinc-500/15 text-zinc-500 dark:bg-zinc-500/20 dark:text-zinc-400">
         <BadgeCheck className="h-4 w-4" />
       </span>
       <span className="min-w-0 space-y-0.5">

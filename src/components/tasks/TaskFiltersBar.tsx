@@ -25,7 +25,7 @@ export function TaskFiltersBar({ onAddClick }: TaskFiltersBarProps) {
             whileHover={{ scale: 1.01 }}
             whileTap={{ scale: 0.99 }}
             onClick={onAddClick}
-            className="inline-flex min-h-[46px] shrink-0 items-center justify-center gap-2 rounded-xl bg-[var(--app-primary)] px-5 text-sm font-semibold text-white shadow-[0_1px_0_rgba(0,0,0,0.08)_inset,0_4px_12px_-2px_rgba(13,148,136,0.35)] transition-colors hover:bg-[var(--app-primary-hover)] sm:px-6"
+            className="inline-flex min-h-[46px] shrink-0 items-center justify-center gap-2 rounded-xl bg-[var(--app-primary)] px-5 text-sm font-semibold text-white shadow-[0_1px_0_rgba(0,0,0,0.08)_inset,0_4px_12px_-2px_rgba(10,10,10,0.35)] transition-colors hover:bg-[var(--app-primary-hover)] sm:px-6"
           >
             <PlusIcon className="h-[1.1rem] w-[1.1rem]" />
             Add task

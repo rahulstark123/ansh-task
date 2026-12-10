@@ -52,7 +52,7 @@ export function AdminDashboardView() {
     <>
       <header className="border-b border-white/10 px-6 py-5">
         <div className="flex items-center gap-2">
-          <Squares2X2Icon className="h-5 w-5 text-violet-400" />
+          <Squares2X2Icon className="h-5 w-5 text-zinc-400" />
           <div>
             <h1 className="text-lg font-bold text-white">Dashboard</h1>
             <p className="text-xs text-zinc-500">Overview of support and billing activity</p>
@@ -63,7 +63,7 @@ export function AdminDashboardView() {
       <div className="flex-1 p-6">
         {loading ? (
           <div className="flex items-center justify-center py-20">
-            <div className="h-7 w-7 animate-spin rounded-full border-2 border-violet-500 border-t-transparent" />
+            <div className="h-7 w-7 animate-spin rounded-full border-2 border-zinc-500 border-t-transparent" />
           </div>
         ) : stats ? (
           <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">

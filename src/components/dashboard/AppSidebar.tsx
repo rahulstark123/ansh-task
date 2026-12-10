@@ -5,14 +5,19 @@ import { usePathname } from "next/navigation";
 import { motion } from "framer-motion";
 import { SwatchIcon, Squares2X2Icon, ChevronDownIcon, ChevronUpIcon } from "@heroicons/react/24/outline";
 import { useEffect, useState, Fragment } from "react";
+import { RasimLabsCredit, RasimMark } from "@/components/brand/brand-mark";
+import { BRAND_WORDMARK } from "@/lib/site";
 import { useAppearance } from "@/context/AppearanceContext";
 import { isNavActive, NAV_SECTIONS } from "@/config/navigation";
 import { usePermissionAccess } from "@/lib/usePermissionAccess";
 import { useWorkspacePlan } from "@/lib/useWorkspacePlan";
 
+/** Hides the workspace apps dropdown (set to true to show it again). */
+const SHOW_WORKSPACE_APPS = false;
+
 const ECOSYSTEM_APPS = [
   {
-    name: "ANSH Booking",
+    name: "Booking",
     subtext: "Meeting room & resource booking",
     status: "SOON",
     dotColor: "#ef4444",
@@ -20,7 +25,7 @@ const ECOSYSTEM_APPS = [
     statusColor: "red",
   },
   {
-    name: "ANSH Visitor",
+    name: "Visitor",
     subtext: "Smart lobby & guest management",
     status: "LIVE",
     dotColor: "#8b5cf6",
@@ -28,7 +33,7 @@ const ECOSYSTEM_APPS = [
     statusColor: "purple",
   },
   {
-    name: "ANSH Tasks",
+    name: "TasksOS",
     subtext: "Team task & project tracker",
     status: "HERE",
     dotColor: "#3b82f6",
@@ -36,7 +41,7 @@ const ECOSYSTEM_APPS = [
     statusColor: "blue",
   },
   {
-    name: "ANSH HR",
+    name: "HR",
     subtext: "Human resource management",
     status: "LIVE",
     dotColor: "#8b5cf6",
@@ -44,7 +49,7 @@ const ECOSYSTEM_APPS = [
     statusColor: "purple",
   },
   {
-    name: "ANSH Expense",
+    name: "Expense",
     subtext: "Expense & reimbursement tracking",
     status: "LIVE",
     dotColor: "#f97316",
@@ -52,7 +57,7 @@ const ECOSYSTEM_APPS = [
     statusColor: "orange",
   },
   {
-    name: "ANSH Forms",
+    name: "Forms",
     subtext: "Smart form builder",
     status: "LIVE",
     dotColor: "#10b981",
@@ -60,7 +65,7 @@ const ECOSYSTEM_APPS = [
     statusColor: "green",
   },
   {
-    name: "ANSH Links",
+    name: "Links",
     subtext: "Link-in-bio profile builder",
     status: "LIVE",
     dotColor: "#ec4899",
@@ -106,19 +111,16 @@ export function AppSidebar() {
           className={`flex items-center transition-colors hover:bg-white/60 dark:hover:bg-white/[0.04] ${
             isSidebarCollapsed ? "h-12 w-12 justify-center rounded-xl" : "gap-1.5 overflow-hidden rounded-[13px] p-1"
           }`}
-          title={isSidebarCollapsed ? "ANSH Tasks Workspace" : undefined}
+          title={isSidebarCollapsed ? `${BRAND_WORDMARK} Workspace` : undefined}
         >
-          <img 
-            src="/logoAnshapps.png" 
-            alt="ANSH Logo" 
-            className={`shrink-0 object-contain transition-all duration-200 ${
-              isSidebarCollapsed ? "h-9 w-9" : "h-13 w-13"
-            }`} 
+          <RasimMark
+            size={isSidebarCollapsed ? 36 : 44}
+            className="transition-all duration-200"
           />
           {!isSidebarCollapsed && (
             <div className="min-w-0">
               <span className="block truncate font-heading text-[15px] font-semibold tracking-tight text-zinc-900 dark:text-zinc-50">
-                ANSH Tasks
+                {BRAND_WORDMARK}
               </span>
               <span className="block text-[11px] font-normal leading-tight text-zinc-500 dark:text-zinc-400">
                 Workspace
@@ -150,7 +152,7 @@ export function AppSidebar() {
                 const allowed =
                   (!permissionReady || canAccessPath(href)) &&
                   (!planReady || canAccessPlanPath(href));
-                const showAnshApps = href === "/billing";
+                const showAnshApps = SHOW_WORKSPACE_APPS && href === "/billing";
 
                 return (
                   <Fragment key={href}>
@@ -159,7 +161,7 @@ export function AppSidebar() {
                         <button
                           type="button"
                           onClick={() => setIsAppsOpen(!isAppsOpen)}
-                          title={isSidebarCollapsed ? "ANSH Apps Ecosystem" : undefined}
+                          title={isSidebarCollapsed ? "Rasim Labs Ecosystem" : undefined}
                           className={[
                             "group relative flex min-h-[2.5rem] w-full items-center rounded-[11px] transition-colors cursor-pointer",
                             isSidebarCollapsed ? "justify-center w-11 h-11 mx-auto" : "justify-between px-3 text-[13px] font-medium",
@@ -179,7 +181,7 @@ export function AppSidebar() {
                             />
                             {!isSidebarCollapsed && (
                               <span className="relative z-10 uppercase tracking-wider font-semibold text-[11px]">
-                                ANSH Apps
+                                Rasim Labs
                               </span>
                             )}
                           </div>
@@ -204,10 +206,10 @@ export function AppSidebar() {
                             {/* Popover Header */}
                             <div className="mb-2.5 px-1 text-left">
                               <p className="text-[10px] font-bold uppercase tracking-wider text-zinc-400 dark:text-zinc-500">
-                                ANSH ECOSYSTEM
+                                APPS
                               </p>
                               <p className="text-[11px] text-zinc-500 dark:text-zinc-400 mt-0.5">
-                                Jump to your other ANSH apps
+                                Jump to your other apps
                               </p>
                             </div>
                             
@@ -216,7 +218,7 @@ export function AppSidebar() {
                             {/* Apps List */}
                             <div className="space-y-1 max-h-[300px] overflow-y-auto pr-0.5">
                               {ECOSYSTEM_APPS.map((app) => {
-                                const isCurrent = app.name === "ANSH Tasks";
+                                const isCurrent = app.name === "TasksOS";
                                 return (
                                   <a
                                     key={app.name}
@@ -273,15 +275,15 @@ export function AppSidebar() {
                                         : app.status === "SOON"
                                           ? "bg-rose-50 text-rose-600 border-rose-100 dark:bg-rose-950/20 dark:text-rose-400 dark:border-rose-950/30"
                                           : app.statusColor === "purple"
-                                            ? "bg-purple-50 text-purple-600 border-purple-100 dark:bg-purple-950/20 dark:text-purple-400 dark:border-purple-950/30"
+                                            ? "bg-zinc-50 text-zinc-600 border-zinc-100 dark:bg-zinc-950/20 dark:text-zinc-400 dark:border-zinc-950/30"
                                             : app.statusColor === "blue"
-                                              ? "bg-blue-50 text-blue-600 border-blue-100 dark:bg-blue-950/20 dark:text-blue-400 dark:border-blue-950/30"
+                                              ? "bg-zinc-50 text-zinc-600 border-zinc-100 dark:bg-zinc-950/20 dark:text-zinc-400 dark:border-zinc-950/30"
                                               : app.statusColor === "orange"
                                                 ? "bg-orange-50 text-orange-600 border-orange-100 dark:bg-orange-950/20 dark:text-orange-400 dark:border-orange-950/30"
                                                 : app.statusColor === "green"
                                                   ? "bg-emerald-50 text-emerald-600 border-emerald-100 dark:bg-emerald-950/20 dark:text-emerald-400 dark:border-emerald-950/30"
                                                   : app.statusColor === "pink"
-                                                    ? "bg-pink-50 text-pink-600 border-pink-100 dark:bg-pink-950/20 dark:text-pink-400 dark:border-pink-950/30"
+                                                    ? "bg-zinc-50 text-zinc-600 border-zinc-100 dark:bg-zinc-950/20 dark:text-zinc-400 dark:border-zinc-950/30"
                                                     : "bg-zinc-50 text-zinc-600 border-zinc-100 dark:bg-zinc-950/20 dark:text-zinc-400 dark:border-zinc-950/30"
                                     }`}>
                                       {isCurrent ? "HERE" : app.status}
@@ -315,14 +317,14 @@ export function AppSidebar() {
                         isSidebarCollapsed ? "justify-center w-11 h-11 mx-auto" : "gap-3 px-3 text-[13px] font-medium",
                         !allowed ? "opacity-45 cursor-not-allowed" : "",
                         active
-                          ? "text-[var(--app-primary-soft-text)] dark:text-teal-100"
+                          ? "text-[var(--app-primary-soft-text)] dark:text-zinc-100"
                           : "text-zinc-650 hover:bg-white/70 hover:text-zinc-900 dark:text-zinc-400 dark:hover:bg-white/[0.04] dark:hover:text-zinc-100",
                       ].join(" ")}
                     >
                       {active && (
                         <motion.div
                           layoutId={layoutId}
-                          className="absolute inset-0 rounded-[11px] border border-[var(--app-primary-soft-border)] bg-[var(--app-primary-soft)]/90 shadow-[0_1px_2px_rgba(0,0,0,0.04)] dark:border-teal-500/15 dark:bg-teal-950/35 dark:shadow-none"
+                          className="absolute inset-0 rounded-[11px] border border-[var(--app-primary-soft-border)] bg-[var(--app-primary-soft)]/90 shadow-[0_1px_2px_rgba(0,0,0,0.04)] dark:border-zinc-500/15 dark:bg-zinc-950/35 dark:shadow-none"
                           transition={{ type: "spring", bounce: 0.12, duration: 0.42 }}
                         />
                       )}
@@ -349,6 +351,7 @@ export function AppSidebar() {
 
       {/* Bottom Panel (Footer Options) */}
       <div className="shrink-0 border-t border-zinc-200/60 p-3 dark:border-white/[0.06]">
+        {!isSidebarCollapsed && <RasimLabsCredit className="mb-1 w-full" />}
         {mounted && (
           isSidebarCollapsed ? (
             <button

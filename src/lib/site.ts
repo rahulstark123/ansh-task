@@ -2,7 +2,17 @@ export const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") ||
   "https://tasks.anshapps.com";
 
-export const SITE_NAME = "ANSH Tasks";
+/** Product name shown across the app. Sits alongside the Rasim Labs parent brand. */
+export const SITE_NAME = "TasksOS X Rasim Labs";
+export const BRAND_WORDMARK = SITE_NAME;
+
+/** Product name used on invoices and receipts. ANSH Apps is the billing entity, so this stays as it was. */
+export const BILLING_PRODUCT_NAME = "ANSH Tasks";
+
+/** Parent company. TasksOS X Rasim Labs is an initiative by Rasim Labs. */
+export const PARENT_NAME = "Rasim Labs";
+export const PARENT_URL = "https://rasimlabs.store";
+export const PARENT_LOGO_PATH = "/rasim-labs-logo.svg";
 export const COMPANY_NAME = "ANSH Apps";
 export const COMPANY_URL = "https://anshapps.com";
 export const SAATHI_URL = "https://saathi.anshapps.com";
@@ -14,21 +24,21 @@ export const UDYAM_REGISTRATION_NUMBER = "UDYAM-BR-23-0127857";
 export const GSTIN = "10DIUPR1358M1ZP";
 
 export const DEFAULT_TITLE =
-  "ANSH Tasks — Task & Project Management App for MSME Teams";
+  "TasksOS X Rasim Labs — Task & Project Management App for MSME Teams";
 export const DEFAULT_DESCRIPTION =
-  "ANSH Tasks by ANSH Apps is an all-in-one task and project workspace for MSMEs — Kanban boards, Brain Boards, activity feed, announcements, and support. Free to start at tasks.anshapps.com.";
+  "TasksOS X Rasim Labs, an initiative by Rasim Labs, is an all-in-one task and project workspace for MSMEs — Kanban boards, Brain Boards, activity feed, announcements, and support. Free to start at tasks.anshapps.com.";
 
 /** Used when file-based opengraph-image is unavailable. */
 export const OG_IMAGE_PATH = "/logoAnshapps.png";
 export const OG_IMAGE_ALT =
-  "ANSH Tasks — task and project management workspace for MSME teams by ANSH Apps";
+  "TasksOS X Rasim Labs — task and project management workspace for MSME teams, an initiative by Rasim Labs";
 
 export const SEO_KEYWORDS = [
-  "ANSH Tasks",
-  "ANSH Task",
+  "TasksOS",
+  "TasksOS X Rasim Labs",
+  "Rasim Labs",
   "ansh tasks",
   "ansh task app",
-  "ANSH Apps",
   "tasks.anshapps.com",
   "task management app",
   "project management software",

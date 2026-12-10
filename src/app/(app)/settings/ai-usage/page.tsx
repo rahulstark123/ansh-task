@@ -205,7 +205,7 @@ export default function AiUsagePage() {
           order_id: orderId,
           amount,
           currency: currency || "INR",
-          name: "ANSH Tasks",
+          name: "TasksOS",
           description: `Buy AI Credits — ${pkg.label} (${pkg.credits} credits)`,
           image: `${window.location.origin}/logoAnshapps.png`,
           prefill: {
@@ -332,7 +332,7 @@ export default function AiUsagePage() {
       const url = URL.createObjectURL(blob);
       const a = document.createElement("a");
       a.href = url;
-      a.download = "ANSH-Apps-sample-ai-receipt.pdf";
+      a.download = "TasksOS-sample-ai-receipt.pdf";
       document.body.appendChild(a);
       a.click();
       a.remove();
@@ -375,14 +375,14 @@ export default function AiUsagePage() {
             onClick={handleOpenReceipts}
             className="inline-flex items-center gap-1.5 rounded-lg border border-zinc-200 bg-white px-3 py-1.5 text-xs font-bold text-zinc-700 shadow-sm transition-colors hover:bg-zinc-50 dark:border-white/10 dark:bg-zinc-800 dark:text-zinc-300 dark:hover:bg-zinc-700 cursor-pointer"
           >
-            <DocumentTextIcon className="h-3.5 w-3.5 text-indigo-500 dark:text-indigo-400" />
+            <DocumentTextIcon className="h-3.5 w-3.5 text-zinc-500 dark:text-zinc-400" />
             Receipts
           </button>
           <button
             onClick={() => setIsCostModalOpen(true)}
             className="inline-flex items-center gap-1.5 rounded-lg border border-zinc-200 bg-white px-3 py-1.5 text-xs font-bold text-zinc-700 shadow-sm transition-colors hover:bg-zinc-50 dark:border-white/10 dark:bg-zinc-800 dark:text-zinc-300 dark:hover:bg-zinc-700 cursor-pointer"
           >
-            <CpuChipIcon className="h-3.5 w-3.5 text-indigo-500 dark:text-indigo-400" />
+            <CpuChipIcon className="h-3.5 w-3.5 text-zinc-500 dark:text-zinc-400" />
             Credit Cost
           </button>
           <button
@@ -391,9 +391,9 @@ export default function AiUsagePage() {
               setCheckoutError("");
               setIsBuyModalOpen(true);
             }}
-            className="inline-flex items-center gap-1.5 rounded-lg border border-indigo-250 bg-indigo-50/50 hover:bg-indigo-100/50 dark:border-indigo-500/20 dark:bg-indigo-950/20 dark:hover:bg-indigo-900/30 px-3.5 py-1.5 text-xs font-bold text-indigo-650 dark:text-indigo-400 transition-colors shadow-sm cursor-pointer"
+            className="inline-flex items-center gap-1.5 rounded-lg border border-zinc-250 bg-zinc-50/50 hover:bg-zinc-100/50 dark:border-zinc-500/20 dark:bg-zinc-950/20 dark:hover:bg-zinc-900/30 px-3.5 py-1.5 text-xs font-bold text-zinc-650 dark:text-zinc-400 transition-colors shadow-sm cursor-pointer"
           >
-            <SparklesIcon className="h-3.5 w-3.5 text-indigo-500 dark:text-indigo-400" />
+            <SparklesIcon className="h-3.5 w-3.5 text-zinc-500 dark:text-zinc-400" />
             Buy AI Credits
           </button>
         </div>
@@ -401,7 +401,7 @@ export default function AiUsagePage() {
 
       {loading ? (
         <div className="flex flex-col items-center justify-center py-20 space-y-3">
-          <div className="h-7 w-7 animate-spin rounded-full border-[3px] border-indigo-500 border-t-transparent" />
+          <div className="h-7 w-7 animate-spin rounded-full border-[3px] border-zinc-500 border-t-transparent" />
           <span className="text-xs font-semibold text-zinc-500 dark:text-zinc-450">
             Analyzing consumption logs...
           </span>
@@ -421,7 +421,7 @@ export default function AiUsagePage() {
                 <span className="text-xs font-bold uppercase tracking-wider text-zinc-400 dark:text-zinc-500">
                   Credits Remaining
                 </span>
-                <CpuChipIcon className="h-5 w-5 text-indigo-500 dark:text-indigo-400" />
+                <CpuChipIcon className="h-5 w-5 text-zinc-500 dark:text-zinc-400" />
               </div>
               <div className="mt-3 flex items-baseline gap-1.5">
                 <span className="font-heading text-2xl font-black text-zinc-900 dark:text-zinc-50">
@@ -434,7 +434,7 @@ export default function AiUsagePage() {
               {/* Progress bar */}
               <div className="mt-4 h-1.5 w-full rounded-full bg-zinc-100 dark:bg-zinc-800">
                 <div
-                  className="h-full rounded-full bg-gradient-to-r from-teal-400 to-indigo-500"
+                  className="h-full rounded-full bg-zinc-900"
                   style={{ width: `${Math.max(0, Math.min(100, 100 - percentUsed))}%` }}
                 />
               </div>
@@ -525,7 +525,7 @@ export default function AiUsagePage() {
                           </div>
                         </td>
                         <td className="px-5 py-3.5 text-xs">
-                          <span className="inline-flex items-center rounded-md bg-indigo-50 px-2.5 py-0.5 text-xs font-bold text-indigo-650 dark:bg-indigo-950/30 dark:text-indigo-400">
+                          <span className="inline-flex items-center rounded-md bg-zinc-50 px-2.5 py-0.5 text-xs font-bold text-zinc-650 dark:bg-zinc-950/30 dark:text-zinc-400">
                             {log.creditConsumed} {log.creditConsumed === 1 ? "credit" : "credits"}
                           </span>
                         </td>
@@ -596,13 +596,13 @@ export default function AiUsagePage() {
             className="absolute inset-0 bg-zinc-950/60 backdrop-blur-sm dark:bg-black/80"
           />
 
-          <div className="relative z-10 w-full max-w-[500px] overflow-hidden rounded-2xl border border-indigo-500/25 bg-white shadow-2xl dark:border-indigo-500/15 dark:bg-zinc-900">
-            <div className="h-1.5 w-full bg-gradient-to-r from-teal-400 via-indigo-500 to-purple-600" />
+          <div className="relative z-10 w-full max-w-[500px] overflow-hidden rounded-2xl border border-zinc-500/25 bg-white shadow-2xl dark:border-zinc-500/15 dark:bg-zinc-900">
+            <div className="h-1.5 w-full bg-zinc-900" />
 
             <div className="p-6">
               <div className="flex items-center justify-between border-b border-zinc-100 pb-3 dark:border-white/[0.06]">
                 <h3 className="font-heading text-sm font-bold text-zinc-900 dark:text-zinc-50 flex items-center gap-1.5">
-                  <SparklesIcon className="h-4.5 w-4.5 text-indigo-500 dark:text-indigo-400 animate-pulse" />
+                  <SparklesIcon className="h-4.5 w-4.5 text-zinc-500 dark:text-zinc-400 animate-pulse" />
                   Buy AI Credits
                 </h3>
                 <button
@@ -660,13 +660,13 @@ export default function AiUsagePage() {
                           disabled={checkoutStatus === "processing"}
                           className={`flex items-center justify-between rounded-2xl border px-4 py-3.5 text-left transition-all ${
                             selectedPackageIdx === idx
-                              ? "border-indigo-500 bg-indigo-50/30 dark:border-indigo-500 dark:bg-indigo-950/20 scale-[1.01]"
+                              ? "border-zinc-500 bg-zinc-50/30 dark:border-zinc-500 dark:bg-zinc-950/20 scale-[1.01]"
                               : "border-zinc-200 bg-white hover:border-zinc-300 dark:border-white/10 dark:bg-zinc-950/20"
                           }`}
                         >
                           <div className="flex items-center gap-3">
                             <div className={`flex h-8 w-8 items-center justify-center rounded-xl transition-colors ${
-                              selectedPackageIdx === idx ? "bg-indigo-100 text-indigo-600 dark:bg-indigo-900/40 dark:text-indigo-400" : "bg-zinc-100 text-zinc-550 dark:bg-zinc-800 dark:text-zinc-400"
+                              selectedPackageIdx === idx ? "bg-zinc-100 text-zinc-600 dark:bg-zinc-900/40 dark:text-zinc-400" : "bg-zinc-100 text-zinc-550 dark:bg-zinc-800 dark:text-zinc-400"
                             }`}>
                               <CpuChipIcon className="h-4.5 w-4.5" />
                             </div>
@@ -674,7 +674,7 @@ export default function AiUsagePage() {
                               <span className="block text-xs font-bold text-zinc-900 dark:text-zinc-50">
                                 {pkg.label}
                               </span>
-                              <span className="block text-[10px] text-indigo-650 dark:text-indigo-400 font-bold mt-0.5">
+                              <span className="block text-[10px] text-zinc-650 dark:text-zinc-400 font-bold mt-0.5">
                                 + {pkg.credits} AI Credits
                               </span>
                             </div>
@@ -708,7 +708,7 @@ export default function AiUsagePage() {
                     )}
                     <div className="border-t border-zinc-200/60 pt-2.5 flex justify-between text-xs font-bold dark:border-white/5">
                       <span className="text-zinc-800 dark:text-zinc-100">Total Payable Amount</span>
-                      <span className="text-indigo-600 dark:text-indigo-400">
+                      <span className="text-zinc-600 dark:text-zinc-400">
                         {currencySymbol}{totalAmount.toFixed(2)}
                       </span>
                     </div>
@@ -728,7 +728,7 @@ export default function AiUsagePage() {
                       type="button"
                       onClick={handleBuyCredits}
                       disabled={checkoutStatus === "processing"}
-                      className="flex-1 inline-flex items-center justify-center gap-1.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 px-4 py-2.5 text-xs font-bold text-white shadow-md disabled:opacity-50 transition-colors cursor-pointer"
+                      className="flex-1 inline-flex items-center justify-center gap-1.5 rounded-xl bg-zinc-600 hover:bg-zinc-700 px-4 py-2.5 text-xs font-bold text-white shadow-md disabled:opacity-50 transition-colors cursor-pointer"
                     >
                       {checkoutStatus === "processing" ? (
                         <>
@@ -760,12 +760,12 @@ export default function AiUsagePage() {
           />
 
           <div className="relative z-10 w-full max-w-[500px] overflow-hidden rounded-2xl border border-zinc-200 bg-white shadow-2xl dark:border-white/10 dark:bg-zinc-900">
-            <div className="h-1.5 w-full bg-gradient-to-r from-teal-400 via-indigo-500 to-purple-600" />
+            <div className="h-1.5 w-full bg-zinc-900" />
 
             <div className="p-6">
               <div className="flex items-center justify-between border-b border-zinc-150 pb-3 dark:border-white/[0.06]">
                 <h3 className="font-heading text-sm font-bold text-zinc-900 dark:text-zinc-50 flex items-center gap-1.5">
-                  <DocumentTextIcon className="h-4.5 w-4.5 text-indigo-500 dark:text-indigo-400" />
+                  <DocumentTextIcon className="h-4.5 w-4.5 text-zinc-500 dark:text-zinc-400" />
                   AI Credit Receipts
                 </h3>
                 <button
@@ -785,7 +785,7 @@ export default function AiUsagePage() {
               <div className="mt-4 max-h-[300px] overflow-y-auto pr-1 space-y-2 [scrollbar-width:thin] [&::-webkit-scrollbar]:w-1">
                 {receiptsLoading ? (
                   <div className="flex flex-col items-center justify-center py-10 space-y-2">
-                    <ArrowPathIcon className="h-6 w-6 text-indigo-500 animate-spin" />
+                    <ArrowPathIcon className="h-6 w-6 text-zinc-500 animate-spin" />
                     <span className="text-[11px] font-semibold text-zinc-400">Loading receipts...</span>
                   </div>
                 ) : receipts.length === 0 ? (
@@ -838,7 +838,7 @@ export default function AiUsagePage() {
                     type="button"
                     onClick={handleDownloadSampleReceipt}
                     disabled={sampleReceiptLoading}
-                    className="rounded-xl border border-indigo-200 bg-indigo-50/20 hover:bg-indigo-100/30 px-4 py-2 text-xs font-bold text-indigo-650 dark:border-indigo-500/25 dark:bg-indigo-950/20 dark:text-indigo-400 transition-colors disabled:opacity-50 cursor-pointer"
+                    className="rounded-xl border border-zinc-200 bg-zinc-50/20 hover:bg-zinc-100/30 px-4 py-2 text-xs font-bold text-zinc-650 dark:border-zinc-500/25 dark:bg-zinc-950/20 dark:text-zinc-400 transition-colors disabled:opacity-50 cursor-pointer"
                   >
                     {sampleReceiptLoading ? "Generating..." : "Download Test Receipt"}
                   </button>
@@ -864,13 +864,13 @@ export default function AiUsagePage() {
             className="absolute inset-0 bg-zinc-950/60 backdrop-blur-sm dark:bg-black/80"
           />
 
-          <div className="relative z-10 w-full max-w-[440px] overflow-hidden rounded-2xl border border-indigo-500/25 bg-white shadow-2xl dark:border-indigo-500/15 dark:bg-zinc-900">
-            <div className="h-1.5 w-full bg-gradient-to-r from-teal-400 via-indigo-500 to-purple-600" />
+          <div className="relative z-10 w-full max-w-[440px] overflow-hidden rounded-2xl border border-zinc-500/25 bg-white shadow-2xl dark:border-zinc-500/15 dark:bg-zinc-900">
+            <div className="h-1.5 w-full bg-zinc-900" />
 
             <div className="p-6">
               <div className="flex items-center justify-between border-b border-zinc-100 pb-3 dark:border-white/[0.06]">
                 <h3 className="font-heading text-sm font-bold text-zinc-900 dark:text-zinc-50 flex items-center gap-1.5">
-                  <CpuChipIcon className="h-4.5 w-4.5 text-indigo-500 dark:text-indigo-400" />
+                  <CpuChipIcon className="h-4.5 w-4.5 text-zinc-500 dark:text-zinc-400" />
                   AI Operation Credit Costs
                 </h3>
                 <button
@@ -894,7 +894,7 @@ export default function AiUsagePage() {
                     <span className="text-xs font-semibold text-zinc-700 dark:text-zinc-300 flex items-center gap-2">
                       <span className="text-sm shrink-0">{item.icon}</span> {item.name}
                     </span>
-                    <span className="rounded-md bg-indigo-50 px-2 py-0.5 text-[10.5px] font-bold text-indigo-650 dark:bg-indigo-950/40 dark:text-indigo-400 border border-indigo-100/30">
+                    <span className="rounded-md bg-zinc-50 px-2 py-0.5 text-[10.5px] font-bold text-zinc-650 dark:bg-zinc-950/40 dark:text-zinc-400 border border-zinc-100/30">
                       {item.cost}
                     </span>
                   </div>

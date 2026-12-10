@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Inter, Outfit } from "next/font/google";
+import { Instrument_Sans, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 import { ThemeProvider } from "@/components/ThemeProvider";
 import { AppearanceProvider } from "@/context/AppearanceContext";
@@ -8,15 +8,17 @@ import { ResponsiveLayoutGuard } from "@/components/ResponsiveLayoutGuard";
 import { buildSiteMetadata } from "@/lib/seo";
 import { DEFAULT_TITLE, SITE_NAME } from "@/lib/site";
 
-const inter = Inter({
-  variable: "--font-inter",
+/** Rasim Labs type system: Instrument Sans for text and headings, JetBrains Mono for numbers. */
+const instrument = Instrument_Sans({
+  variable: "--font-instrument",
   subsets: ["latin"],
+  display: "swap",
 });
 
-const outfit = Outfit({
-  variable: "--font-outfit",
+const jetbrains = JetBrains_Mono({
+  variable: "--font-jetbrains",
   subsets: ["latin"],
-  weight: ["500", "600", "700", "800"],
+  display: "swap",
 });
 
 export const metadata: Metadata = {
@@ -36,7 +38,7 @@ export default function RootLayout({
     <html
       lang="en-IN"
       suppressHydrationWarning
-      className={`${inter.variable} ${outfit.variable} h-full antialiased`}
+      className={`${instrument.variable} ${jetbrains.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col antialiased text-zinc-900 bg-white dark:text-zinc-100 dark:bg-zinc-950 transition-colors duration-300">
         <ThemeProvider

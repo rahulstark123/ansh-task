@@ -71,7 +71,7 @@ export default function AdminLoginPage() {
   if (checking) {
     return (
       <div className="flex min-h-screen items-center justify-center bg-[#0b0f1a]">
-        <div className="h-8 w-8 animate-spin rounded-full border-2 border-violet-500 border-t-transparent" />
+        <div className="h-8 w-8 animate-spin rounded-full border-2 border-zinc-500 border-t-transparent" />
       </div>
     );
   }
@@ -82,11 +82,11 @@ export default function AdminLoginPage() {
     <div className="flex min-h-screen items-center justify-center bg-[#0b0f1a] px-4">
       <div className="w-full max-w-md rounded-2xl border border-white/10 bg-[#111827] p-8 shadow-2xl">
         <div className="flex items-center gap-3">
-          <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-violet-500/15 text-violet-400">
+          <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-zinc-500/15 text-zinc-400">
             <ShieldCheckIcon className="h-7 w-7" />
           </div>
           <div>
-            <h1 className="font-heading text-xl font-bold text-white">ANSH Admin</h1>
+            <h1 className="font-heading text-xl font-bold text-white">Admin</h1>
             <p className="text-xs uppercase tracking-widest text-zinc-500">Support Desk</p>
           </div>
         </div>
@@ -121,7 +121,7 @@ export default function AdminLoginPage() {
               value={password}
               onChange={(e) => setPassword(e.target.value)}
               placeholder="Enter admin password"
-              className="mt-2 block w-full rounded-xl border border-white/10 bg-[#0b0f1a] px-4 py-3 text-sm text-zinc-100 outline-none focus:border-violet-500 focus:ring-1 focus:ring-violet-500"
+              className="mt-2 block w-full rounded-xl border border-white/10 bg-[#0b0f1a] px-4 py-3 text-sm text-zinc-100 outline-none focus:border-zinc-500 focus:ring-1 focus:ring-zinc-500"
             />
           </div>
 
@@ -136,7 +136,7 @@ export default function AdminLoginPage() {
               value={passcode}
               onChange={(e) => setPasscode(e.target.value)}
               placeholder="Enter admin passcode"
-              className="mt-2 block w-full rounded-xl border border-white/10 bg-[#0b0f1a] px-4 py-3 text-sm text-zinc-100 outline-none focus:border-violet-500 focus:ring-1 focus:ring-violet-500"
+              className="mt-2 block w-full rounded-xl border border-white/10 bg-[#0b0f1a] px-4 py-3 text-sm text-zinc-100 outline-none focus:border-zinc-500 focus:ring-1 focus:ring-zinc-500"
             />
           </div>
 
@@ -152,14 +152,14 @@ export default function AdminLoginPage() {
               value={pin}
               onChange={(e) => setPin(e.target.value)}
               placeholder="Enter admin PIN"
-              className="mt-2 block w-full rounded-xl border border-white/10 bg-[#0b0f1a] px-4 py-3 text-sm text-zinc-100 outline-none focus:border-violet-500 focus:ring-1 focus:ring-violet-500"
+              className="mt-2 block w-full rounded-xl border border-white/10 bg-[#0b0f1a] px-4 py-3 text-sm text-zinc-100 outline-none focus:border-zinc-500 focus:ring-1 focus:ring-zinc-500"
             />
           </div>
 
           <button
             type="submit"
             disabled={loading || !canSubmit}
-            className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-violet-600 py-3 text-sm font-semibold text-white hover:bg-violet-500 disabled:opacity-50"
+            className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-zinc-600 py-3 text-sm font-semibold text-white hover:bg-zinc-500 disabled:opacity-50"
           >
             {loading ? (
               <div className="h-4 w-4 animate-spin rounded-full border-2 border-white border-t-transparent" />

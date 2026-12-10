@@ -109,7 +109,7 @@ function MiniBars({ values }: { values: number[] }) {
       {values.map((v, i) => (
         <div
           key={i}
-          className="flex-1 rounded-t-md bg-[var(--app-primary)]/80 dark:bg-teal-400/70"
+          className="flex-1 rounded-t-md bg-[var(--app-primary)]/80 dark:bg-zinc-400/70"
           style={{ height: `${Math.max(8, (v / max) * 100)}%` }}
         />
       ))}
@@ -181,8 +181,8 @@ function WidgetBody({ id }: { id: WidgetId }) {
       );
     case "ai-insights":
       return (
-        <div className="space-y-2 rounded-2xl border border-dashed border-[var(--app-primary-soft-border)] bg-[var(--app-primary-soft)]/40 p-3 dark:border-teal-500/20 dark:bg-teal-950/20">
-          <p className="text-xs font-bold text-[var(--app-primary-soft-text)] dark:text-teal-100">
+        <div className="space-y-2 rounded-2xl border border-dashed border-[var(--app-primary-soft-border)] bg-[var(--app-primary-soft)]/40 p-3 dark:border-zinc-500/20 dark:bg-zinc-950/20">
+          <p className="text-xs font-bold text-[var(--app-primary-soft-text)] dark:text-zinc-100">
             “Three P1s share the same dependency — consider a single unblock slot.”
           </p>
           <button
@@ -228,7 +228,7 @@ function WidgetBody({ id }: { id: WidgetId }) {
       return (
         <div className="space-y-3">
           {[
-            { n: "ANSH Task v1", p: 72 },
+            { n: "TasksOS v1", p: 72 },
             { n: "Client rollout", p: 44 },
           ].map((row) => (
             <div key={row.n}>

@@ -116,7 +116,7 @@ export default function ForgotPasswordPage() {
                     value={email}
                     onChange={(event) => setEmail(event.target.value)}
                     placeholder="alex@example.com"
-                    className="block w-full rounded-xl border border-zinc-300 bg-white py-3.5 pl-12 pr-4 text-sm text-zinc-900 shadow-[0_1px_2px_rgba(0,0,0,0.04)] outline-none transition-all placeholder:text-zinc-400 focus:border-teal-500 focus:ring-1 focus:ring-teal-500"
+                    className="block w-full rounded-xl border border-zinc-300 bg-white py-3.5 pl-12 pr-4 text-sm text-zinc-900 shadow-[0_1px_2px_rgba(0,0,0,0.04)] outline-none transition-all placeholder:text-zinc-400 focus:border-zinc-500 focus:ring-1 focus:ring-zinc-500"
                   />
                 </div>
               </div>
@@ -138,7 +138,7 @@ export default function ForgotPasswordPage() {
             </form>
 
             <p className="mt-10 text-center text-sm font-medium text-zinc-500">
-              <Link href="/login" className="font-bold text-teal-600 hover:text-teal-500">
+              <Link href="/login" className="font-bold text-zinc-600 hover:text-zinc-500">
                 Back to Sign in
               </Link>
             </p>
@@ -146,7 +146,7 @@ export default function ForgotPasswordPage() {
 
           <div className="pt-8 pb-4 text-center">
             <p className="text-xs text-zinc-400">
-              © 2026 ANSH Task. All rights reserved.
+              © 2026 TasksOS. All rights reserved.
             </p>
           </div>
         </div>

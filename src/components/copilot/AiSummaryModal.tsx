@@ -75,16 +75,16 @@ export function AiSummaryModal({
           animate={{ opacity: 1, y: 0, scale: 1 }}
           exit={{ opacity: 0, y: 15, scale: 0.96 }}
           transition={{ duration: 0.25, ease: [0.16, 1, 0.3, 1] }}
-          className="relative z-10 flex w-full max-w-[500px] flex-col overflow-hidden rounded-2xl border border-indigo-500/25 bg-white shadow-[0_20px_50px_rgba(99,102,241,0.15)] dark:border-indigo-500/15 dark:bg-zinc-900/95 dark:shadow-[0_20px_50px_rgba(0,0,0,0.7)]"
+          className="relative z-10 flex w-full max-w-[500px] flex-col overflow-hidden rounded-2xl border border-zinc-500/25 bg-white shadow-[0_20px_50px_rgba(10,10,10,0.15)] dark:border-zinc-500/15 dark:bg-zinc-900/95 dark:shadow-[0_20px_50px_rgba(0,0,0,0.7)]"
         >
           {/* Neon Top Accent Line */}
-          <div className="h-1.5 w-full bg-gradient-to-r from-teal-400 via-indigo-500 to-purple-600" />
+          <div className="h-1.5 w-full bg-zinc-900" />
 
           {/* Header */}
           <div className="flex shrink-0 items-center justify-between border-b border-zinc-150 px-6 py-4 dark:border-white/[0.06]">
             <div className="flex items-center gap-2.5">
-              <div className="flex h-8 w-8 items-center justify-center rounded-xl bg-indigo-50 dark:bg-indigo-950/50">
-                <RobotIcon className="h-5 w-5 text-indigo-500 dark:text-indigo-400 animate-pulse" />
+              <div className="flex h-8 w-8 items-center justify-center rounded-xl bg-zinc-50 dark:bg-zinc-950/50">
+                <RobotIcon className="h-5 w-5 text-zinc-500 dark:text-zinc-400 animate-pulse" />
               </div>
               <h2 id={titleId} className="font-heading text-base font-bold text-zinc-900 dark:text-zinc-50">
                 Task AI Summary
@@ -104,11 +104,11 @@ export function AiSummaryModal({
             {loading ? (
               <div className="flex flex-col items-center justify-center py-12 space-y-4">
                 <div className="relative flex h-16 w-16 items-center justify-center">
-                  <div className="absolute inset-0 animate-spin rounded-full border-4 border-indigo-500/10 border-t-indigo-500" />
-                  <RobotIcon className="h-6 w-6 text-indigo-500 animate-pulse" />
+                  <div className="absolute inset-0 animate-spin rounded-full border-4 border-zinc-500/10 border-t-zinc-500" />
+                  <RobotIcon className="h-6 w-6 text-zinc-500 animate-pulse" />
                 </div>
                 <p className="text-xs font-semibold text-zinc-500 dark:text-zinc-450 text-center animate-pulse">
-                  ANSH Copilot is reading task details & generating summary...
+                  TasksOS Copilot is reading task details & generating summary...
                 </p>
               </div>
             ) : (
@@ -142,7 +142,7 @@ export function AiSummaryModal({
           {/* Footer Controls */}
           <div className="flex shrink-0 items-center justify-between border-t border-zinc-150 bg-stone-50/50 px-6 py-4 dark:border-white/[0.06] dark:bg-zinc-950/40">
             <div className="flex items-center gap-1 text-[11px] font-bold text-zinc-400">
-              <RobotIcon className="h-3.5 w-3.5 text-indigo-500 animate-pulse" />
+              <RobotIcon className="h-3.5 w-3.5 text-zinc-500 animate-pulse" />
               <span>Powered by Llama 3.1</span>
             </div>
             <div className="flex gap-2">

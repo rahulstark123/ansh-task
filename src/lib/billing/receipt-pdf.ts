@@ -3,7 +3,7 @@ import path from "path";
 import { PDFDocument, StandardFonts, rgb, type PDFPage, type PDFFont } from "pdf-lib";
 import {
   COMPANY_NAME,
-  SITE_NAME,
+  BILLING_PRODUCT_NAME as SITE_NAME,
   GSTIN,
   UDYAM_REGISTRATION_NUMBER,
 } from "@/lib/site";

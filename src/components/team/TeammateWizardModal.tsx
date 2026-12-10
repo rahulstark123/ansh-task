@@ -373,7 +373,7 @@ export function TeammateWizardModal({
                       value={form.employeeCode}
                       onChange={(e) => patchForm({ employeeCode: e.target.value })}
                       className={wizardInputClass}
-                      placeholder="e.g. ANSH-005"
+                      placeholder="e.g. EMP-005"
                     />
                   </WizardField>
                   <WizardField label="Joining Date">

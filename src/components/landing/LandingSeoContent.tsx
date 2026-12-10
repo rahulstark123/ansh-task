@@ -1,5 +1,5 @@
-import { LANDING_FAQS, WHAT_ANSH_TASKS_DOES } from "@/lib/landing-seo";
-import { COMPANY_NAME, COMPANY_URL, SITE_NAME, SITE_URL } from "@/lib/site";
+import { LANDING_FAQS, WHAT_TASKSOS_DOES } from "@/lib/landing-seo";
+import { PARENT_NAME, PARENT_URL, SITE_NAME, SITE_URL } from "@/lib/site";
 
 /**
  * Server-rendered crawlable content for search engines and no-JS clients.
@@ -20,10 +20,10 @@ export function LandingSeoContent() {
         <h1>
           {SITE_NAME} — Task &amp; Project Management for MSME Teams
         </h1>
-        <p>{WHAT_ANSH_TASKS_DOES}</p>
+        <p>{WHAT_TASKSOS_DOES}</p>
         <p>
           Visit <a href={SITE_URL}>{SITE_URL}</a> or explore the full{" "}
-          <a href={COMPANY_URL}>{COMPANY_NAME}</a> product suite.
+          <a href={PARENT_URL}>{PARENT_NAME}</a> product suite.
         </p>
         <h2>What does {SITE_NAME} do?</h2>
         <ul>

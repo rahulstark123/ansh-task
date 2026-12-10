@@ -31,7 +31,7 @@ export async function POST(request: Request) {
       );
     }
 
-    const systemPrompt = `You are ANSH Copilot, an AI task summarizer. Your job is to read the task details and create a concise, professional summary.
+    const systemPrompt = `You are TasksOS Copilot, an AI task summarizer. Your job is to read the task details and create a concise, professional summary.
 Your summary should be 2 to 3 sentences long and written in a bulleted or clear format.
 Highlight:
 - The main objective/goal of the task.

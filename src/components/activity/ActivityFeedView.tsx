@@ -49,15 +49,15 @@ function categoryIcon(category: ActivityCategory) {
 function categoryColor(category: ActivityCategory) {
   switch (category) {
     case "task":
-      return "bg-blue-500/10 text-blue-700 dark:text-blue-300 border-blue-500/20";
+      return "bg-zinc-500/10 text-zinc-700 dark:text-zinc-300 border-zinc-500/20";
     case "project":
-      return "bg-violet-500/10 text-violet-700 dark:text-violet-300 border-violet-500/20";
+      return "bg-zinc-500/10 text-zinc-700 dark:text-zinc-300 border-zinc-500/20";
     case "member":
       return "bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border-emerald-500/20";
     case "ticket":
       return "bg-amber-500/10 text-amber-700 dark:text-amber-300 border-amber-500/20";
     case "announcement":
-      return "bg-teal-500/10 text-teal-700 dark:text-teal-300 border-teal-500/20";
+      return "bg-zinc-500/10 text-zinc-700 dark:text-zinc-300 border-zinc-500/20";
     case "brainboard":
       return "bg-yellow-500/10 text-yellow-800 dark:text-yellow-300 border-yellow-500/20";
     default:
@@ -70,11 +70,11 @@ function actionBadgeColor(action: ActivityFeedItem["action"]) {
     case "created":
       return "bg-emerald-500/10 text-emerald-700 dark:text-emerald-300";
     case "updated":
-      return "bg-sky-500/10 text-sky-700 dark:text-sky-300";
+      return "bg-zinc-500/10 text-zinc-700 dark:text-zinc-300";
     case "joined":
-      return "bg-indigo-500/10 text-indigo-700 dark:text-indigo-300";
+      return "bg-zinc-500/10 text-zinc-700 dark:text-zinc-300";
     case "posted":
-      return "bg-teal-500/10 text-teal-700 dark:text-teal-300";
+      return "bg-zinc-500/10 text-zinc-700 dark:text-zinc-300";
     case "resolved":
       return "bg-green-500/10 text-green-700 dark:text-green-300";
     default:
@@ -271,7 +271,7 @@ export function ActivityFeedView() {
       <div className="shrink-0 border-b border-zinc-200/80 bg-white px-6 py-5 dark:border-white/[0.06] dark:bg-zinc-950/90 backdrop-blur-sm z-20 shadow-sm">
         <div className="flex flex-col gap-4 xl:flex-row xl:items-center xl:justify-between">
           <div className="flex items-center gap-3">
-            <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-gradient-to-br from-teal-500 to-emerald-600 text-white shadow-md">
+            <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-zinc-900 text-white shadow-md">
               <BoltIcon className="h-5 w-5" />
             </div>
             <div>

@@ -134,7 +134,7 @@ export async function POST(request: Request) {
           {
             success: false,
             error:
-              "Saathi code is required when Helped by ANSH Saathi is enabled.",
+              "Saathi code is required when Helped by Saathi is enabled.",
           },
           { status: 400 }
         );

@@ -4,7 +4,7 @@ import { buildSiteMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = buildSiteMetadata({
   title: "Privacy Policy",
-  description: "Privacy Policy for ANSH Tasks — how we collect, use, and protect your data.",
+  description: "Privacy Policy for TasksOS X Rasim Labs — how we collect, use, and protect your data.",
   path: "/privacy",
 });
 
@@ -13,7 +13,7 @@ const SECTIONS = [
     title: "1. Introduction",
     content: (
       <p>
-        This Privacy Policy explains how ANSH Task collects, uses, stores, and protects personal
+        This Privacy Policy explains how TasksOS X Rasim Labs collects, uses, stores, and protects personal
         data when you use our website and services.
       </p>
     ),
@@ -93,7 +93,7 @@ const SECTIONS = [
           For requests, contact{" "}
           <a
             href="mailto:support@anshapps.com"
-            className="font-semibold text-teal-700 underline decoration-teal-700/30 underline-offset-2 hover:text-teal-800"
+            className="font-semibold text-zinc-700 underline decoration-zinc-700/30 underline-offset-2 hover:text-zinc-800"
           >
             support@anshapps.com
           </a>
@@ -129,11 +129,11 @@ const SECTIONS = [
         in our{" "}
         <Link
           href="/terms"
-          className="font-semibold text-teal-700 underline decoration-teal-700/30 underline-offset-2 hover:text-teal-800"
+          className="font-semibold text-zinc-700 underline decoration-zinc-700/30 underline-offset-2 hover:text-zinc-800"
         >
           Terms &amp; Conditions
         </Link>
-        . For clarity, ANSH Task does not provide refunds for
+        . For clarity, TasksOS X Rasim Labs does not provide refunds for
         user-initiated subscription cancellation or account deletion.
       </p>
     ),
@@ -154,8 +154,8 @@ export default function PrivacyPolicyPage() {
     <div className="min-h-screen bg-[#f4f6f8] px-4 py-10 sm:px-6 sm:py-14">
       <div className="mx-auto max-w-3xl">
         <p className="mb-4 text-center text-xs font-medium text-slate-500">
-          <Link href="/" className="hover:text-teal-700">
-            ← Back to ANSH Task
+          <Link href="/" className="hover:text-zinc-700">
+            ← Back to TasksOS X Rasim Labs
           </Link>
         </p>
 

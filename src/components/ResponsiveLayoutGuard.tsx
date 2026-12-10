@@ -110,14 +110,14 @@ export function ResponsiveLayoutGuard({ children }: ResponsiveLayoutGuardProps) 
     return (
       <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-[#09090b] text-zinc-150 overflow-hidden select-none">
         {/* Background glow effects */}
-        <div className="absolute top-[-10%] left-[-10%] w-[50%] h-[50%] rounded-full bg-indigo-500/10 blur-[120px]" />
-        <div className="absolute bottom-[-10%] right-[-10%] w-[50%] h-[50%] rounded-full bg-teal-500/10 blur-[120px]" />
+        <div className="absolute top-[-10%] left-[-10%] w-[50%] h-[50%] rounded-full bg-zinc-500/10 blur-[120px]" />
+        <div className="absolute bottom-[-10%] right-[-10%] w-[50%] h-[50%] rounded-full bg-zinc-500/10 blur-[120px]" />
 
         <div className="relative w-full max-w-md p-8 rounded-3xl border border-white/[0.08] bg-[#121418]/60 backdrop-blur-xl text-center shadow-2xl">
           <div className="flex justify-center mb-6">
             <div className="relative">
-              <div className="absolute inset-0 rounded-full bg-indigo-500/15 animate-pulse duration-2000" />
-              <div className="relative flex h-16 w-16 items-center justify-center rounded-2xl bg-indigo-500/15 border border-indigo-500/30 text-indigo-400">
+              <div className="absolute inset-0 rounded-full bg-zinc-500/15 animate-pulse duration-2000" />
+              <div className="relative flex h-16 w-16 items-center justify-center rounded-2xl bg-zinc-500/15 border border-zinc-500/30 text-zinc-400">
                 <DevicePhoneMobileIcon className="h-8 w-8 stroke-[1.5]" />
               </div>
             </div>
@@ -132,7 +132,7 @@ export function ResponsiveLayoutGuard({ children }: ResponsiveLayoutGuardProps) 
           </p>
 
           <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-zinc-900 border border-white/[0.06] text-xs font-semibold text-zinc-400">
-            <span className="h-1.5 w-1.5 rounded-full bg-teal-400 animate-pulse" />
+            <span className="h-1.5 w-1.5 rounded-full bg-zinc-400 animate-pulse" />
             Desktop experience fully optimized
           </div>
         </div>

@@ -893,17 +893,17 @@ export function TeamSpaceView() {
     workspaceMembers.forEach((m) => {
       const escapedName = m.name.replace(/[-\/\\^$*+?.()|[\]{}]/g, '\\$&');
       const regex = new RegExp(`@${escapedName}\\b`, 'g');
-      safe = safe.replace(regex, `<span class="bg-teal-500/15 text-teal-600 dark:text-teal-300 font-bold px-1.5 py-0.5 rounded">@${m.name}</span>`);
+      safe = safe.replace(regex, `<span class="bg-zinc-500/15 text-zinc-600 dark:text-zinc-300 font-bold px-1.5 py-0.5 rounded">@${m.name}</span>`);
     });
     if (currentUser) {
       const escapedName = currentUser.name.replace(/[-\/\\^$*+?.()|[\]{}]/g, '\\$&');
       const regex = new RegExp(`@${escapedName}\\b`, 'g');
-      safe = safe.replace(regex, `<span class="bg-teal-500/15 text-teal-600 dark:text-teal-300 font-bold px-1.5 py-0.5 rounded">@${currentUser.name}</span>`);
+      safe = safe.replace(regex, `<span class="bg-zinc-500/15 text-zinc-600 dark:text-zinc-300 font-bold px-1.5 py-0.5 rounded">@${currentUser.name}</span>`);
     }
 
     // Attachment markdown links: [filename](url)
     safe = safe.replace(/\[(.*?)\]\((.*?)\)/g, (match, filename, url) => {
-      return `<a href="${url}" download="${filename}" target="_blank" class="inline-flex items-center gap-1.5 bg-zinc-150 hover:bg-zinc-200 dark:bg-zinc-800 dark:hover:bg-zinc-700 text-teal-600 dark:text-teal-400 font-semibold px-3 py-1.5 rounded-xl border border-zinc-200 dark:border-zinc-700 mt-2 mr-2 text-xs break-all transition-colors cursor-pointer"><svg class="h-4 w-4 text-teal-500 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M15.172 7l-6.586 6.586a2 2 0 102.828 2.828l6.414-6.586a4 4 0 00-5.656-5.656l-6.415 6.585a6 6 0 108.486 8.486L20.5 13" /></svg><span>${filename}</span></a>`;
+      return `<a href="${url}" download="${filename}" target="_blank" class="inline-flex items-center gap-1.5 bg-zinc-150 hover:bg-zinc-200 dark:bg-zinc-800 dark:hover:bg-zinc-700 text-zinc-600 dark:text-zinc-400 font-semibold px-3 py-1.5 rounded-xl border border-zinc-200 dark:border-zinc-700 mt-2 mr-2 text-xs break-all transition-colors cursor-pointer"><svg class="h-4 w-4 text-zinc-500 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M15.172 7l-6.586 6.586a2 2 0 102.828 2.828l6.414-6.586a4 4 0 00-5.656-5.656l-6.415 6.585a6 6 0 108.486 8.486L20.5 13" /></svg><span>${filename}</span></a>`;
     });
 
     return <span dangerouslySetInnerHTML={{ __html: safe }} />;
@@ -918,7 +918,7 @@ export function TeamSpaceView() {
         {/* Workspace Header */}
         <div className="flex h-14 shrink-0 items-center justify-between border-b border-zinc-200/80 px-4 dark:border-white/[0.06] hover:bg-zinc-100 dark:hover:bg-white/[0.04] transition-colors cursor-pointer">
           <h2 className="font-heading text-sm font-bold text-zinc-900 dark:text-zinc-100 truncate">
-            ANSH Workspace
+            TasksOS Workspace
           </h2>
           <div className="flex h-7 w-7 items-center justify-center rounded-full bg-white shadow-sm ring-1 ring-zinc-200 dark:bg-zinc-800 dark:ring-white/10">
             <span className="text-[10px] font-bold text-zinc-600 dark:text-zinc-300">{currentUser?.initials || "ME"}</span>
@@ -946,7 +946,7 @@ export function TeamSpaceView() {
                   setSelectedMembers([]);
                 }}
                 disabled={!canCreateChannels}
-                className="flex items-center justify-center h-5 w-5 rounded-md border border-zinc-250 bg-white/60 text-[var(--app-primary)] shadow-sm hover:bg-white hover:text-[var(--app-primary-hover)] dark:border-white/5 dark:bg-white/[0.04] dark:text-teal-400 dark:hover:bg-white/[0.08] dark:hover:text-teal-300 transition-all cursor-pointer disabled:cursor-not-allowed disabled:opacity-45"
+                className="flex items-center justify-center h-5 w-5 rounded-md border border-zinc-250 bg-white/60 text-[var(--app-primary)] shadow-sm hover:bg-white hover:text-[var(--app-primary-hover)] dark:border-white/5 dark:bg-white/[0.04] dark:text-zinc-400 dark:hover:bg-white/[0.08] dark:hover:text-zinc-300 transition-all cursor-pointer disabled:cursor-not-allowed disabled:opacity-45"
                 title={!canCreateChannels ? "Requires create channel permission" : "Add channel"}
               >
                 <PlusIcon className="h-3.5 w-3.5" />
@@ -976,7 +976,7 @@ export function TeamSpaceView() {
                       onClick={() => setActiveChat(channel)}
                       className={`flex flex-1 items-center gap-2 rounded-md px-2 py-1.5 text-[13px] text-left transition-colors truncate ${
                         isActive
-                          ? "bg-teal-50 text-teal-900 dark:bg-teal-900/30 dark:text-teal-100 font-semibold"
+                          ? "bg-zinc-50 text-zinc-900 dark:bg-zinc-900/30 dark:text-zinc-100 font-semibold"
                           : "text-zinc-650 hover:bg-zinc-100 dark:text-zinc-400 dark:hover:bg-white/5 font-medium"
                       }`}
                     >
@@ -987,7 +987,7 @@ export function TeamSpaceView() {
                       )}
                       <span className="truncate">{channel.name}</span>
                       {(unreadCounts[channel.id] || 0) > 0 && (
-                        <span className="ml-auto mr-5 shrink-0 flex h-4.5 min-w-[18px] items-center justify-center rounded-full bg-teal-500 px-1 text-[10px] font-bold text-white dark:bg-teal-600">
+                        <span className="ml-auto mr-5 shrink-0 flex h-4.5 min-w-[18px] items-center justify-center rounded-full bg-zinc-500 px-1 text-[10px] font-bold text-white dark:bg-zinc-600">
                           {unreadCounts[channel.id]}
                         </span>
                       )}
@@ -1072,7 +1072,7 @@ export function TeamSpaceView() {
                   setShowNewDmModal(true);
                 }}
                 disabled={!canPostMessages}
-                className="flex items-center justify-center h-5 w-5 rounded-md border border-zinc-250 bg-white/60 text-[var(--app-primary)] shadow-sm hover:bg-white hover:text-[var(--app-primary-hover)] dark:border-white/5 dark:bg-white/[0.04] dark:text-teal-400 dark:hover:bg-white/[0.08] dark:hover:text-teal-300 transition-all cursor-pointer disabled:cursor-not-allowed disabled:opacity-45"
+                className="flex items-center justify-center h-5 w-5 rounded-md border border-zinc-250 bg-white/60 text-[var(--app-primary)] shadow-sm hover:bg-white hover:text-[var(--app-primary-hover)] dark:border-white/5 dark:bg-white/[0.04] dark:text-zinc-400 dark:hover:bg-white/[0.08] dark:hover:text-zinc-300 transition-all cursor-pointer disabled:cursor-not-allowed disabled:opacity-45"
                 title={!canPostMessages ? "Requires message permission" : "Add direct message"}
               >
                 <PlusIcon className="h-3.5 w-3.5" />
@@ -1097,7 +1097,7 @@ export function TeamSpaceView() {
                       onClick={() => setActiveChat(dm)}
                       className={`flex w-full items-center gap-2 rounded-md px-2 py-1.5 text-[13px] transition-colors ${
                         isActive
-                          ? "bg-teal-50 text-teal-900 dark:bg-teal-950/30 dark:text-teal-100 font-semibold"
+                          ? "bg-zinc-50 text-zinc-900 dark:bg-zinc-950/30 dark:text-zinc-100 font-semibold"
                           : "text-zinc-600 hover:bg-zinc-100 dark:text-zinc-400 dark:hover:bg-white/5 font-medium"
                       }`}
                     >
@@ -1110,7 +1110,7 @@ export function TeamSpaceView() {
                       </span>
                       <span className="truncate">{dm.name}</span>
                       {(unreadCounts[dm.id] || 0) > 0 && (
-                        <span className="ml-auto shrink-0 flex h-4.5 min-w-[18px] items-center justify-center rounded-full bg-teal-500 px-1 text-[10px] font-bold text-white dark:bg-teal-600">
+                        <span className="ml-auto shrink-0 flex h-4.5 min-w-[18px] items-center justify-center rounded-full bg-zinc-500 px-1 text-[10px] font-bold text-white dark:bg-zinc-600">
                           {unreadCounts[dm.id]}
                         </span>
                       )}
@@ -1127,7 +1127,7 @@ export function TeamSpaceView() {
       <main className="flex min-w-0 flex-1 flex-col bg-white dark:bg-[#1a1d21] relative text-left">
         {isInitializing ? (
           <div className="flex flex-1 flex-col items-center justify-center gap-3 px-6">
-            <div className="h-8 w-8 animate-spin rounded-full border-2 border-teal-500 border-t-transparent" />
+            <div className="h-8 w-8 animate-spin rounded-full border-2 border-zinc-500 border-t-transparent" />
             <p className="text-sm font-medium text-zinc-500 dark:text-zinc-400">Loading team space…</p>
           </div>
         ) : !activeChat ? (
@@ -1160,7 +1160,7 @@ export function TeamSpaceView() {
             <button 
               type="button"
               onClick={() => setShowRightDrawer(!showRightDrawer)}
-              className={`rounded p-2 transition-colors cursor-pointer ${showRightDrawer ? "bg-teal-50 text-teal-650 dark:bg-teal-950/30 dark:text-teal-350 font-semibold" : "text-zinc-400 hover:bg-zinc-100 hover:text-zinc-650 dark:hover:bg-zinc-800 dark:hover:text-zinc-300"}`}
+              className={`rounded p-2 transition-colors cursor-pointer ${showRightDrawer ? "bg-zinc-50 text-zinc-650 dark:bg-zinc-950/30 dark:text-zinc-350 font-semibold" : "text-zinc-400 hover:bg-zinc-100 hover:text-zinc-650 dark:hover:bg-zinc-800 dark:hover:text-zinc-300"}`}
               title="Show Details"
             >
               <InformationCircleIcon className="h-4.5 w-4.5" />
@@ -1178,8 +1178,8 @@ export function TeamSpaceView() {
             </defs>
             <rect width="100%" height="100%" fill="url(#chat-dots)" className="text-zinc-600 dark:text-zinc-300" />
           </svg>
-          <div className="absolute -top-32 -right-32 h-[420px] w-[420px] rounded-full bg-teal-400/10 dark:bg-teal-500/10 blur-[72px]" />
-          <div className="absolute -bottom-32 -left-32 h-[360px] w-[360px] rounded-full bg-violet-400/6 dark:bg-violet-500/8 blur-[72px]" />
+          <div className="absolute -top-32 -right-32 h-[420px] w-[420px] rounded-full bg-zinc-400/10 dark:bg-zinc-500/10 blur-[72px]" />
+          <div className="absolute -bottom-32 -left-32 h-[360px] w-[360px] rounded-full bg-zinc-400/6 dark:bg-zinc-500/8 blur-[72px]" />
           <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 h-[300px] w-[500px] rounded-full bg-[var(--app-primary)]/4 dark:bg-[var(--app-primary)]/5 blur-[80px]" />
         </div>
 
@@ -1187,7 +1187,7 @@ export function TeamSpaceView() {
         <div className="flex-1 overflow-y-auto px-4 py-6 scrollbar-thin relative">
           {messagesLoading ? (
             <div className="flex h-full items-center justify-center">
-              <div className="h-7 w-7 animate-spin rounded-full border-2 border-teal-500 border-t-transparent" />
+              <div className="h-7 w-7 animate-spin rounded-full border-2 border-zinc-500 border-t-transparent" />
             </div>
           ) : (
             <>
@@ -1316,7 +1316,7 @@ export function TeamSpaceView() {
                         onClick={() => insertMention(member.name)}
                         className={`flex w-full items-center gap-2.5 rounded-xl px-2.5 py-2 text-xs font-semibold text-left transition-colors cursor-pointer ${
                           isActive 
-                            ? "bg-teal-50 text-teal-950 dark:bg-teal-950/30 dark:text-teal-100 ring-1 ring-teal-500/20" 
+                            ? "bg-zinc-50 text-zinc-950 dark:bg-zinc-950/30 dark:text-zinc-100 ring-1 ring-zinc-500/20" 
                             : "text-zinc-650 hover:bg-zinc-50 dark:text-zinc-300 dark:hover:bg-zinc-800/50"
                         }`}
                       >
@@ -1336,7 +1336,7 @@ export function TeamSpaceView() {
                 </motion.div>
               </>
             )}
-          </AnimatePresence>          <div className="rounded-xl border border-zinc-300 bg-white shadow-sm focus-within:border-[var(--app-primary)] focus-within:ring-1 focus-within:ring-[var(--app-primary)] dark:border-zinc-700 dark:bg-[#222529] dark:focus-within:border-teal-500 dark:focus-within:ring-teal-500 transition-all overflow-hidden flex flex-col">
+          </AnimatePresence>          <div className="rounded-xl border border-zinc-300 bg-white shadow-sm focus-within:border-[var(--app-primary)] focus-within:ring-1 focus-within:ring-[var(--app-primary)] dark:border-zinc-700 dark:bg-[#222529] dark:focus-within:border-zinc-500 dark:focus-within:ring-zinc-500 transition-all overflow-hidden flex flex-col">
             
             {/* Toolbar Top */}
             <div className="flex items-center gap-1 bg-zinc-50/55 px-2 py-1.5 border-b border-zinc-100 dark:bg-[#1a1d21]/50 dark:border-zinc-800/50">
@@ -1385,7 +1385,7 @@ export function TeamSpaceView() {
                     key={idx}
                     className="flex items-center gap-1.5 rounded-lg border border-zinc-200 bg-white px-2 py-1 dark:border-zinc-700 dark:bg-zinc-850 text-[11px] font-semibold text-zinc-700 dark:text-zinc-300"
                   >
-                    <PaperClipIcon className="h-3.5 w-3.5 text-teal-500 shrink-0" />
+                    <PaperClipIcon className="h-3.5 w-3.5 text-zinc-500 shrink-0" />
                     <span className="truncate max-w-[120px]">{att.name}</span>
                     <span className="text-[9px] text-zinc-400 font-normal shrink-0">
                       ({att.size < 1024 * 1024
@@ -1484,7 +1484,7 @@ export function TeamSpaceView() {
             >
               <div className="flex items-center justify-between border-b border-zinc-100 pb-4 dark:border-white/5">
                 <div className="flex items-center gap-2">
-                  <HashtagIcon className="h-5 w-5 text-teal-500" />
+                  <HashtagIcon className="h-5 w-5 text-zinc-500" />
                   <h3 className="font-heading text-base font-bold text-zinc-900 dark:text-zinc-50">
                     Create a Channel
                   </h3>
@@ -1537,7 +1537,7 @@ export function TeamSpaceView() {
                   <button
                     type="button"
                     onClick={() => setNewChannelIsPrivate(!newChannelIsPrivate)}
-                    className={`relative inline-flex h-6 w-11 shrink-0 cursor-pointer rounded-full border-2 border-transparent transition-colors duration-200 ease-in-out focus:outline-none ${newChannelIsPrivate ? "bg-teal-500" : "bg-zinc-250 dark:bg-zinc-700"}`}
+                    className={`relative inline-flex h-6 w-11 shrink-0 cursor-pointer rounded-full border-2 border-transparent transition-colors duration-200 ease-in-out focus:outline-none ${newChannelIsPrivate ? "bg-zinc-500" : "bg-zinc-250 dark:bg-zinc-700"}`}
                   >
                     <span
                       className={`pointer-events-none inline-block h-5 w-5 transform rounded-full bg-white shadow ring-0 transition duration-200 ease-in-out ${newChannelIsPrivate ? "translate-x-5" : "translate-x-0"}`}
@@ -1552,7 +1552,7 @@ export function TeamSpaceView() {
                     <div className="flex items-center justify-between">
                       <label className="block text-[10px] font-bold uppercase tracking-widest text-zinc-500 dark:text-zinc-400">Add Members</label>
                       {selectedMembers.length > 0 && (
-                        <span className="inline-flex items-center gap-1 rounded-full bg-teal-500/10 px-2 py-0.5 text-[10px] font-bold text-teal-600 dark:text-teal-400">
+                        <span className="inline-flex items-center gap-1 rounded-full bg-zinc-500/10 px-2 py-0.5 text-[10px] font-bold text-zinc-600 dark:text-zinc-400">
                           {selectedMembers.length} added
                         </span>
                       )}
@@ -1566,7 +1566,7 @@ export function TeamSpaceView() {
                           .map((member) => (
                             <span
                               key={member.id}
-                              className="inline-flex items-center gap-1 rounded-full border border-teal-500/30 bg-teal-500/10 pl-1.5 pr-1 py-0.5 text-[10px] font-semibold text-teal-700 dark:text-teal-300"
+                              className="inline-flex items-center gap-1 rounded-full border border-zinc-500/30 bg-zinc-500/10 pl-1.5 pr-1 py-0.5 text-[10px] font-semibold text-zinc-700 dark:text-zinc-300"
                             >
                               <span
                                 className="flex h-3.5 w-3.5 shrink-0 items-center justify-center rounded-full text-[7px] font-black text-white"
@@ -1578,7 +1578,7 @@ export function TeamSpaceView() {
                               <button
                                 type="button"
                                 onClick={() => setSelectedMembers(prev => prev.filter(id => id !== member.id))}
-                                className="ml-0.5 flex h-3.5 w-3.5 items-center justify-center rounded-full text-teal-500 hover:bg-teal-500/20 transition-colors cursor-pointer"
+                                className="ml-0.5 flex h-3.5 w-3.5 items-center justify-center rounded-full text-zinc-500 hover:bg-zinc-500/20 transition-colors cursor-pointer"
                               >
                                 <XMarkIcon className="h-2.5 w-2.5" />
                               </button>
@@ -1617,7 +1617,7 @@ export function TeamSpaceView() {
                             return (
                               <label
                                 key={member.id}
-                                className={`flex items-center gap-2 px-2.5 py-1.5 cursor-pointer transition-colors select-none ${isChecked ? "bg-teal-500/8 dark:bg-teal-500/10" : "hover:bg-zinc-50 dark:hover:bg-zinc-800/40"}`}
+                                className={`flex items-center gap-2 px-2.5 py-1.5 cursor-pointer transition-colors select-none ${isChecked ? "bg-zinc-500/8 dark:bg-zinc-500/10" : "hover:bg-zinc-50 dark:hover:bg-zinc-800/40"}`}
                               >
                                 <span
                                   className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full text-[9px] font-black text-white"
@@ -1627,7 +1627,7 @@ export function TeamSpaceView() {
                                 </span>
                                 <span className="flex-1 text-[11px] font-semibold text-zinc-800 dark:text-zinc-200 truncate">{member.name}</span>
                                 {member.jobTitle && <span className="text-[10px] text-zinc-400 dark:text-zinc-500 truncate max-w-[90px] hidden sm:block">{member.jobTitle}</span>}
-                                <span className={`ml-auto flex h-4 w-4 shrink-0 items-center justify-center rounded border transition-all ${isChecked ? "border-teal-500 bg-teal-500" : "border-zinc-300 dark:border-zinc-600 bg-white dark:bg-zinc-800"}`}>
+                                <span className={`ml-auto flex h-4 w-4 shrink-0 items-center justify-center rounded border transition-all ${isChecked ? "border-zinc-500 bg-zinc-500" : "border-zinc-300 dark:border-zinc-600 bg-white dark:bg-zinc-800"}`}>
                                   {isChecked && <svg className="h-2.5 w-2.5 text-white" fill="none" viewBox="0 0 12 12"><path d="M2 6l3 3 5-5" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/></svg>}
                                 </span>
                                 <input type="checkbox" checked={isChecked} onChange={() => {
@@ -1688,7 +1688,7 @@ export function TeamSpaceView() {
             >
               <div className="flex items-center justify-between border-b border-zinc-100 pb-4 dark:border-white/5">
                 <div className="flex items-center gap-2">
-                  <PencilIcon className="h-5 w-5 text-teal-500" />
+                  <PencilIcon className="h-5 w-5 text-zinc-500" />
                   <h3 className="font-heading text-base font-bold text-zinc-900 dark:text-zinc-50">
                     Edit Channel Settings
                   </h3>
@@ -1747,7 +1747,7 @@ export function TeamSpaceView() {
                     type="button"
                     disabled={editChannelName === "general"}
                     onClick={() => setEditChannelIsPrivate(!editChannelIsPrivate)}
-                    className={`relative inline-flex h-6 w-11 shrink-0 cursor-pointer rounded-full border-2 border-transparent transition-colors duration-200 ease-in-out focus:outline-none disabled:opacity-50 disabled:cursor-not-allowed ${editChannelIsPrivate ? "bg-teal-500" : "bg-zinc-250 dark:bg-zinc-700"}`}
+                    className={`relative inline-flex h-6 w-11 shrink-0 cursor-pointer rounded-full border-2 border-transparent transition-colors duration-200 ease-in-out focus:outline-none disabled:opacity-50 disabled:cursor-not-allowed ${editChannelIsPrivate ? "bg-zinc-500" : "bg-zinc-250 dark:bg-zinc-700"}`}
                   >
                     <span
                       className={`pointer-events-none inline-block h-5 w-5 transform rounded-full bg-white shadow ring-0 transition duration-200 ease-in-out ${editChannelIsPrivate ? "translate-x-5" : "translate-x-0"}`}
@@ -1762,7 +1762,7 @@ export function TeamSpaceView() {
                     <div className="flex items-center justify-between">
                       <label className="block text-[10px] font-bold uppercase tracking-widest text-zinc-500 dark:text-zinc-400">Manage Members</label>
                       {editChannelMembers.length > 0 && (
-                        <span className="inline-flex items-center gap-1 rounded-full bg-teal-500/10 px-2 py-0.5 text-[10px] font-bold text-teal-600 dark:text-teal-400">
+                        <span className="inline-flex items-center gap-1 rounded-full bg-zinc-500/10 px-2 py-0.5 text-[10px] font-bold text-zinc-600 dark:text-zinc-400">
                           {editChannelMembers.length} member{editChannelMembers.length !== 1 ? "s" : ""}
                         </span>
                       )}
@@ -1776,7 +1776,7 @@ export function TeamSpaceView() {
                           .map((member) => (
                             <span
                               key={member.id}
-                              className="inline-flex items-center gap-1 rounded-full border border-teal-500/30 bg-teal-500/10 pl-1.5 pr-1 py-0.5 text-[10px] font-semibold text-teal-700 dark:text-teal-300"
+                              className="inline-flex items-center gap-1 rounded-full border border-zinc-500/30 bg-zinc-500/10 pl-1.5 pr-1 py-0.5 text-[10px] font-semibold text-zinc-700 dark:text-zinc-300"
                             >
                               <span
                                 className="flex h-3.5 w-3.5 shrink-0 items-center justify-center rounded-full text-[7px] font-black text-white"
@@ -1788,7 +1788,7 @@ export function TeamSpaceView() {
                               <button
                                 type="button"
                                 onClick={() => setEditChannelMembers(prev => prev.filter(id => id !== member.id))}
-                                className="ml-0.5 flex h-3.5 w-3.5 items-center justify-center rounded-full text-teal-500 hover:bg-teal-500/20 transition-colors cursor-pointer"
+                                className="ml-0.5 flex h-3.5 w-3.5 items-center justify-center rounded-full text-zinc-500 hover:bg-zinc-500/20 transition-colors cursor-pointer"
                               >
                                 <XMarkIcon className="h-2.5 w-2.5" />
                               </button>
@@ -1827,7 +1827,7 @@ export function TeamSpaceView() {
                             return (
                               <label
                                 key={member.id}
-                                className={`flex items-center gap-2 px-2.5 py-1.5 cursor-pointer transition-colors select-none ${isChecked ? "bg-teal-500/8 dark:bg-teal-500/10" : "hover:bg-zinc-50 dark:hover:bg-zinc-800/40"}`}
+                                className={`flex items-center gap-2 px-2.5 py-1.5 cursor-pointer transition-colors select-none ${isChecked ? "bg-zinc-500/8 dark:bg-zinc-500/10" : "hover:bg-zinc-50 dark:hover:bg-zinc-800/40"}`}
                               >
                                 <span
                                   className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full text-[9px] font-black text-white"
@@ -1837,7 +1837,7 @@ export function TeamSpaceView() {
                                 </span>
                                 <span className="flex-1 text-[11px] font-semibold text-zinc-800 dark:text-zinc-200 truncate">{member.name}</span>
                                 {member.jobTitle && <span className="text-[10px] text-zinc-400 dark:text-zinc-500 truncate max-w-[90px] hidden sm:block">{member.jobTitle}</span>}
-                                <span className={`ml-auto flex h-4 w-4 shrink-0 items-center justify-center rounded border transition-all ${isChecked ? "border-teal-500 bg-teal-500" : "border-zinc-300 dark:border-zinc-600 bg-white dark:bg-zinc-800"}`}>
+                                <span className={`ml-auto flex h-4 w-4 shrink-0 items-center justify-center rounded border transition-all ${isChecked ? "border-zinc-500 bg-zinc-500" : "border-zinc-300 dark:border-zinc-600 bg-white dark:bg-zinc-800"}`}>
                                   {isChecked && <svg className="h-2.5 w-2.5 text-white" fill="none" viewBox="0 0 12 12"><path d="M2 6l3 3 5-5" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/></svg>}
                                 </span>
                                 <input type="checkbox" checked={isChecked} onChange={() => {
@@ -1977,7 +1977,7 @@ export function TeamSpaceView() {
             >
               <div className="flex items-center justify-between border-b border-zinc-100 pb-4 dark:border-white/5">
                 <div className="flex items-center gap-2">
-                  <UserIcon className="h-5 w-5 text-teal-500" />
+                  <UserIcon className="h-5 w-5 text-zinc-500" />
                   <h3 className="font-heading text-base font-bold text-zinc-900 dark:text-zinc-50">
                     Direct Message Teammate
                   </h3>
@@ -2053,13 +2053,13 @@ export function TeamSpaceView() {
             <div className="flex-1 overflow-y-auto p-5 scrollbar-thin">
               {drawerLoading ? (
                 <div className="flex h-48 items-center justify-center">
-                  <div className="h-6 w-6 animate-spin rounded-full border-2 border-teal-500 border-t-transparent" />
+                  <div className="h-6 w-6 animate-spin rounded-full border-2 border-zinc-500 border-t-transparent" />
                 </div>
               ) : activeChat.type === "channel" ? (
                 // Channel Details Content
                 <div className="space-y-6">
                   <div className="flex flex-col items-center text-center pb-4 border-b border-zinc-100 dark:border-white/5">
-                    <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-teal-50 text-teal-600 dark:bg-teal-950/40 dark:text-teal-350 shadow-sm border border-teal-100/50 dark:border-teal-900/30">
+                    <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-zinc-50 text-zinc-600 dark:bg-zinc-950/40 dark:text-zinc-350 shadow-sm border border-zinc-100/50 dark:border-zinc-900/30">
                       {activeChat.isPrivate ? <LockClosedIcon className="h-7 w-7" /> : <HashtagIcon className="h-7 w-7" />}
                     </div>
                     <h4 className="mt-3 text-base font-bold text-zinc-900 dark:text-zinc-50">
@@ -2187,7 +2187,7 @@ export function TeamSpaceView() {
                     <h4 className="mt-3 text-base font-bold text-zinc-900 dark:text-zinc-50">
                       {activeChat.name}
                     </h4>
-                    <p className="mt-1 text-xs font-bold text-teal-600 dark:text-teal-400">
+                    <p className="mt-1 text-xs font-bold text-zinc-600 dark:text-zinc-400">
                       {memberDetails?.jobTitle || activeChat.topic || "Team Member"}
                     </p>
                   </div>
@@ -2207,7 +2207,7 @@ export function TeamSpaceView() {
                         <span className="text-[9px] font-bold text-zinc-400 dark:text-zinc-500 uppercase">Email</span>
                         <a 
                           href={`mailto:${memberDetails?.email || ""}`}
-                          className="text-xs font-bold text-zinc-800 hover:text-teal-600 dark:text-zinc-200 dark:hover:text-teal-400 mt-0.5 truncate transition-colors"
+                          className="text-xs font-bold text-zinc-800 hover:text-zinc-600 dark:text-zinc-200 dark:hover:text-zinc-400 mt-0.5 truncate transition-colors"
                         >
                           {memberDetails?.email || "No email available"}
                         </a>

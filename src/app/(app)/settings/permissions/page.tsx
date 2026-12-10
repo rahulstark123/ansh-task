@@ -54,7 +54,7 @@ const ROLES = [
     name: "Owner",
     badge: "Full Control",
     description: "Account owner with full workspace access, billing oversight, and user management authority.",
-    color: "from-amber-500 to-orange-600 dark:from-amber-400 dark:to-orange-500",
+    color: "from-amber-500 to-orange-600",
     bgSoft: "bg-amber-500/10 border-amber-500/30 text-amber-700 dark:text-amber-300",
     glowColor: "rgba(245, 158, 11, 0.15)",
     icon: ShieldCheckIcon,
@@ -65,9 +65,9 @@ const ROLES = [
     name: "Admin",
     badge: "Management",
     description: "Co-manager who handles day-to-day workspace settings, teammates, and custom attributes.",
-    color: "from-teal-500 to-emerald-600 dark:from-teal-400 dark:to-emerald-500",
-    bgSoft: "bg-teal-500/10 border-teal-500/30 text-teal-700 dark:text-teal-300",
-    glowColor: "rgba(20, 184, 166, 0.15)",
+    color: "from-zinc-500 to-emerald-600",
+    bgSoft: "bg-zinc-500/10 border-zinc-500/30 text-zinc-700 dark:text-zinc-300",
+    glowColor: "rgba(10,10,10, 0.15)",
     icon: KeyIcon,
     capabilities: ["Invite and manage members", "Configure core system defaults", "Post workspace announcements"],
   },
@@ -76,9 +76,9 @@ const ROLES = [
     name: "Editor",
     badge: "Content Creator",
     description: "Active team member executing tasks and creating resources.",
-    color: "from-indigo-500 to-violet-600 dark:from-indigo-400 dark:to-violet-500",
-    bgSoft: "bg-indigo-500/10 border-indigo-500/30 text-indigo-700 dark:text-indigo-300",
-    glowColor: "rgba(99, 102, 241, 0.15)",
+    color: "from-zinc-500 to-zinc-600",
+    bgSoft: "bg-zinc-500/10 border-zinc-500/30 text-zinc-700 dark:text-zinc-300",
+    glowColor: "rgba(10,10,10, 0.15)",
     icon: PencilSquareIcon,
     capabilities: ["Create, edit, and assign tasks", "View activity feed & announcements", "Create brainboard notes"],
   },
@@ -87,7 +87,7 @@ const ROLES = [
     name: "Observer",
     badge: "Read Only",
     description: "Outside collaborator or auditor who views progress and files without modification power.",
-    color: "from-slate-500 to-zinc-600 dark:from-slate-400 dark:to-zinc-500",
+    color: "from-slate-500 to-zinc-600",
     bgSoft: "bg-slate-500/10 border-slate-500/30 text-slate-700 dark:text-slate-300",
     glowColor: "rgba(100, 116, 139, 0.15)",
     icon: EyeIcon,
@@ -350,7 +350,7 @@ export default function PermissionsSettingsPage() {
       <div className="flex flex-col gap-3 pb-6 border-b border-zinc-200/60 dark:border-white/5 sm:flex-row sm:items-center sm:justify-between">
         <div>
           <h1 className="font-heading text-xl font-extrabold text-zinc-900 dark:text-zinc-50 flex items-center gap-2">
-            <LockClosedIcon className="h-5 w-5 text-teal-500" />
+            <LockClosedIcon className="h-5 w-5 text-zinc-500" />
             Roles & Permissions
           </h1>
           <p className="text-xs text-zinc-500 dark:text-zinc-400 mt-1">
@@ -385,7 +385,7 @@ export default function PermissionsSettingsPage() {
                 onClick={() => setSelectedRole(role.id)}
                 className={`relative flex flex-col justify-between rounded-2xl border p-5 shadow-sm transition-all duration-300 cursor-pointer select-none overflow-hidden ${
                   isSelected
-                    ? "border-teal-500 bg-white dark:bg-zinc-900 ring-2 ring-teal-500/10 scale-[1.01]"
+                    ? "border-zinc-500 bg-white dark:bg-zinc-900 ring-2 ring-zinc-500/10 scale-[1.01]"
                     : "border-zinc-200 bg-white/60 hover:border-zinc-300 hover:bg-white dark:border-white/[0.06] dark:bg-zinc-900/20 dark:hover:border-zinc-800 dark:hover:bg-zinc-900/40"
                 }`}
                 style={{
@@ -422,7 +422,7 @@ export default function PermissionsSettingsPage() {
                   <ul className="space-y-1.5">
                     {role.capabilities.map((cap, i) => (
                       <li key={i} className="flex items-start gap-1.5 text-[10px] font-semibold text-zinc-600 dark:text-zinc-400">
-                        <CheckIcon className="h-3 w-3 text-teal-500 shrink-0 mt-0.5" />
+                        <CheckIcon className="h-3 w-3 text-zinc-500 shrink-0 mt-0.5" />
                         <span>{cap}</span>
                       </li>
                     ))}
@@ -440,7 +440,7 @@ export default function PermissionsSettingsPage() {
         <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between bg-zinc-50/50 dark:bg-zinc-900/30 border border-zinc-200/60 dark:border-white/5 px-4 py-3 rounded-2xl">
           <div className="flex items-center gap-2">
             <span className="text-[10px] font-bold text-zinc-450 dark:text-zinc-450 uppercase tracking-wider">Module Permissions Matrix</span>
-            <div className="flex items-center gap-1.5 text-[10px] font-bold bg-teal-500/10 text-teal-600 dark:text-teal-400 px-2.5 py-0.5 rounded-full border border-teal-500/10">
+            <div className="flex items-center gap-1.5 text-[10px] font-bold bg-zinc-500/10 text-zinc-600 dark:text-zinc-400 px-2.5 py-0.5 rounded-full border border-zinc-500/10">
               <SparklesIcon className="h-3 w-3" />
               <span>Editing: {ROLES.find(r => r.id === selectedRole)?.name} view</span>
             </div>
@@ -453,7 +453,7 @@ export default function PermissionsSettingsPage() {
               placeholder="Search permissions..."
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
-              className="w-full h-9 rounded-xl border border-zinc-250 bg-white pl-9 pr-4 text-xs font-medium text-zinc-800 placeholder-zinc-400 outline-none transition-all focus:border-teal-500 dark:border-white/10 dark:bg-zinc-900 dark:text-zinc-100 dark:placeholder-zinc-650"
+              className="w-full h-9 rounded-xl border border-zinc-250 bg-white pl-9 pr-4 text-xs font-medium text-zinc-800 placeholder-zinc-400 outline-none transition-all focus:border-zinc-500 dark:border-white/10 dark:bg-zinc-900 dark:text-zinc-100 dark:placeholder-zinc-650"
             />
           </div>
         </div>
@@ -472,13 +472,13 @@ export default function PermissionsSettingsPage() {
                         key={role.id}
                         onClick={() => setSelectedRole(role.id)}
                         className={`px-4 py-4.5 text-center font-bold transition-all cursor-pointer hover:text-zinc-700 dark:hover:text-zinc-100 w-[15%] ${
-                          isSelected ? "bg-teal-500/[0.04] text-teal-650 dark:text-teal-400 border-x border-teal-500/10 shadow-[inset_0_-2px_0_0_#0d9488]" : "text-zinc-400 dark:text-zinc-550"
+                          isSelected ? "bg-zinc-500/[0.04] text-zinc-650 dark:text-zinc-400 border-x border-zinc-500/10 shadow-[inset_0_-2px_0_0_#0d9488]" : "text-zinc-400 dark:text-zinc-550"
                         }`}
                       >
                         <div className="flex flex-col items-center gap-1">
                           <span>{role.name}</span>
                           {isSelected && (
-                            <span className="h-1 w-5 rounded-full bg-teal-500 mt-0.5 animate-pulse" />
+                            <span className="h-1 w-5 rounded-full bg-zinc-500 mt-0.5 animate-pulse" />
                           )}
                         </div>
                       </th>
@@ -501,9 +501,9 @@ export default function PermissionsSettingsPage() {
                       <Fragment key={module.id}>
                         {/* Module Header Row */}
                         <tr className="bg-stone-50/30 dark:bg-zinc-900/5">
-                          <td colSpan={5} className="px-6 py-3 text-[10px] font-bold text-teal-650 dark:text-teal-450 uppercase tracking-widest bg-zinc-50/20 dark:bg-zinc-900/10">
+                          <td colSpan={5} className="px-6 py-3 text-[10px] font-bold text-zinc-650 dark:text-zinc-450 uppercase tracking-widest bg-zinc-50/20 dark:bg-zinc-900/10">
                             <div className="flex items-center gap-2">
-                              <ModIcon className="h-4 w-4 shrink-0 text-teal-500" />
+                              <ModIcon className="h-4 w-4 shrink-0 text-zinc-500" />
                               <span>{module.name}</span>
                             </div>
                           </td>
@@ -531,13 +531,13 @@ export default function PermissionsSettingsPage() {
                                 <td
                                   key={role.id}
                                   className={`px-4 py-4 text-center transition-all ${
-                                    isSelected ? "bg-teal-500/[0.02] dark:bg-teal-500/[0.01] border-x border-teal-500/5" : ""
+                                    isSelected ? "bg-zinc-500/[0.02] dark:bg-zinc-500/[0.01] border-x border-zinc-500/5" : ""
                                   }`}
                                 >
                                   <div className="flex justify-center">
                                     {isOwner ? (
-                                      <div className="inline-flex items-center gap-1 rounded-full bg-teal-500/10 dark:bg-teal-500/20 px-2 py-0.5 border border-teal-500/20 text-teal-600 dark:text-teal-400 shadow-sm cursor-not-allowed select-none">
-                                        <LockClosedIcon className="h-3 w-3 shrink-0 text-teal-500" />
+                                      <div className="inline-flex items-center gap-1 rounded-full bg-zinc-500/10 dark:bg-zinc-500/20 px-2 py-0.5 border border-zinc-500/20 text-zinc-600 dark:text-zinc-400 shadow-sm cursor-not-allowed select-none">
+                                        <LockClosedIcon className="h-3 w-3 shrink-0 text-zinc-500" />
                                         <span className="text-[9px] font-extrabold uppercase tracking-wider">System</span>
                                       </div>
                                     ) : (
@@ -547,7 +547,7 @@ export default function PermissionsSettingsPage() {
                                         disabled={isSaving || isLoading}
                                         className={`relative inline-flex h-5.5 w-10 shrink-0 items-center rounded-full border transition-all duration-300 focus:outline-none hover:scale-[1.05] disabled:cursor-not-allowed disabled:opacity-60 cursor-pointer ${
                                           isEnabled
-                                            ? "bg-gradient-to-r from-teal-500 to-emerald-500 border-teal-500/20 shadow-[0_0_8px_rgba(20,184,166,0.25)]"
+                                            ? "bg-zinc-900 border-zinc-500/20 shadow-[0_0_8px_rgba(10,10,10,0.25)]"
                                             : "bg-zinc-200 dark:bg-zinc-800 border-zinc-300 dark:border-white/[0.08]"
                                         }`}
                                       >
@@ -558,7 +558,7 @@ export default function PermissionsSettingsPage() {
                                         >
                                           <span
                                             className={`h-1.5 w-1.5 rounded-full transition-colors duration-200 ${
-                                              isEnabled ? "bg-teal-500" : "bg-zinc-300 dark:bg-zinc-550"
+                                              isEnabled ? "bg-zinc-500" : "bg-zinc-300 dark:bg-zinc-550"
                                             }`}
                                           />
                                         </span>
@@ -587,9 +587,9 @@ export default function PermissionsSettingsPage() {
             initial={{ opacity: 0, y: 50, scale: 0.95 }}
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: 20, scale: 0.95 }}
-            className="fixed bottom-6 right-6 z-50 flex items-center gap-3.5 rounded-2xl border border-teal-500/10 bg-teal-600 px-4 py-3 text-xs font-bold text-white shadow-xl shadow-teal-950/20"
+            className="fixed bottom-6 right-6 z-50 flex items-center gap-3.5 rounded-2xl border border-zinc-500/10 bg-zinc-600 px-4 py-3 text-xs font-bold text-white shadow-xl shadow-zinc-950/20"
           >
-            <CheckIcon className="h-5 w-5 shrink-0 text-teal-200" />
+            <CheckIcon className="h-5 w-5 shrink-0 text-zinc-200" />
             <span>{showToast}</span>
           </motion.div>
         )}

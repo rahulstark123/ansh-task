@@ -48,7 +48,7 @@ export function SettingsSideNav() {
                     ? "bg-red-50 text-red-600 dark:bg-red-950/30 dark:text-red-400"
                     : "text-red-500 hover:bg-red-50/50 hover:text-red-600 dark:text-red-400 dark:hover:bg-red-950/20"
                   : active
-                    ? "bg-[var(--app-primary-soft)] text-[var(--app-primary-soft-text)] dark:bg-teal-950/40 dark:text-teal-100"
+                    ? "bg-[var(--app-primary-soft)] text-[var(--app-primary-soft-text)] dark:bg-zinc-950/40 dark:text-zinc-100"
                     : "text-zinc-500 hover:bg-zinc-100 hover:text-zinc-900 dark:hover:bg-white/5 dark:hover:text-zinc-100",
               ].join(" ")}
             >

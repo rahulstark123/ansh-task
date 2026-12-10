@@ -206,7 +206,7 @@ export default function OnboardingPage() {
   };
 
   const handleSkipProject = async () => {
-    await submitOnboarding("General Tasks", ["Welcome to ANSH Task!"]);
+    await submitOnboarding("General Tasks", ["Welcome to TasksOS!"]);
   };
 
   const stepIndex = () => {
@@ -226,16 +226,16 @@ export default function OnboardingPage() {
       <div className="relative hidden w-[32rem] shrink-0 border-r border-zinc-200/80 bg-white p-12 lg:flex lg:flex-col lg:justify-between dark:border-white/5 dark:bg-zinc-900/30">
         <div className="space-y-8">
           <div className="flex items-center gap-2">
-            <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-teal-500 text-lg font-black text-white shadow-md shadow-teal-500/20">
+            <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-zinc-500 text-lg font-black text-white shadow-md shadow-zinc-500/20">
               A
             </div>
             <span className="font-heading text-lg font-extrabold tracking-tight text-zinc-900 dark:text-zinc-100">
-              ANSH Task
+              TasksOS
             </span>
           </div>
 
           <div className="space-y-4">
-            <span className="inline-flex items-center gap-1 rounded bg-teal-50 px-2 py-0.5 text-[9px] font-black uppercase tracking-wider text-teal-600 dark:bg-teal-950/40 dark:text-teal-400">
+            <span className="inline-flex items-center gap-1 rounded bg-zinc-50 px-2 py-0.5 text-[9px] font-black uppercase tracking-wider text-zinc-600 dark:bg-zinc-950/40 dark:text-zinc-400">
               Step {stepIndex()} of 4 · SETUP WIZARD
             </span>
             <h1 className="font-heading text-3xl font-extrabold tracking-tight text-zinc-950 dark:text-zinc-50 leading-tight">
@@ -262,7 +262,7 @@ export default function OnboardingPage() {
               <div key={s.id} className="flex items-center gap-3">
                 <div className={`flex h-6 w-6 items-center justify-center rounded-full border text-[10px] font-bold transition-all ${
                   isCompleted 
-                    ? "bg-teal-500 border-teal-500 text-white" 
+                    ? "bg-zinc-500 border-zinc-500 text-white" 
                     : isActive
                       ? "bg-white border-zinc-900 text-zinc-900 dark:border-white dark:text-white"
                       : "bg-zinc-100 border-zinc-200 text-zinc-400 dark:bg-zinc-800 dark:border-white/5"
@@ -282,7 +282,7 @@ export default function OnboardingPage() {
         </div>
 
         <p className="text-[10px] font-bold text-zinc-400 dark:text-zinc-500 uppercase tracking-widest">
-          © 2026 ANSH Enterprise. All rights reserved.
+          © 2026 Rasim Labs. All rights reserved.
         </p>
       </div>
 
@@ -735,7 +735,7 @@ export default function OnboardingPage() {
                   </button>
                   <button
                     onClick={handleFinish}
-                    className="inline-flex h-11 items-center justify-center gap-1.5 rounded-xl bg-teal-500 px-6 text-xs font-bold text-white shadow-md hover:bg-teal-600 dark:bg-teal-500 dark:text-white dark:hover:bg-teal-600"
+                    className="inline-flex h-11 items-center justify-center gap-1.5 rounded-xl bg-zinc-500 px-6 text-xs font-bold text-white shadow-md hover:bg-zinc-600 dark:bg-zinc-500 dark:text-white dark:hover:bg-zinc-600"
                   >
                     <SparklesIcon className="h-4 w-4" />
                     Build My Workspace
@@ -754,7 +754,7 @@ export default function OnboardingPage() {
               >
                 {loading ? (
                   <>
-                    <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-2xl bg-teal-50 dark:bg-teal-950/20 text-teal-500">
+                    <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-2xl bg-zinc-50 dark:bg-zinc-950/20 text-zinc-500">
                       <ArrowPathIcon className="h-8 w-8 animate-spin" />
                     </div>
                     <div className="space-y-2">

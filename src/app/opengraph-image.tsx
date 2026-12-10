@@ -1,9 +1,9 @@
 import { ImageResponse } from "next/og";
-import { COMPANY_NAME, SITE_NAME } from "@/lib/site";
+import { PARENT_NAME, SITE_NAME } from "@/lib/site";
 
 export const runtime = "edge";
 
-export const alt = "ANSH Tasks — Task & Project Management for MSME Teams";
+export const alt = "TasksOS — Task & Project Management for MSME Teams";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -31,7 +31,7 @@ export default function OpenGraphImage() {
             marginBottom: 16,
           }}
         >
-          {COMPANY_NAME}
+          {PARENT_NAME}
         </div>
         <div
           style={{

@@ -1,7 +1,7 @@
 import { NextResponse } from "next/server";
 import { buildReceiptPdf } from "@/lib/billing/receipt-pdf";
 import { addGst } from "@/lib/billing/gst";
-import { SITE_NAME } from "@/lib/site";
+import { BILLING_PRODUCT_NAME as SITE_NAME } from "@/lib/site";
 
 export const dynamic = "force-dynamic";
 export const runtime = "nodejs";

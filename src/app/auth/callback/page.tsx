@@ -83,7 +83,7 @@ export default function AuthCallbackPage() {
   return (
     <div className="flex min-h-screen items-center justify-center bg-[#09090b] text-zinc-150">
       <div className="flex flex-col items-center gap-4 text-center p-6">
-        <ArrowPathIcon className="h-10 w-10 animate-spin text-teal-400" />
+        <ArrowPathIcon className="h-10 w-10 animate-spin text-zinc-400" />
         <h3 className="font-heading text-lg font-bold text-white">Completing authentication</h3>
         <p className="text-xs text-zinc-400 max-w-xs">{status}</p>
       </div>

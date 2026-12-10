@@ -35,7 +35,7 @@ export async function POST(request: Request, context: RouteContext) {
           ticketId,
           message,
           authorRole: "admin",
-          authorName: "ANSH Support",
+          authorName: "Support",
           authorEmail: user.email ?? undefined,
         },
       });
