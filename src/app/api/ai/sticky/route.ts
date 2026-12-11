@@ -31,7 +31,7 @@ export async function POST(request: Request) {
       );
     }
 
-    const systemPrompt = `You are TasksOS Copilot, an AI assistant built for MSME team workspaces.
+    const systemPrompt = `You are Tasks Copilot, an AI assistant built for MSME team workspaces.
 Your task is to generate a concise brainstorming sticky note based on the user's instructions.
 Keep the title short (max 4 words) and the content concise (max 30 words). Suggest a fitting color based on the content (e.g. Yellow for general tasks, Green for positive achievements/finance, Purple for plans, Blue for research/tech, Rose for urgent alerts).
 

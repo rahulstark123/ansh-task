@@ -276,7 +276,7 @@ export function EmployeeSummaryModal({
                     No summary yet
                   </h3>
                   <p className="max-w-[320px] text-xs leading-relaxed text-zinc-500 dark:text-zinc-400">
-                    Click <strong>Generate Summary</strong> below to let TasksOS Copilot analyse this employee's tasks, progress, and performance.
+                    Click <strong>Generate Summary</strong> below to let Tasks Copilot analyse this employee's tasks, progress, and performance.
                   </p>
                 </div>
               </div>

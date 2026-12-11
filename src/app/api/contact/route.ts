@@ -17,7 +17,7 @@ async function sendViaResend(name: string, email: string, subject: string, messa
   const apiKey = process.env.RESEND_API_KEY;
   if (!apiKey) return false;
 
-  const from = process.env.CONTACT_FROM_EMAIL || "TasksOS <onboarding@resend.dev>";
+  const from = process.env.CONTACT_FROM_EMAIL || "Tasks <onboarding@resend.dev>";
 
   const res = await fetch("https://api.resend.com/emails", {
     method: "POST",

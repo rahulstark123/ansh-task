@@ -78,7 +78,7 @@ type Project = {
 const INITIAL_PROJECTS: Project[] = [
   {
     id: "p1",
-    name: "TasksOS — Core platform",
+    name: "Tasks — Core platform",
     description: "Building the core task management layout and real-time synchronization engine.",
     progress: 68,
     startDate: "2026-04-10",
@@ -980,7 +980,7 @@ export function ProjectsListView() {
               </button>
             </div>
 
-            {/* TasksOS Copilot Button */}
+            {/* Tasks Copilot Button */}
             <button
               type="button"
               onClick={() => setIsCopilotOpen(true)}
@@ -989,7 +989,7 @@ export function ProjectsListView() {
               <div className="absolute inset-0 bg-zinc-500/10 animate-pulse" />
               <RobotIcon className="h-4 w-4 text-zinc-500 dark:text-zinc-400 shrink-0" />
               <span className="relative text-foreground">
-                TasksOS Copilot
+                Tasks Copilot
               </span>
             </button>
 

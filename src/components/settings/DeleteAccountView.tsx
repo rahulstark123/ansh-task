@@ -9,7 +9,7 @@ export function DeleteAccountView() {
       <SettingsPageHeader
         eyebrow="Account Settings"
         title="Delete Account"
-        description="Request permanent deletion of your TasksOS account and associated data."
+        description="Request permanent deletion of your Tasks account and associated data."
       />
 
       <div className="max-w-4xl">
@@ -20,7 +20,7 @@ export function DeleteAccountView() {
               <UserXIcon className="h-5 w-5" />
             </div>
             <h2 className="text-sm font-extrabold uppercase tracking-wider text-zinc-800 dark:text-zinc-100">
-              DELETE YOUR TASKSOS ACCOUNT
+              DELETE YOUR TASKS ACCOUNT
             </h2>
           </div>
 
@@ -28,7 +28,7 @@ export function DeleteAccountView() {
           <div className="p-6 sm:p-8 space-y-6">
             <div className="space-y-4">
               <p className="text-sm leading-relaxed text-zinc-600 dark:text-zinc-400">
-                If you would like to delete your TasksOS account and associated data, please send an email from your registered email address to:
+                If you would like to delete your Tasks account and associated data, please send an email from your registered email address to:
               </p>
 
               <div>

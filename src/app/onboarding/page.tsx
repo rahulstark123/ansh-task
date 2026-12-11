@@ -206,7 +206,7 @@ export default function OnboardingPage() {
   };
 
   const handleSkipProject = async () => {
-    await submitOnboarding("General Tasks", ["Welcome to TasksOS!"]);
+    await submitOnboarding("General Tasks", ["Welcome to Tasks!"]);
   };
 
   const stepIndex = () => {
@@ -230,7 +230,7 @@ export default function OnboardingPage() {
               A
             </div>
             <span className="font-heading text-lg font-extrabold tracking-tight text-zinc-900 dark:text-zinc-100">
-              TasksOS
+              Tasks
             </span>
           </div>
 

@@ -3,13 +3,15 @@ export const SITE_URL =
   "https://tasksos.rasimlabs.store";
 
 /** Product name shown across the app. Sits alongside the Rasim Labs parent brand. */
-export const SITE_NAME = "TasksOS X Rasim Labs";
+export const SITE_NAME = "Tasks";
 export const BRAND_WORDMARK = SITE_NAME;
+/** Short product name shown in the logo lockup, with "By Rasim Labs" beneath it. */
+export const BRAND_PRODUCT_NAME = "Tasks";
 
 /** Product name used on invoices and receipts. ANSH Apps is the billing entity, so this stays as it was. */
 export const BILLING_PRODUCT_NAME = "ANSH Tasks";
 
-/** Parent company. TasksOS X Rasim Labs is an initiative by Rasim Labs. */
+/** Parent company. Tasks is an initiative by Rasim Labs. */
 export const PARENT_NAME = "Rasim Labs";
 export const PARENT_URL = "https://rasimlabs.store";
 export const PARENT_LOGO_PATH = "/rasim-labs-logo.svg";
@@ -24,18 +26,18 @@ export const UDYAM_REGISTRATION_NUMBER = "UDYAM-BR-23-0127857";
 export const GSTIN = "10DIUPR1358M1ZP";
 
 export const DEFAULT_TITLE =
-  "TasksOS X Rasim Labs — Task & Project Management App for MSME Teams";
+  "Tasks — Task & Project Management App for MSME Teams";
 export const DEFAULT_DESCRIPTION =
-  "TasksOS X Rasim Labs, an initiative by Rasim Labs, is an all-in-one task and project workspace for MSMEs — Kanban boards, Brain Boards, activity feed, announcements, and support. Free to start at tasksos.rasimlabs.store.";
+  "Tasks, an initiative by Rasim Labs, is an all-in-one task and project workspace for MSMEs — Kanban boards, Brain Boards, activity feed, announcements, and support. Free to start at tasksos.rasimlabs.store.";
 
 /** Used when file-based opengraph-image is unavailable. */
 export const OG_IMAGE_PATH = "/rasim-labs-logo.svg";
 export const OG_IMAGE_ALT =
-  "TasksOS X Rasim Labs — task and project management workspace for MSME teams, an initiative by Rasim Labs";
+  "Tasks — task and project management workspace for MSME teams, an initiative by Rasim Labs";
 
 export const SEO_KEYWORDS = [
-  "TasksOS",
-  "TasksOS X Rasim Labs",
+  "Tasks",
+  "Tasks",
   "Rasim Labs",
   "ansh tasks",
   "ansh task app",

@@ -254,7 +254,7 @@ export default function LoginPage() {
             </form>
 
             <p className="mt-10 text-center text-sm font-medium text-zinc-500">
-              New to TasksOS?{" "}
+              New to Tasks?{" "}
               <Link href="/signup" className="font-bold text-zinc-600 hover:text-zinc-500">
                 Create an account
               </Link>
@@ -263,7 +263,7 @@ export default function LoginPage() {
           
           <div className="pt-8 pb-4 text-center">
             <p className="text-xs text-zinc-400">
-              © 2026 TasksOS. All rights reserved.
+              © 2026 Tasks. All rights reserved.
             </p>
           </div>
 

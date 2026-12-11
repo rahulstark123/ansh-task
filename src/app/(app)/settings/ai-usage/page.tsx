@@ -205,7 +205,7 @@ export default function AiUsagePage() {
           order_id: orderId,
           amount,
           currency: currency || "INR",
-          name: "TasksOS",
+          name: "Tasks",
           description: `Buy AI Credits — ${pkg.label} (${pkg.credits} credits)`,
           image: `${window.location.origin}/rasim-labs-logo.svg`,
           prefill: {
@@ -332,7 +332,7 @@ export default function AiUsagePage() {
       const url = URL.createObjectURL(blob);
       const a = document.createElement("a");
       a.href = url;
-      a.download = "TasksOS-sample-ai-receipt.pdf";
+      a.download = "Tasks-sample-ai-receipt.pdf";
       document.body.appendChild(a);
       a.click();
       a.remove();

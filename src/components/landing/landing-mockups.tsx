@@ -290,7 +290,7 @@ export function HeroAppMockup({ isDark = false }: { isDark?: boolean }) {
             </div>
             <div className="mt-auto rounded-xl border border-rl-border bg-rl-card p-2.5">
               <p className="flex items-center gap-1 text-[11px] font-semibold text-rl-fg">
-                <Sparkles className="size-3.5" aria-hidden="true" /> TasksOS Copilot
+                <Sparkles className="size-3.5" aria-hidden="true" /> Tasks Copilot
               </p>
               <p className="mt-0.5 text-[10px] leading-snug text-rl-muted-fg">
                 <span className="font-mono tabular-nums">84</span> AI credits left this month
@@ -585,7 +585,7 @@ export function CopilotMockup() {
           <span className="flex size-7 items-center justify-center rounded-lg bg-white/10 ring-1 ring-white/15">
             <Sparkles className="size-4" aria-hidden="true" />
           </span>
-          TasksOS Copilot
+          Tasks Copilot
         </p>
         <span className="rounded-full bg-white/10 px-2.5 py-1 text-[11px] font-medium text-zinc-300">1 credit per generation</span>
       </div>

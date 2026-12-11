@@ -44,7 +44,7 @@ import { BRAND_WORDMARK, PARENT_NAME, PARENT_URL } from "@/lib/site";
 import { ActivityTimeline, CopilotMockup, HeroAppMockup } from "@/components/landing/landing-mockups";
 
 /*
- * TasksOS landing page — follows the Rasim Labs (parent company) style guide:
+ * Tasks landing page — follows the Rasim Labs (parent company) style guide:
  * black, white and greys; Instrument Sans + JetBrains Mono; calm, honest copy.
  * Tokens (bg-rl-*, text-rl-*) and atoms (.rl-hero-mesh, .rl-bg-grid, .rl-text-gradient)
  * live in globals.css under the `.rl` scope so the in-app theme is untouched.
@@ -86,7 +86,7 @@ const FEATURES: Feature[] = [
     Icon: Lightbulb,
   },
   {
-    title: "TasksOS Copilot",
+    title: "Tasks Copilot",
     description: "Draft project plans, checklists, sticky notes, announcements and team summaries in seconds.",
     Icon: Sparkles,
   },
@@ -187,7 +187,7 @@ const COMPETITOR_COMPARISONS = [
     title: "Compared to Zoho Projects",
     summary: "Built for daily work, not rigid corporate suites.",
     them: "An enterprise interface with complex workflow setup, and AI that is generic and costly.",
-    us: "Visual and lightweight, with TasksOS Copilot tuned for real business work like retail checklists, HR and compliance.",
+    us: "Visual and lightweight, with Tasks Copilot tuned for real business work like retail checklists, HR and compliance.",
   },
   {
     title: "Compared to ClickUp and Monday",
@@ -199,7 +199,7 @@ const COMPETITOR_COMPARISONS = [
     title: "Compared to Trello and Slack",
     summary: "Stop paying for several tools to get tasks and updates.",
     them: "No single place to draft checklists, sticky notes, announcements or team summaries with AI.",
-    us: "Kanban, Brain Boards, support and TasksOS Copilot in one workspace.",
+    us: "Kanban, Brain Boards, support and Tasks Copilot in one workspace.",
   },
 ] as const;
 
@@ -296,7 +296,7 @@ function LogoMark({ size = "md" }: { size?: "md" | "sm" }) {
   return (
     <BrandLockup
       size={size === "md" ? 36 : 28}
-      textClassName="text-[1.0625rem] text-rl-fg"
+      textClassName="text-rl-fg"
     />
   );
 }
@@ -489,7 +489,7 @@ export function LandingPageClient() {
                 <span className="absolute inline-flex size-full animate-ping rounded-full bg-rl-fg/40" />
                 <span className="relative inline-flex size-2 rounded-full bg-rl-fg" />
               </span>
-              TasksOS Copilot AI is now built in
+              Tasks Copilot AI is now built in
               <ArrowRight className="size-3.5" aria-hidden="true" />
             </a>
 
@@ -497,7 +497,7 @@ export function LandingPageClient() {
               Assign work. Track progress. <span className="rl-text-gradient">Ship together.</span>
             </h1>
             <p className="mx-auto mt-7 max-w-2xl text-pretty text-lg leading-relaxed text-rl-muted-fg sm:text-xl">
-              TasksOS brings Kanban boards, Brain Boards, an activity feed, announcements and AI into one calm
+              Tasks brings Kanban boards, Brain Boards, an activity feed, announcements and AI into one calm
               workspace, so your team always knows what to do next.
             </p>
             <div className="mt-10 flex flex-col items-center justify-center gap-3 sm:flex-row">
@@ -573,7 +573,7 @@ export function LandingPageClient() {
               <SectionHeading
                 dark
                 align="left"
-                eyebrow="TasksOS Copilot"
+                eyebrow="Tasks Copilot"
                 title="AI that does the busywork"
                 description="Copilot is built into your workspace. Describe what you need and get a plan you can add to your board in one click."
               />
@@ -816,8 +816,8 @@ export function LandingPageClient() {
         <section id="compare" className={`scroll-mt-20 ${SECTION}`}>
           <div className={CONTAINER}>
             <SectionHeading
-              eyebrow="Why TasksOS"
-              title="Why teams switch to TasksOS X Rasim Labs"
+              eyebrow="Why Tasks"
+              title="Why teams switch to Tasks"
               description="Built for small and medium businesses that want real work done, cleaner teamwork and no setup friction."
             />
 
@@ -834,7 +834,7 @@ export function LandingPageClient() {
                         <dd className="mt-1.5 text-rl-muted-fg">{item.them}</dd>
                       </div>
                       <div>
-                        <dt className="text-xs font-medium uppercase tracking-widest text-rl-fg">TasksOS</dt>
+                        <dt className="text-xs font-medium uppercase tracking-widest text-rl-fg">Tasks</dt>
                         <dd className="mt-1.5 text-rl-fg">{item.us}</dd>
                       </div>
                     </dl>
@@ -847,7 +847,7 @@ export function LandingPageClient() {
               <Reveal className="h-full">
                 <div className="relative h-full overflow-hidden rounded-3xl border border-white/10 bg-black p-8 text-white shadow-xl shadow-black/15">
                   <div aria-hidden="true" className="pointer-events-none absolute inset-0 bg-[radial-gradient(60%_80%_at_100%_0%,rgb(255_255_255/0.14),transparent_70%)]" />
-                  <p className="relative text-sm font-medium uppercase tracking-widest text-zinc-400">The TasksOS way</p>
+                  <p className="relative text-sm font-medium uppercase tracking-widest text-zinc-400">The Tasks way</p>
                   <p className="relative mt-4 text-lg leading-relaxed text-zinc-200">
                     One tool any employee can learn in minutes. Tasks, whiteboards, activity feed, announcements and support live
                     together, with no hidden setup or extra licence costs.
@@ -972,7 +972,7 @@ export function LandingPageClient() {
             <h2 className="text-sm font-semibold text-rl-fg">Product</h2>
             <ul className="mt-4 space-y-3">
               <li><a href="#features" className={LINK}>Features</a></li>
-              <li><a href="#copilot" className={LINK}>TasksOS Copilot</a></li>
+              <li><a href="#copilot" className={LINK}>Tasks Copilot</a></li>
               <li><a href="#workspace-updates" className={LINK}>Activity feed</a></li>
               <li><a href="#pricing" className={LINK}>Pricing</a></li>
               <li><a href="#compare" className={LINK}>Compare</a></li>

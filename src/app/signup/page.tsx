@@ -23,14 +23,14 @@ const SLIDES = [
           Task Management
         </span>
         <br />
-        <span className="text-zinc-500">with TasksOS</span>
+        <span className="text-zinc-500">with Tasks</span>
       </>
     ),
     copy: "Focus on what actually matters. Let our system automatically track priorities, set reminders, and organize your day without the manual busywork.",
   },
   {
     id: 1,
-    badge: "TasksOS Copilot",
+    badge: "Tasks Copilot",
     badgeIcon: SparklesIcon,
     badgeColor: "text-zinc-400",
     title: (
@@ -234,7 +234,7 @@ export default function SignupPage() {
                       </div>
                       <div>
                         <div className="flex items-center gap-2">
-                          <p className="text-[13px] font-bold text-white">TasksOS Copilot</p>
+                          <p className="text-[13px] font-bold text-white">Tasks Copilot</p>
                           <span className="rounded-full bg-zinc-500/20 px-2 py-0.5 text-[9px] font-bold text-zinc-300 border border-zinc-500/30">
                             AI Active
                           </span>
@@ -296,7 +296,7 @@ export default function SignupPage() {
               Create your account
             </h2>
             <p className="mt-3 text-sm text-zinc-500">
-              Get started with your free TasksOS workspace today.
+              Get started with your free Tasks workspace today.
             </p>
           </div>
 
@@ -612,7 +612,7 @@ export default function SignupPage() {
           
           <div className="pt-8 pb-4 text-center">
             <p className="text-xs text-zinc-400">
-              © 2026 TasksOS. All rights reserved.
+              © 2026 Tasks. All rights reserved.
             </p>
           </div>
 

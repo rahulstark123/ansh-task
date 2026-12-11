@@ -1790,7 +1790,7 @@ export function TaskDashboard({
           </div>
 
           <div className="flex items-center gap-2.5">
-            {/* TasksOS Copilot AI Action Button */}
+            {/* Tasks Copilot AI Action Button */}
             <motion.button
               type="button"
               whileHover={{ scale: 1.01 }}
@@ -1799,7 +1799,7 @@ export function TaskDashboard({
               className="inline-flex h-9 shrink-0 items-center justify-center gap-1.5 rounded-xl border border-zinc-200 bg-zinc-50/40 hover:bg-zinc-100/40 dark:border-zinc-500/25 dark:bg-zinc-950/20 dark:hover:bg-zinc-900/20 px-3.5 text-xs font-bold text-zinc-600 dark:text-zinc-400 shadow-sm transition-colors cursor-pointer"
             >
               <RobotIcon className="h-4 w-4 text-zinc-500 dark:text-zinc-400" />
-              TasksOS Copilot
+              Tasks Copilot
             </motion.button>
 
             <div className="min-w-[10.5rem]">

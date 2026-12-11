@@ -101,7 +101,7 @@ export function AppTopBar() {
       id: "seed-2",
       type: "project",
       title: "Project Progress",
-      description: "Project 'TasksOS — Core platform' reached 68% completion.",
+      description: "Project 'Tasks — Core platform' reached 68% completion.",
       time: "1h ago",
       read: false,
     },

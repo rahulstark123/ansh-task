@@ -918,7 +918,7 @@ export function TeamSpaceView() {
         {/* Workspace Header */}
         <div className="flex h-14 shrink-0 items-center justify-between border-b border-zinc-200/80 px-4 dark:border-white/[0.06] hover:bg-zinc-100 dark:hover:bg-white/[0.04] transition-colors cursor-pointer">
           <h2 className="font-heading text-sm font-bold text-zinc-900 dark:text-zinc-100 truncate">
-            TasksOS Workspace
+            Tasks Workspace
           </h2>
           <div className="flex h-7 w-7 items-center justify-center rounded-full bg-white shadow-sm ring-1 ring-zinc-200 dark:bg-zinc-800 dark:ring-white/10">
             <span className="text-[10px] font-bold text-zinc-600 dark:text-zinc-300">{currentUser?.initials || "ME"}</span>

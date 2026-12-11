@@ -3,7 +3,7 @@ import { buildSiteMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = buildSiteMetadata({
   title: "Reset Password",
-  description: "Set a new password for your TasksOS account.",
+  description: "Set a new password for your Tasks account.",
   path: "/reset-password",
   noIndex: true,
 });

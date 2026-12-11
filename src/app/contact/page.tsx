@@ -142,7 +142,7 @@ export default function ContactPage() {
       <div className="mx-auto max-w-3xl">
         <p className="mb-4 text-center text-xs font-medium text-slate-500">
           <Link href="/" className="hover:text-zinc-700">
-            ← Back to TasksOS
+            ← Back to Tasks
           </Link>
         </p>
 
@@ -169,7 +169,7 @@ export default function ContactPage() {
                     Contact Us
                   </h1>
                   <p className="mt-3 text-[15px] leading-relaxed text-slate-600">
-                    Have a question about TasksOS, billing, or your workspace? Send us a message
+                    Have a question about Tasks, billing, or your workspace? Send us a message
                     and our team will get back to you.
                   </p>
                   <div className="mt-4 inline-flex items-center gap-2 rounded-xl bg-zinc-50 px-4 py-2.5 text-sm text-zinc-900 ring-1 ring-zinc-100">

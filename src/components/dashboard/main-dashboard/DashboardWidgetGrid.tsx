@@ -228,7 +228,7 @@ function WidgetBody({ id }: { id: WidgetId }) {
       return (
         <div className="space-y-3">
           {[
-            { n: "TasksOS v1", p: 72 },
+            { n: "Tasks v1", p: 72 },
             { n: "Client rollout", p: 44 },
           ].map((row) => (
             <div key={row.n}>

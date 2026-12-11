@@ -343,7 +343,7 @@ type AddTaskModalProps = {
   /** Pre-selected assignee */
   defaultAssignee?: string | null;
   defaultAssignees?: string[];
-  /** Prefilled data, e.g. from TasksOS Copilot AI */
+  /** Prefilled data, e.g. from Tasks Copilot AI */
   prefilledData?: {
     title?: string;
     description?: string;

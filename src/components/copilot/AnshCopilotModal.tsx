@@ -199,7 +199,7 @@ export function AnshCopilotModal({
                 <RobotIcon className="h-5 w-5 text-zinc-500 dark:text-zinc-400 animate-pulse" />
               </div>
               <h2 id={titleId} className="font-heading text-lg font-bold text-zinc-900 dark:text-zinc-50">
-                Create Task with your TasksOS Copilot
+                Create Task with your Tasks Copilot
               </h2>
             </div>
             <button

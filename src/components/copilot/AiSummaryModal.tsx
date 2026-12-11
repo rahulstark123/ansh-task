@@ -108,7 +108,7 @@ export function AiSummaryModal({
                   <RobotIcon className="h-6 w-6 text-zinc-500 animate-pulse" />
                 </div>
                 <p className="text-xs font-semibold text-zinc-500 dark:text-zinc-450 text-center animate-pulse">
-                  TasksOS Copilot is reading task details & generating summary...
+                  Tasks Copilot is reading task details & generating summary...
                 </p>
               </div>
             ) : (

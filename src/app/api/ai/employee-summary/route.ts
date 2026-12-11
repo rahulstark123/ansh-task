@@ -47,7 +47,7 @@ export async function POST(request: Request) {
             .join("\n")
         : "No tasks assigned.";
 
-    const systemPrompt = `You are TasksOS Copilot, an intelligent HR and team analytics assistant for MSME workspaces.
+    const systemPrompt = `You are Tasks Copilot, an intelligent HR and team analytics assistant for MSME workspaces.
 
 Your task is to produce a clear, professional employee performance summary based on the information provided.
 

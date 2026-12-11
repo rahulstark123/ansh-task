@@ -4,7 +4,7 @@ import { buildSiteMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = buildSiteMetadata({
   title: "Privacy Policy",
-  description: "Privacy Policy for TasksOS X Rasim Labs — how we collect, use, and protect your data.",
+  description: "Privacy Policy for Tasks — how we collect, use, and protect your data.",
   path: "/privacy",
 });
 
@@ -13,7 +13,7 @@ const SECTIONS = [
     title: "1. Introduction",
     content: (
       <p>
-        This Privacy Policy explains how TasksOS X Rasim Labs collects, uses, stores, and protects personal
+        This Privacy Policy explains how Tasks collects, uses, stores, and protects personal
         data when you use our website and services.
       </p>
     ),
@@ -133,7 +133,7 @@ const SECTIONS = [
         >
           Terms &amp; Conditions
         </Link>
-        . For clarity, TasksOS X Rasim Labs does not provide refunds for
+        . For clarity, Tasks does not provide refunds for
         user-initiated subscription cancellation or account deletion.
       </p>
     ),
@@ -155,7 +155,7 @@ export default function PrivacyPolicyPage() {
       <div className="mx-auto max-w-3xl">
         <p className="mb-4 text-center text-xs font-medium text-slate-500">
           <Link href="/" className="hover:text-zinc-700">
-            ← Back to TasksOS X Rasim Labs
+            ← Back to Tasks
           </Link>
         </p>
 

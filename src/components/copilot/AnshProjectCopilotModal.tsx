@@ -223,7 +223,7 @@ export function AnshProjectCopilotModal({
               </div>
               <div>
                 <h2 id={titleId} className="font-heading text-base font-bold text-zinc-900 dark:text-zinc-50">
-                  Create Project with TasksOS Copilot
+                  Create Project with Tasks Copilot
                 </h2>
                 <p className="text-[10px] text-zinc-500 dark:text-zinc-400 font-medium">
                   Describe your project — Copilot will set it up for you

@@ -5,7 +5,7 @@ import { usePathname } from "next/navigation";
 import { motion } from "framer-motion";
 import { SwatchIcon, Squares2X2Icon, ChevronDownIcon, ChevronUpIcon } from "@heroicons/react/24/outline";
 import { useEffect, useState, Fragment } from "react";
-import { RasimLabsCredit, RasimMark } from "@/components/brand/brand-mark";
+import { BrandLockup, RasimLabsCredit, RasimMark } from "@/components/brand/brand-mark";
 import { BRAND_WORDMARK } from "@/lib/site";
 import { useAppearance } from "@/context/AppearanceContext";
 import { isNavActive, NAV_SECTIONS } from "@/config/navigation";
@@ -33,7 +33,7 @@ const ECOSYSTEM_APPS = [
     statusColor: "purple",
   },
   {
-    name: "TasksOS",
+    name: "Tasks",
     subtext: "Team task & project tracker",
     status: "HERE",
     dotColor: "#3b82f6",
@@ -113,20 +113,8 @@ export function AppSidebar() {
           }`}
           title={isSidebarCollapsed ? `${BRAND_WORDMARK} Workspace` : undefined}
         >
-          <RasimMark
-            size={isSidebarCollapsed ? 36 : 44}
-            className="transition-all duration-200"
-          />
-          {!isSidebarCollapsed && (
-            <div className="min-w-0">
-              <span className="block truncate font-heading text-[15px] font-semibold tracking-tight text-zinc-900 dark:text-zinc-50">
-                {BRAND_WORDMARK}
-              </span>
-              <span className="block text-[11px] font-normal leading-tight text-zinc-500 dark:text-zinc-400">
-                Workspace
-              </span>
-            </div>
-          )}
+          {isSidebarCollapsed && <RasimMark size={36} className="transition-all duration-200" />}
+          {!isSidebarCollapsed && <BrandLockup size={40} className="min-w-0" />}
         </Link>
       </div>
 
@@ -218,7 +206,7 @@ export function AppSidebar() {
                             {/* Apps List */}
                             <div className="space-y-1 max-h-[300px] overflow-y-auto pr-0.5">
                               {ECOSYSTEM_APPS.map((app) => {
-                                const isCurrent = app.name === "TasksOS";
+                                const isCurrent = app.name === "Tasks";
                                 return (
                                   <a
                                     key={app.name}

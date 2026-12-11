@@ -1,4 +1,4 @@
-import { LANDING_FAQS, WHAT_TASKSOS_DOES } from "@/lib/landing-seo";
+import { LANDING_FAQS, WHAT_TASKS_DOES } from "@/lib/landing-seo";
 import { PARENT_NAME, PARENT_URL, SITE_NAME, SITE_URL } from "@/lib/site";
 
 /**
@@ -20,7 +20,7 @@ export function LandingSeoContent() {
         <h1>
           {SITE_NAME} — Task &amp; Project Management for MSME Teams
         </h1>
-        <p>{WHAT_TASKSOS_DOES}</p>
+        <p>{WHAT_TASKS_DOES}</p>
         <p>
           Visit <a href={SITE_URL}>{SITE_URL}</a> or explore the full{" "}
           <a href={PARENT_URL}>{PARENT_NAME}</a> product suite.

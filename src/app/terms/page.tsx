@@ -4,7 +4,7 @@ import { buildSiteMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = buildSiteMetadata({
   title: "Terms & Conditions",
-  description: "Terms and Conditions for using TasksOS X Rasim Labs.",
+  description: "Terms and Conditions for using Tasks.",
   path: "/terms",
 });
 
@@ -13,8 +13,8 @@ const SECTIONS = [
     title: "1. Acceptance of Terms",
     content: (
       <p>
-        These Terms &amp; Conditions govern your use of TasksOS X Rasim Labs, including our website, web
-        application, and related services. By using TasksOS X Rasim Labs, you agree to these terms.
+        These Terms &amp; Conditions govern your use of Tasks, including our website, web
+        application, and related services. By using Tasks, you agree to these terms.
       </p>
     ),
   },
@@ -22,7 +22,7 @@ const SECTIONS = [
     title: "2. Service Description",
     content: (
       <p>
-        TasksOS X Rasim Labs is a task management and team collaboration platform for individuals and
+        Tasks is a task management and team collaboration platform for individuals and
         businesses. Features may include projects, Kanban boards, Brain Boards, documents, Team
         Space, permissions, subscription billing, support tickets, and analytics.
       </p>
@@ -104,7 +104,7 @@ const SECTIONS = [
     title: "9. Limitation of Liability",
     content: (
       <p>
-        To the maximum extent permitted by law, TasksOS X Rasim Labs is not liable for indirect, incidental,
+        To the maximum extent permitted by law, Tasks is not liable for indirect, incidental,
         special, or consequential damages. Our aggregate liability for claims related to paid
         services is limited to the subscription fees paid by you for the affected billing cycle.
       </p>
@@ -142,7 +142,7 @@ export default function TermsPage() {
       <div className="mx-auto max-w-3xl">
         <p className="mb-4 text-center text-xs font-medium text-slate-500">
           <Link href="/" className="hover:text-zinc-700">
-            ← Back to TasksOS X Rasim Labs
+            ← Back to Tasks
           </Link>
         </p>
 

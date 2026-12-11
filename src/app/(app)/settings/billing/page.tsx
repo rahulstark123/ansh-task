@@ -545,7 +545,7 @@ export default function BillingSettingsPage() {
           order_id: orderId,
           amount,
           currency: currency || "INR",
-          name: "TasksOS",
+          name: "Tasks",
           description:
             checkoutMode === "add_seats"
               ? `Additional seats — ${subscriptionBilling === "yearly" ? "Yearly" : "Monthly"} (${additionalSeats} seat${additionalSeats > 1 ? "s" : ""})`

@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { ECOSYSTEM_LINKS, LANDING_FAQS, WHAT_TASKSOS_DOES } from "@/lib/landing-seo";
+import { ECOSYSTEM_LINKS, LANDING_FAQS, WHAT_TASKS_DOES } from "@/lib/landing-seo";
 import {
   PARENT_NAME,
   PARENT_URL,
@@ -89,7 +89,7 @@ export function buildWebSiteNameJsonLd() {
     "@type": "WebSite",
     "@id": `${SITE_URL}/#website`,
     name: SITE_NAME,
-    alternateName: ["TasksOS"],
+    alternateName: ["Tasks"],
     url: `${SITE_URL}/`,
   };
 }
@@ -146,12 +146,12 @@ export function buildLandingJsonLd() {
         "@type": "SoftwareApplication",
         "@id": `${SITE_URL}/#software`,
         name: SITE_NAME,
-        alternateName: "TasksOS",
+        alternateName: "Tasks",
         applicationCategory: "BusinessApplication",
         applicationSubCategory: "Project Management",
         operatingSystem: "Web",
         url: SITE_URL,
-        description: WHAT_TASKSOS_DOES,
+        description: WHAT_TASKS_DOES,
         featureList: [
           "Kanban task boards",
           "Brain Board visual whiteboard",

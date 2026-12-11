@@ -3,7 +3,7 @@ import { PARENT_NAME, SITE_NAME } from "@/lib/site";
 
 export const runtime = "edge";
 
-export const alt = "TasksOS — Task & Project Management for MSME Teams";
+export const alt = "Tasks — Task & Project Management for MSME Teams";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 

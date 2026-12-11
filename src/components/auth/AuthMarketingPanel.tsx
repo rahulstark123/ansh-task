@@ -23,14 +23,14 @@ const SLIDES = [
           Task Management
         </span>
         <br />
-        <span className="text-zinc-400">with TasksOS</span>
+        <span className="text-zinc-400">with Tasks</span>
       </>
     ),
     copy: "Focus on what actually matters. Let our system automatically track priorities, set reminders, and organize your day without the manual busywork.",
   },
   {
     id: 1,
-    badge: "TasksOS Copilot",
+    badge: "Tasks Copilot",
     badgeIcon: SparklesIcon,
     badgeColor: "text-zinc-400",
     title: (
@@ -156,7 +156,7 @@ export function AuthMarketingPanel() {
                     </div>
                     <div>
                       <div className="flex items-center gap-2">
-                        <p className="text-[13px] font-bold text-white">TasksOS Copilot</p>
+                        <p className="text-[13px] font-bold text-white">Tasks Copilot</p>
                         <span className="rounded-full bg-zinc-500/20 px-2 py-0.5 text-[9px] font-bold text-zinc-300 border border-zinc-500/30">
                           AI Active
                         </span>

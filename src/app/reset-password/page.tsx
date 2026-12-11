@@ -259,7 +259,7 @@ export default function ResetPasswordPage() {
 
           <div className="pt-8 pb-4 text-center">
             <p className="text-xs text-zinc-400">
-              © 2026 TasksOS. All rights reserved.
+              © 2026 Tasks. All rights reserved.
             </p>
           </div>
         </div>

@@ -460,7 +460,7 @@ export function AnnouncementsView() {
                 <div className="absolute inset-0 bg-zinc-500/10 animate-pulse" />
                 <RobotIcon className="h-4 w-4 text-zinc-500 dark:text-zinc-400 shrink-0" />
                 <span className="relative text-foreground">
-                  TasksOS Copilot
+                  Tasks Copilot
                 </span>
               </button>
             )}

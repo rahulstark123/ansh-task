@@ -4,7 +4,7 @@ import { buildSiteMetadata } from "@/lib/seo";
 export const metadata: Metadata = buildSiteMetadata({
   title: "Log In",
   description:
-    "Sign in to TasksOS — your workspace for Kanban boards, brain boards, activity feed, and project management.",
+    "Sign in to Tasks — your workspace for Kanban boards, brain boards, activity feed, and project management.",
   path: "/login",
 });
 
