@@ -9,7 +9,7 @@ export function RasimMark({ size = 32, className = "" }: { size?: number; classN
       aria-hidden="true"
       width={size}
       height={size}
-      className={`shrink-0 object-contain ${className}`}
+      className={`shrink-0 object-contain dark:invert ${className}`}
     />
   );
 }
